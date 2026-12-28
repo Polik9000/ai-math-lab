@@ -16,3 +16,6 @@
 'A3.rhs_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A3.lhs_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A3.rhsNat_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+## A3.Main
+'A3.lhs_eq_rhsNat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.statement' depends on axioms: [propext, Classical.choice, Quot.sound]
