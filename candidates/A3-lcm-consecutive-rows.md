@@ -1,5 +1,42 @@
 # A3: LCM součinu c po sobě jdoucích řádků Pascalova trojúhelníku
 
+## VERDIKT (revize, 2. běh): **PŘEŽIL** – 4 nezávislé kontroly prošly; novost neověřena, Lean ne
+Pokus tvrzení vyvrátit nebo najít díru v důkazu nebyl úspěšný. To z něj **nedělá ověřený výsledek**: důkaz je stále jen
+AI-důkaz bez Leanu a bez lidské kontroly. Skeptická poznámka: důkaz je Farhiho důkaz přes Kummerovu větu, rozšířený o volbu
+společného maximalizátoru k* (asi 10 řádků). Odborník může výsledek považovat za rutinní cvičení.
+
+| # | Kontrola | Čím | Výsledek |
+|---|---|---|---|
+| 1 | Literatura | `results/novelty/A_revision_literature.md`: Farhi 2009, Hong 2009, Guo 2010, Farhi 1002.1383 (celý), Bousla–Farhi 1907.06700, Huber 2609.23024, Voloshyn 2612.32680, 4 otázky MSE; OEIS (c = 2 i c = 3), arXiv, Stack Exchange API | tvrzení nenalezeno. Google Scholar nedostupný (403) |
+| 2 | Ruční audit důkazu řádek po řádku | tabulka níže | žádná díra |
+| 3 | Kroky důkazu na konkrétních hodnotách | `scripts/a3_proof_audit.py 400 60`, `results/a3_proof_audit.txt` | Kummer (4 504 342), Farhi po prvočíslech (17 470), vlastnosti k* (1 108 438), k* dosahuje maxima v každém řádku (34 089 629 trojic): 0 selhání |
+| 4 | Protipříklady, nová implementace valuací (Legendre přes prefixové součty, ne Kummerovy přenosy jako `a3_perprime.py`) | `scripts/a3_attack.py`, `results/a3_attack.txt`: okraj n ∈ [2c−5, 2c+15], c ≤ 300 (6 278 dvojic); náhodně n ≤ 20 000, c ≤ 199 (4 × 400); n+1 u mocnin p ∈ {2,…,13}, c až (n+5)/2 (1 365, n ≤ 28 563, c ≤ 14 284); jediné místo, kde je nerovnost důkazu těsná (p = 2, n+2 = 2^{E+1}, c ≈ (n+5)/2), n ∈ [2^{r+1}−6, 2^{r+1}+2], c ∈ [(n+5)/2 − 2, (n+5)/2] pro r = 2..16 (405 dvojic, n ≤ 131 074, c ≤ 65 539); hill climbing na nejmenší rezervu nerovnosti c < p^E(p−1)+2 (30 lokálních minim, dosaženo 0 v (14, 9)) | 0 selhání |
+| 5 | Přímý výpočet ve velkých číslech | `a3_attack.py bigint`: c ≤ 8, n ≤ 259 (2 044 dvojic) | 0 selhání |
+| – | Lean | nezkoušeno; viz `BLOCKED.md` | neověřeno |
+
+Implementace ve 4 a 5 najde známá selhání pod mezí (n = 2c−6 pro c = 2^r+2, r = 1..5), takže chyby vůbec umí najít.
+
+### Audit důkazu
+| Krok | Hodnocení | Poznámka |
+|---|---|---|
+| Lemma 1 (Kummer v podobě „k mod p^j > N mod p^j“) | OK | přenos do řádu j ⟺ k mod p^j + (N−k) mod p^j ≥ p^j ⟺ k mod p^j > N mod p^j |
+| Lemma 2 (Farhi po prvočíslech) | OK | úrovně p^j ≤ N+1 s p^j ∤ N+1 jsou právě ty s p^j ≤ N; k = p^e − 1 ≤ N |
+| Horní mez | OK | součet maxim po řádcích |
+| k* ∈ [0, n], k* ≡ −1 (mod p^E) | OK | (n+1) mod p^E ≤ p^E − 1 ≤ n |
+| úrovně j ≤ E | OK | |
+| úroveň j ≥ E+2 nenastane | OK | p^{E+2} ≥ 2P ≥ 2n+4 > n+c ⟺ n > c−4, plyne z n ≥ 2c−5 pro c ≥ 2; c = 1 triviálně |
+| úroveň j = E+1 | OK | n+t+1 = P je vyloučeno (P | n+t+1), takže (n+t) mod P = n+t−P; postačující podmínka c ≤ p^E(p−1)+1 z P ≥ 2c−3 |
+| závěr (k* závisí na p) | OK | valuace lcm je maximum přes k pro každé p zvlášť, společné k pro různá p není potřeba |
+
+**Kde je důkaz těsný:** jen p = 2, n = 2^{E+1} − 2, c = 2^E + 1 (rezerva 0). Hned za tím, c = 2^E + 2 při n = 2c − 6, identita
+selhává. To odpovídá ostrosti meze z 1. běhu.
+
+**Co zůstává neověřeno:** formální důkaz (Lean nebo člověk), novost, a dodatek o posloupnostech se silnou dělitelností
+(oblast F): ten v revizi nebyl auditován. Byla jen přečtena Věta 2.1 Bously a Farhiho, na které stojí.
+
+---
+## Původní záznam (1. běh, ponechán beze změn)
+
 **Stav:** prošel kontrolami (rozsah, netriviální, novost označena). Důkaz sepsán (AI, pokus 1), **neověřen Leanem ani člověkem**.
 
 ## Znění
@@ -57,8 +94,8 @@ binomické/multinomické koeficienty → u-binomické, L(x) → lcm(u_1, …, u_
 - Test na úrovni valuací (`scripts/f_chain_test.py`, `results/f_chain_test.txt`): pro prvočíslo p je p^e | u_n ⟺ r_e | n
   pro řetězec r_1 | r_2 | …, takže v_p(u_n) = #{e : r_e | n}. Identita byla ověřena pro 168 řetězců
   (108 tvaru (z,…,z, zp, zp², …) jako u Lucasových posloupností a 60 s náhodnými podíly), n < 60: 0 selhání.
-- Farhiho identitu samotnou pro tyto posloupnosti dokázali Bousla a Farhi (arXiv:1907.06700, zmíněno ve výsledcích
-  web search; článek zde nebyl otevřen). Zobecnění tohoto kandidáta se v hledáních nenašlo.
+- Farhiho identitu samotnou pro tyto posloupnosti dokázali Bousla a Farhi (arXiv:1907.06700, Věta 2.1; v revizi
+  otevřeno a přečteno). Zobecnění tohoto kandidáta se v hledáních nenašlo.
 - Důkaz: argument výše přechází doslova, s p^j → r_j, E = max{e : r_e ≤ n+1}, k* = n − ((n+1) mod r_E), P = nejmenší
   r_j > n+1. Používá se jen to, že dva různé členy řetězce se liší aspoň dvojnásobně (r_E ≤ P/2, další různý modul ≥ 2P);
   opakované členy (r_e = r_{e+1}) dávají jen stejnou podmínku dvakrát. (AI, neověřeno.)

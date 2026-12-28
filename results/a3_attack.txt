@@ -1,0 +1,40 @@
+[a3_boundary] mode boundary: 6278 pairs (n, c) with n >= 2c-5, max n = 615, max c = 300, failures 0
+[a3_random] mode random: 400 pairs (n, c) with n >= 2c-5, max n = 19953, max c = 199, failures 0
+[a3_random2] mode random: 400 pairs (n, c) with n >= 2c-5, max n = 19988, max c = 199, failures 0
+[a3_random3] mode random: 400 pairs (n, c) with n >= 2c-5, max n = 19969, max c = 198, failures 0
+[a3_random4] mode random: 400 pairs (n, c) with n >= 2c-5, max n = 19966, max c = 199, failures 0
+[a3_ppow] mode ppow: 1365 pairs (n, c) with n >= 2c-5, max n = 28563, max c = 14284, failures 0
+[a3_edge] mode edge: 405 pairs (n, c) with n >= 2c-5, max n = 131074, max c = 65539, failures 0
+[a3_climb5] mode climb: 30 pairs (n, c) with n >= 2c-5, max n = 8163, max c = 3530, failures 0
+[a3_bigint] mode bigint: 2044 pairs (n, c) with n >= 2c-5, max n = 259, max c = 8, failures 0
+climb 0 local min slack 2232 at (4911, 2393)
+climb 1 local min slack 72 at (1006, 457)
+climb 2 local min slack 90 at (2045, 936)
+climb 3 local min slack 72 at (509, 186)
+climb 4 local min slack 174 at (4094, 1875)
+climb 5 local min slack 1319 at (2407, 1092)
+climb 6 local min slack 134 at (4094, 1915)
+climb 7 local min slack 211 at (4015, 1917)
+climb 8 local min slack 594 at (8163, 3530)
+climb 9 local min slack 282 at (3973, 1888)
+climb 10 local min slack 102 at (1022, 411)
+climb 11 local min slack 87 at (4073, 1983)
+climb 12 local min slack 2203 at (4192, 1998)
+climb 13 local min slack 144 at (327, 165)
+climb 14 local min slack 0 at (14, 9)
+climb 15 local min slack 73 at (4073, 1997)
+climb 16 local min slack 51 at (1016, 468)
+climb 17 local min slack 155 at (2040, 876)
+climb 18 local min slack 2408 at (4237, 1833)
+climb 19 local min slack 166 at (1970, 935)
+climb 20 local min slack 286 at (4051, 1806)
+climb 21 local min slack 43 at (101, 47)
+climb 22 local min slack 196 at (1948, 927)
+climb 23 local min slack 111 at (4087, 1945)
+climb 24 local min slack 1212 at (6531, 3191)
+climb 25 local min slack 9 at (1019, 507)
+climb 26 local min slack 167 at (1994, 910)
+climb 27 local min slack 312 at (4001, 1830)
+climb 28 local min slack 212 at (3981, 1950)
+climb 29 local min slack 64 at (2045, 962)
+(random: seeds 1-4; ppow, edge: seed 2; climb: seed 5; boundary, bigint: deterministic)

@@ -1,0 +1,9 @@
+n <= 400, c <= 60
+  L1 Kummer: v_p C(N,k) = #{j: k mod p^j > N mod p^j}: 4504342 případů, selhání 0
+  L2 Farhi: max_k v_p C(N,k) = e - v_p(N+1): 17470 případů, selhání 0
+  L2: k = p^e - 1 dosahuje maxima: 17470 případů, selhání 0
+  k* v [0, n] a k* ≡ -1 (mod p^E): 1108438 případů, selhání 0
+  P = p^(E+1) >= n+2: 1108438 případů, selhání 0
+  p^E (p-1) >= c-1: 1108438 případů, selhání 0
+  k* dosahuje maxima v řádku n+t: 34089629 případů, selhání 0
+  p^(E+2) > n+c (úroveň E+2 nenastane): 1090968 případů, selhání 0
