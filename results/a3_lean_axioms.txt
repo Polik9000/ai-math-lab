@@ -19,3 +19,8 @@
 ## A3.Main
 'A3.lhs_eq_rhsNat' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A3.statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+## A3.Sharp
+'A3.sharp_row0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.sharp_rowlast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.sharp_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
