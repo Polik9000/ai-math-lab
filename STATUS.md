@@ -1,5 +1,11 @@
 # STATUS
 
+## Revize (2. běh) – pokus vyvrátit kandidáty D1, A3, A2, A1, B2
+- D1 (vč. D2): **ZNÁMÉ** (Oliveira 1991). Lean formalizace hotová (`lean/D1Gaps.lean`). Hotovo.
+- A3, A2, A1, B2: čekají.
+- Metrika revize: kandidátů s konečným verdiktem **1/5**.
+
+
 Metrika (kandidáti, kteří prošli všemi kontrolami: rozsah, netriviální, novost ověřena/označena): **5**
 
 | Oblast | Stav | Kandidáti |

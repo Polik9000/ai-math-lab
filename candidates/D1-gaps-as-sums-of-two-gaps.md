@@ -1,5 +1,52 @@
 # D1: které mezery numerické pologrupy nejsou součtem dvou mezer (a dvou různých mezer)
 
+## VERDIKT (revize, 2. běh): **ZNÁMÉ** – (a) i (b) jsou v G. Oliveira, Manuscripta Math. 71 (1991) 431–450
+- (a) = Věta (1.1)(ii) a zúžení Věty (1.3) na mezery: „If H is a non-hyperelliptic semigroup of genus g, then each integer r,
+  2 ≤ r ≤ 2g, is the sum of two gaps of H, with exception only of ℓ_g if H is symmetric.“ (s. 433).
+  Tvar přes prvky pologrupy připisuje Oliveira Buchweitzovi ([B]); Torres (Pro Mathematica 1996), Lema 2.1(b).
+- (b) = Věta (1.7)(i) (s. 435): pro ℓ_3 = 3 (tj. m ≥ 4) je ℓ_j < 2j − 2 pro j = 4..g−1, pokud L není
+  {1,…,g−2, 2g−4, 2g−3} (= mezery S_m) ani {1,2,3,6,7,11} (= ⟨4,5⟩). Tytéž dvě výjimky jako u nás. „The first part of the above
+  theorem was proved by Buchweitz ([B], Satz (3.4)).“
+- Převod: pro mezeru x = ℓ_j je r(x) = 2j − 1 − ℓ_j (krok 0). Podrobně a s citacemi: `results/novelty/D1_literature.md`.
+- Článek byl přečten (sken z GDZ Göttingen, s. 431–435). Dřívější tvrzení „nenalezeno“ bylo chybné:
+  Oliveiru minulý běh neotevřel a jen ho uvedl jako „nečteno“.
+
+### Co bylo v revizi ověřeno a čím
+| Kontrola | Čím | Výsledek |
+|---|---|---|
+| Literatura | Oliveira 1991 (plný text, s. 431–435), Torres 1996 (Pro Mathematica), Torres alg-geom/9407012, Contiero–Fontes 2023, Fontes 2017 | (a), (b) známé |
+| Důkaz krok po kroku | ruční čtení (tabulka níže) + `scripts/d1_audit.py` (každý krok zvlášť, vlastní výčet stromu v Pythonu) | žádná díra; 1 nepřesnost v poznámce k m = 3 |
+| Kroky na datech | `results/d1_audit_20.txt`: všech 93 141 pologrup rodu ≤ 20, 1 725 404 mezer | 0 selhání v žádném kroku |
+| Protipříklady mimo g ≤ 31 | `scripts/d1_random.py`, `results/d1_random.txt`: 4 × 4 000 náhodných pologrup (6 typů: náhodné generátory, ⟨a,b⟩, ⟨m,…,m+k⟩, náhodné prvky pod vodičem, m ∈ {4,5} s velkým rodem, náhodná useknutí) + cílené rodiny S_m, T_m, ⟨m,…,2m−2⟩, ⟨m,m+1⟩, ⟨m,m+2⟩ pro m = 4..399; celkem 21 553 kontrol (cílená část se opakuje ve všech 4 bězích, různých pologrup je méně), rod až 79 600, 19 550 s rodem > 31, 13 462 s m ≥ 4 | 0 selhání (a) i (b) |
+| Lean 4 + Mathlib | `lean/D1Gaps.lean`: `D1.D1a` (celé (a) jako ekvivalence pro libovolný `AddSubmonoid ℕ`), `D1.D1b_exceptional` (těžký směr (b)), `D1.D1b_exceptional_converse`; Lean v4.38.0-rc2, Mathlib d3bea86e | prochází, jen standardní axiomy, žádné `sorry` (`results/d1_lean_check.txt`) |
+
+**Lean nepokrývá:** v (b) případ x = F. Lean ho nemá ve tvaru „F je výjimka ⟺ S ireducibilní (F ≥ 2g − 2)“, protože tento převod
+z párování na počítání vyžaduje práci s mohutnostmi. Dále nepokrývá jednořádková pozorování r(1) = 0, r(2) = 1, r(3) = 2.
+Lean dokazuje (b) jinou cestou než sepsaný důkaz: posun o d mezi mezerami místo Apéryho množin a pseudo-symetrických pologrup.
+
+### Audit sepsaného důkazu (řádek po řádku)
+| Krok | Hodnocení | Poznámka / kódová kontrola (`scripts/d1_audit.py`, rod ≤ 20) |
+|---|---|---|
+| 0: x ∉ G+G ⟺ párování; r(x) = 2|G∩[1,x)| − (x−1) | OK | pro sudé x je t = x/2 vždy mezera, tvrzení platí; 1 725 404 případů, 0 selhání |
+| 1: useknutí T je pologrupa, F(T) = x, symetrická | OK | 94 460 případů, 0 selhání |
+| 2: symetrická, m ≥ 3 ⇒ žádný min. generátor > F | OK | F ≥ m + 1 (ordinární je symetrická jen pro m = 2: ověřeno m ≤ 39); y − m ∉ T, jinak y = m + (y−m); max Ap = F + m (93 141 případů); w > m pro w ∈ Ap ∖ {0}; 1 129 symetrických, 0 selhání |
+| 3: min(T∖S) je min. generátor T | OK | 1 632 263 případů, 0 selhání |
+| 4: věta (a) | OK | x > m: pro x < m je x = 1 + (x−1); m(T) = m, protože m < x |
+| opačný směr (a), m = 2 | OK | |
+| (b) úvod: r(x) ≤ 1 ⟺ x není součtem dvou různých mezer | OK | (h, h) je jediný uspořádaný rozklad s a = b |
+| 5: useknutí pseudo-symetrické | OK | 93 844 případů, 0 selhání |
+| 6(i): h + s ∈ T | OK | i když h − s < 0, spor plyne přímo; 605 případů |
+| 6(ii): y = h + m | OK | potřebuje |Ap| = m ≥ 4 a h + m ≠ F + m |
+| 6(iii): F = 2m − 2, T = T_m | OK | interval [F−m+1, m−1] obsahuje h, protože h < m; 605 případů, 0 selhání |
+| 7: S = S_m nebo ⟨4,5⟩ | OK | 4m − 6 ≥ 3m − 1 ⟺ m ≥ 5; pro m = 4 rozhoduje 11 |
+| opačný směr (b) | OK | r(F) = 2g − 1 − F |
+| poznámka „pro m = 3 je 4 = 2 + 2 vždy výjimka“ | **nepřesné** | platí jen, je-li 4 mezera menší než F (např. ⟨3,4,5⟩ mezeru 4 nemá); opravená verze: 79 případů, 0 selhání |
+
+Sepsaný důkaz je tedy správný, ale nic nového nepřináší: Oliveira (1.1)/(1.3) a (1.7) dokazuje totéž kratší cestou.
+
+---
+## Původní záznam (1. běh, ponechán beze změn)
+
 ## Znění
 **(a)** Nechť S ⊆ ℕ je numerická pologrupa s množinou mezer G = ℕ ∖ S, rodem g = |G| ≥ 1, multiplicitou
 m = min(S ∖ {0}) a Frobeniovým číslem F = max G. Pak:
@@ -132,5 +179,4 @@ V obou případech je výjimečná mezera x = 2m − 2.
 Pro S_m: mezery pod 2m − 2 jsou 1..m−1, r = 2(m−1) − (2m−3) = 1. Pro ⟨4,5⟩: mezery pod 6 jsou 1, 2, 3, r = 6 − 5 = 1. ∎
 
 ## Lean
-TODO. Tvrzení je krátké, ale formalizace potřebuje Mathlib a definici numerické pologrupy
-(v Formal Conjectures je `FormalConjecturesForMathlib/NumberTheory/NumericalSemigroup.lean`); Mathlib v tomto prostředí není.
+(1. běh: TODO, Mathlib nebyl k dispozici.) 2. běh: hotovo, viz verdikt nahoře a `lean/D1Gaps.lean`.

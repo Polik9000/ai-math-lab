@@ -1,0 +1,21 @@
+všechny numerické pologrupy rodu 1..20
+  0: r(x) = 2|G∩[1,x)| − (x−1): 1725404 případů, selhání 0
+  0: x∉G+G ⟺ dvojice: 1725404 případů, selhání 0
+  1: useknutí je num. pologrupa: 1725404 případů, selhání 0
+  1: r(x)=0 ⇒ useknutí symetrické: 94460 případů, selhání 0
+  2: max Ap(S,m) = F + m: 93141 případů, selhání 0
+  (a) m=2: žádná mezera v G+G: 20 případů, selhání 0
+  3: min(T∖S) je min. generátor T: 1632263 případů, selhání 0
+  5: r(x)=1 ⇒ x sudé a useknutí pseudo-symetrické: 93844 případů, selhání 0
+  (a) m≥3: 93121 případů, selhání 0
+  2: symetrická, m≥3 ⇒ žádný generátor > F: 1129 případů, selhání 0
+  pozn. m=3: 4 je výjimka (b), je-li mezera < F: 79 případů, selhání 0
+  (b) m≥4: 93039 případů, selhání 0
+  6(i): h + s ∈ S pro s ∈ S∖{0}: 605 případů, selhání 0
+  6: generátor > F ⟺ T_m, pak jen 2m−1: 605 případů, selhání 0
+  2(iii): ordinární symetrická ⟺ m=2: 38 případů, selhání 0
+  6(iii): ordinární pseudo-sym. ⟺ m=3: 38 případů, selhání 0
+
+real	1m8.914s
+user	1m8.823s
+sys	0m0.028s

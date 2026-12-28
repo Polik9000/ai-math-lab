@@ -1,5 +1,18 @@
 # REPORT
 
+## Revize kandidátů (2. běh: pokus kandidáty vyvrátit)
+Cílem bylo zjistit, kteří kandidáti přežijí, ne je potvrdit. Verdikty: ZNÁMÉ / VYVRÁCENO / DÍRA V DŮKAZU / PŘEŽIL.
+
+| Kandidát | Verdikt | Co bylo ověřeno (a čím) | Co zůstává neověřeno |
+|---|---|---|---|
+| [D1](candidates/D1-gaps-as-sums-of-two-gaps.md) (vč. D2 = část (b)) | **ZNÁMÉ** | (a) = Oliveira 1991, Věty (1.1)(ii), (1.3); (b) = Oliveira 1991, Věta (1.7)(i) se stejnými výjimkami (článek přečten ze skenu GDZ). Lean 4 + Mathlib: (a) celé, (b) těžký směr, bez `sorry`. Audit důkazu: žádná díra, 1 nepřesná vedlejší poznámka (m = 3). Kroky na datech: 93 141 pologrup rodu ≤ 20, 0 selhání. Náhodné a cílené hledání: rod až 79 600, 0 protipříkladů | Lean: případ x = F v (b) přes počítání (F ≥ 2g − 2); Buchweitz 1976 a Komeda 1998 nedostupné |
+| A3 | (probíhá) | | |
+| A2 | (probíhá) | | |
+| A1 | (probíhá) | | |
+| B2 | (probíhá) | | |
+
+## Původní tabulka (1. běh)
+
 Nic z níže uvedeného není ověřený důkaz, dokud to nepotvrdí Lean nebo člověk. „Novost: nenalezeno“ znamená jen, že uvedená hledání nic nenašla.
 
 | Kandidát | Znění (zkráceně) | Rozsah ověření | Novost | Stav důkazu |
