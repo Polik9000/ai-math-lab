@@ -6,7 +6,10 @@ Metrika (kandidáti, kteří prošli všemi kontrolami: rozsah, netriviální, n
 |---|---|---|
 | A. LCM/GCD řádků kombinatorických trojúhelníků | hotovo | A1, A2, A3 |
 | B. Statistiky na binárních slovech | hotovo | B2 |
-| C. Malé grafy a stromy (nauty) | další | – |
+| C. Malé grafy a stromy (nauty) | hotovo, bez kandidáta | – (C1 vyvrácen, C2 známé) |
+| D. Numerické pologrupy | další | – |
+
+Stagnace: oblastí bez nového kandidáta po sobě: **1** (C). Konec při 3.
 
 ## Oblast A (hotovo)
 - Prohledáno ~55 trojúhelníků (lcm i gcd řádku) fitem p-adických valuací (`scripts/a_lcm_rows.py`, `results/a_search.txt`).
@@ -26,6 +29,13 @@ Metrika (kandidáti, kteří prošli všemi kontrolami: rozsah, netriviální, n
   - max LY = ⌊n²/4⌋+2 – známé (Glen–Simpson–Smyth, arXiv:1701.00928). max PL – v OEIS A090701 (Ravsky).
   - BORD + LUB ≤ n, PER + BORD ≤ n, LPF + PL ≤ n+1, PL + LPS ≤ n+1, LRF + SAW ≤ n, LRF + PL ≤ n, BORD + PL ≤ n – triviální nebo slabé (těsné jen na 0^n), mají důkaz na jeden či dva řádky.
   - ONES + PL ≤ n+1 (tj. PL ≤ min(#0,#1)+1) – nezkoumáno do hloubky; pravděpodobně snadné. Zapsáno do NEXT.md.
+
+## Oblast C (hotovo, bez kandidáta)
+- Stromy n ≤ 14 (28 invariantů, `scripts/c_trees.py`), souvislé grafy n ≤ 8 (`scripts/c_graphs.py`), C checker `scripts/c_domcount.c`, polynomy 9 rodin množin `scripts/c_polys.c` + `scripts/c_poly_search.py`.
+- Dvojice X ≤ Y na stromech (`results/c_trees_pairs.txt`): vše buď triviální (i(T) ≤ dom(T): doplněk nezávislé množiny je vrcholové pokrytí, tedy dominující; mis ≤ mindom; γ ≤ α; König), nebo známé.
+- **C1 vyvrácen:** mindom ≤ tdom s rovností jen pro korony H∘K1. Platí na všech 11 716 571 souvislých grafech n = 10 a na stromech n ≤ 14, ale stromy n = 15 (2×) a n = 17 (5×) jsou protipříklady. Viz `candidates/C1-mindom-vs-tdom.md`, `results/c1_counterexamples.txt`.
+- **C2 známé:** D(G,−1) = (−1)^{α(G)} pro chordální G. Plyne z Taylanovy věty (dominance complex chordálního grafu ≃ S^{τ−1}, citováno jako Věta 4.5 v arXiv:2312.02639); pro lesy Marietti–Testa arXiv:math/0703351. Viz `candidates/C2-domination-polynomial-at-minus-one.md`.
+- Dále známé: TDOM(F,−1) ∈ {0,1} (Hu a kol., arXiv:1607.00400, Věta 7); IND(T,−1) ∈ {−1,0,1}; CDOM(T,−1) = 0 je triviální.
 
 ## Prostředí
 - nauty 2.9.3 a Lean 4.37.1 nainstalovány do scratchpadu (mimo repozitář).

@@ -1,0 +1,6 @@
+== connected-graphs: 12111 graphs, n = 3..8
+-- value sets of F(x) per n (shown when every n has <= 4 distinct values)
+-- F(1) mod m constant on each n
+  DOM(1) mod 2: {3: 1, 4: 1, 5: 1, 6: 1, 7: 1, 8: 1}
+-- relations F(-1) = a G(-1) + b on all graphs (a = +-1)
+-- products / sign relations F(-1)*G(-1) constant

@@ -1,0 +1,16 @@
+# C1 counterexamples: trees with mindom > tdom (graph6), from scripts/bin/c_domcount on all trees n=11..17
+n=15 VIOLATION NhOI?D??K??@?@?A??G mindom=173 tdom=168
+n=15 VIOLATION NhOI?E??G?_C?@?G??G mindom=177 tdom=160
+n=17 VIOLATION PhC_H?@_??_@?C_???K????C mindom=354 tdom=352
+n=17 VIOLATION PhOI?D??I??@_???_?G?C??C mindom=349 tdom=328
+n=17 VIOLATION PhOI?D??K??@?@?A??G?O??C mindom=361 tdom=304
+n=17 VIOLATION PhOI?D??K??@?@?A??K????C mindom=256 tdom=255
+n=17 VIOLATION PhOI?E??G?_C?@?G??K????C mindom=256 tdom=243
+# structure: degree sequence, and (non-leaf vertex: number of pendant paths of length 2 hanging from it)
+# NhOI?D??K??@?@?A??G: degseq [5, 3, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1]; every leaf on a pendant P2: True; pendant-P2 counts at hubs: [4, 2]; other vertices: 3
+# NhOI?E??G?_C?@?G??G: degseq [4, 4, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1]; every leaf on a pendant P2: True; pendant-P2 counts at hubs: [3, 3]; other vertices: 3
+# PhC_H?@_??_@?C_???K????C: degseq [4, 4, 3, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1]; every leaf on a pendant P2: False; pendant-P2 counts at hubs: [3, 3, 1]; other vertices: 3
+# PhOI?D??I??@_???_?G?C??C: degseq [6, 3, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1]; every leaf on a pendant P2: True; pendant-P2 counts at hubs: [5, 2]; other vertices: 3
+# PhOI?D??K??@?@?A??G?O??C: degseq [5, 4, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1]; every leaf on a pendant P2: True; pendant-P2 counts at hubs: [4, 3]; other vertices: 3
+# PhOI?D??K??@?@?A??K????C: degseq [5, 3, 3, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1]; every leaf on a pendant P2: True; pendant-P2 counts at hubs: [4, 2, 1]; other vertices: 3
+# PhOI?E??G?_C?@?G??K????C: degseq [4, 4, 3, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1]; every leaf on a pendant P2: True; pendant-P2 counts at hubs: [3, 3, 1]; other vertices: 3

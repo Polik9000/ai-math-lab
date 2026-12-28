@@ -1,0 +1,2 @@
+VIOLATION PhOI?E??G?_C?@?G??K????C mindom=256 tdom=243
+skipped(disconnected or n<3) 0  graphs 15421  mindom>tdom 1  equality 0  equality&corona 0  coronas 0  non-corona equality 0  sum_mindom 1468886 sum_tdom 37616281

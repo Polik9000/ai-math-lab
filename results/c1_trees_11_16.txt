@@ -1,0 +1,6 @@
+n=11 skipped(disconnected or n<3) 0  graphs 235  mindom>tdom 0  equality 0  equality&corona 0  coronas 0  non-corona equality 0  sum_mindom 4343 sum_tdom 35357
+n=12 skipped(disconnected or n<3) 0  graphs 551  mindom>tdom 0  equality 6  equality&corona 6  coronas 6  non-corona equality 0  sum_mindom 13480 sum_tdom 130828
+n=13 skipped(disconnected or n<3) 0  graphs 1301  mindom>tdom 0  equality 0  equality&corona 0  coronas 0  non-corona equality 0  sum_mindom 41853 sum_tdom 487446
+n=14 skipped(disconnected or n<3) 0  graphs 3159  mindom>tdom 0  equality 11  equality&corona 11  coronas 11  non-corona equality 0  sum_mindom 134213 sum_tdom 1869690
+n=15 skipped(disconnected or n<3) 0  graphs 7741  mindom>tdom 2  equality 0  equality&corona 0  coronas 0  non-corona equality 0  sum_mindom 433247 sum_tdom 7241149
+n=16 skipped(disconnected or n<3) 0  graphs 19320  mindom>tdom 0  equality 23  equality&corona 23  coronas 23  non-corona equality 0  sum_mindom 1426440 sum_tdom 28594906

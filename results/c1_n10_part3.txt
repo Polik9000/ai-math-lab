@@ -1,0 +1,1 @@
+graphs 3059480  mindom>tdom 0  equality 20  equality&corona 20  coronas 20  non-corona equality 0  sum_mindom 86876910 sum_tdom 1880683692
