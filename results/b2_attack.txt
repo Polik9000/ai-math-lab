@@ -1,0 +1,46 @@
+SAM vs brute mismatches: 0
+mode brute: 4500 words, max length 39, failures 0
+mode exhaust: 381963 words, max length 12, failures 0
+mode random: 3000 words, max length 59944, failures 0
+mode struct: 6581 words, max length 50001, failures 0
+mode climb: 16040 words, max length 59, failures 0
+climb 0 sigma 2 n 45 max MAW found 41 ratio 0.911
+climb 1 sigma 2 n 10 max MAW found 10 ratio 1.0
+climb 2 sigma 2 n 38 max MAW found 34 ratio 0.895
+climb 3 sigma 4 n 28 max MAW found 70 ratio 2.5
+climb 4 sigma 2 n 10 max MAW found 9 ratio 0.9
+climb 5 sigma 2 n 59 max MAW found 54 ratio 0.915
+climb 6 sigma 2 n 37 max MAW found 33 ratio 0.892
+climb 7 sigma 2 n 34 max MAW found 31 ratio 0.912
+climb 8 sigma 3 n 30 max MAW found 56 ratio 1.867
+climb 9 sigma 2 n 22 max MAW found 20 ratio 0.909
+climb 10 sigma 3 n 57 max MAW found 97 ratio 1.702
+climb 11 sigma 4 n 29 max MAW found 75 ratio 2.586
+climb 12 sigma 2 n 20 max MAW found 18 ratio 0.9
+climb 13 sigma 3 n 19 max MAW found 34 ratio 1.789
+climb 14 sigma 4 n 23 max MAW found 61 ratio 2.652
+climb 15 sigma 2 n 23 max MAW found 21 ratio 0.913
+climb 16 sigma 4 n 36 max MAW found 93 ratio 2.583
+climb 17 sigma 4 n 21 max MAW found 59 ratio 2.81
+climb 18 sigma 3 n 55 max MAW found 95 ratio 1.727
+climb 19 sigma 4 n 11 max MAW found 27 ratio 2.455
+climb 20 sigma 4 n 51 max MAW found 128 ratio 2.51
+climb 21 sigma 3 n 50 max MAW found 84 ratio 1.68
+climb 22 sigma 3 n 45 max MAW found 79 ratio 1.756
+climb 23 sigma 4 n 31 max MAW found 77 ratio 2.484
+climb 24 sigma 2 n 58 max MAW found 52 ratio 0.897
+climb 25 sigma 2 n 39 max MAW found 36 ratio 0.923
+climb 26 sigma 3 n 47 max MAW found 81 ratio 1.723
+climb 27 sigma 4 n 10 max MAW found 24 ratio 2.4
+climb 28 sigma 4 n 33 max MAW found 82 ratio 2.485
+climb 29 sigma 3 n 33 max MAW found 57 ratio 1.727
+climb 30 sigma 2 n 10 max MAW found 10 ratio 1.0
+climb 31 sigma 3 n 49 max MAW found 84 ratio 1.714
+climb 32 sigma 2 n 46 max MAW found 42 ratio 0.913
+climb 33 sigma 2 n 41 max MAW found 38 ratio 0.927
+climb 34 sigma 4 n 19 max MAW found 51 ratio 2.684
+climb 35 sigma 4 n 26 max MAW found 70 ratio 2.692
+climb 36 sigma 2 n 44 max MAW found 40 ratio 0.909
+climb 37 sigma 2 n 47 max MAW found 42 ratio 0.894
+climb 38 sigma 3 n 29 max MAW found 48 ratio 1.655
+climb 39 sigma 2 n 32 max MAW found 28 ratio 0.875

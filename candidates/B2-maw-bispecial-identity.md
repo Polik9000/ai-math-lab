@@ -1,5 +1,37 @@
 # B2: Počet minimálních absentních slov = σ + Σ přes bispeciální faktory
 
+## VERDIKT (revize, 2. běh): **PŘEŽIL** – 4 nezávislé kontroly prošly; novost neověřena (klíčové zdroje nedostupné), Lean ne
+Tvrzení ani důkaz se vyvrátit nepodařilo. Skeptická poznámka: důkaz má pět krátkých kroků ze standardních ingrediencí
+(počet MAW tvaru aub pro pevné u, Cassaignova teleskopická suma). Je proto **velmi pravděpodobné, že jde o známý nebo
+folklórní fakt**. Oba zdroje, kde by nejspíš byl (Mignosi–Restivo–Sciortino 2002 a Carpi–de Luca 2001), jsou nedostupné (HTTP 403).
+
+| # | Kontrola | Čím | Výsledek |
+|---|---|---|---|
+| 1 | Literatura | `results/novelty/B2_revision_literature.md`: CMR 1998 (celý), Fici 2006 (disertace), Fici–Restivo–Rizzo 2017, Fici 2412.21145, Fici–Gawrychowski; arXiv a HAL API | identita nenalezena. MRS 2002, Carpi–de Luca 2001, Béal–Mignosi–Restivo 1996, Fici 2011, Charalampopoulos–Crochemore–Pissis 2018: **nedostupné** |
+| 2 | Ruční audit důkazu řádek po řádku | tabulka níže | žádná díra |
+| 3 | Kroky důkazu na konkrétních slovech | `scripts/b2_proof_audit.py`, `results/b2_proof_audit.txt`: všechna binární slova n ≤ 10 (pro σ = 2 i 3) a 3 000 náhodných slov σ ∈ {3, 4} | každý krok 1–5 zvlášť: 0 selhání (např. krok 1: 70 615 délek, krok 5: 46 558 faktorů s L(u) = ∅) |
+| 4 | Protipříklady, nová implementace z jiného zdroje: obě strany ze sufixového automatu (počet MAW algoritmem MF-trie z CMR 1998; \|L\| = počet dětí ve stromu sufixových odkazů, \|R\| = výstupní stupeň) | `scripts/b2_attack.py`, `results/b2_attack.txt`: vyčerpávajícím výčtem σ = 3 do n = 12, σ = 4 do n = 9, σ = 5 do n = 7, σ = 6 do n = 6 (381 963 slov); 3 000 náhodných slov do délky 59 944, σ až 28, část s chybějícími písmeny a s nízkou entropií; 6 581 strukturovaných slov (Fibonacci, Thue–Morse, sturmovská, de Bruijn, periodická s poruchami, a^k b a^k) do délky 50 001; hill climbing ke slovům s maximem MAW (40 běhů, 16 040 slov, binárně dosaženo MAW = n) | 0 selhání |
+| 5 | Křížová kontrola implementace | `b2_attack.py brute`: automat proti definici (všechny vlastní faktory) na 4 500 náhodných slovech | 0 nesouladů |
+| – | Lean | nezkoušeno: formalizace faktorů konečného slova a bijekcí z kroku 1 je odhadem stovky řádků; viz `BLOCKED.md` | neověřeno |
+
+### Audit důkazu
+| Krok | Hodnocení | Poznámka |
+|---|---|---|
+| 1: Σ\|L\| = Σ\|R\| = f_{k+1}, Σ\|E\| = f_{k+2} | OK | faktor délky k+1 = au jednoznačně; přípona faktoru je faktor |
+| 2: teleskopická suma = 1 − f_1 | OK | součet je konečný, protože f_k = 0 pro k > n |
+| 3: MAW = chybějící písmena + slova aub s au, ub ∈ F, aub ∉ F | OK | vlastní faktor aub vynechá první nebo poslední písmeno; E(u) ⊆ L(u) × R(u) |
+| 4: algebra | OK | \|L\|\|R\| − \|E\| = (\|L\|−1)(\|R\|−1) + (\|L\|+\|R\|−1−\|E\|) |
+| 5: okrajové členy | OK | L(u) = ∅ ⇒ u ≠ ε (w je neprázdné) a všechny výskyty začínají na pozici 0, tedy jediný výskyt |
+| binární důsledek | OK | \|L\| = \|R\| = 2 u bispeciálních |
+
+Neauditováno (mimo samotné tvrzení): věta v části „Důsledek“, že maximalizátorů MAW je 6 pro n ≥ 7 a 8 pro n = 6.
+Přiřazení mezí ke zdrojům sedí s Ficim (arXiv:2412.21145): „at most n − 2 distinct bispecial factors [Carpi–de Luca,
+de Luca, Raffinot]“ a „a binary word of length n > 2 has at most n distinct minimal forbidden factors [MRS 2002]“.
+Fici uvádí pro slova 0011 a 001011 obě čísla (3 = 1+2, 6 = 4+2), ale nespojuje je.
+
+---
+## Původní záznam (1. běh, ponechán beze změn)
+
 **Stav:** prošel kontrolami (rozsah, netriviální, novost označena). Důkaz sepsán (AI, pokus 1), **neověřen Leanem ani člověkem**.
 
 ## Znění

@@ -1,0 +1,11 @@
+[abs:"minimal forbidden" AND abs:special] 5 hits
+    1109.6675v1 Interval Graphs with Containment Restrictions
+    1204.1672v4 A Characterization of Bispecial Sturmian Words
+    1807.07372v2 On some special classes of contact $B_0$-VPG graphs
+    1004.4839v1 On the singularity of some special components of Springer fibers
+    2006.00099v1 Structural characterization of some problems on circle and interval graphs
+[abs:"minimal absent" AND abs:special] 0 hits
+[abs:"forbidden factors" AND abs:bispecial] 0 hits
+[ti:"minimal forbidden factors of circular words"] 1 hits
+    1707.04450v3 Minimal Forbidden Factors of Circular Words
+[abs:"extended special factors"] 0 hits

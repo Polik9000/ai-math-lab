@@ -1,0 +1,13 @@
+binární slova n ≤ 10 (σ = 2 a 3) + 3 000 náhodných slov σ ∈ {3, 4}, n < 18
+  1: Σ|L(u)| = f_{k+1}: 70615 případů, selhání 0
+  1: Σ|R(u)| = f_{k+1}: 70615 případů, selhání 0
+  1: Σ|E(u)| = f_{k+2}: 70615 případů, selhání 0
+  2: Σ(|E|−|L|−|R|+1) = 1 − f_1: 7092 případů, selhání 0
+  3: E(u) ⊆ L(u)×R(u): 7092 případů, selhání 0
+  3: MAW = (σ − f_1) + Σ(|L||R| − |E|): 7092 případů, selhání 0
+  3: MAW délky ≥ 2 ⟺ aub s au, ub ∈ F, aub ∉ F: 7092 případů, selhání 0
+  4: MAW = σ − 1 + Σ_u (|L|−1)(|R|−1): 7092 případů, selhání 0
+  5: L(u) = ∅ ⇒ u neprázdné, jediný výskyt, |R(u)| ≤ 1: 46558 případů, selhání 0
+  5: L(u) = ∅ a R(u) = ∅ ⟺ u = w: 46558 případů, selhání 0
+  5: R(u) = ∅ ⇒ jediný výskyt, |L(u)| ≤ 1: 46426 případů, selhání 0
+  závěr: MAW = σ + Σ_bisp (|L|−1)(|R|−1): 7092 případů, selhání 0
