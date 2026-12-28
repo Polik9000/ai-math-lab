@@ -1,0 +1,36 @@
+mode brute: 153 cases, max n = 40, max m = 5, failures 0
+mode knap: 9391 cases, max n = 120, max m = 8, failures 0
+mode random: 200 cases, max n = 59727, max m = 199, failures 0
+mode ppow: 1002 cases, max n = 32768, max m = 169, failures 0
+mode climb: 30 cases, max n = 5059, max m = 162, failures 0
+climb 0 local min slack 1 at (4898, 36)
+climb 1 local min slack 0 at (343, 49)
+climb 2 local min slack 0 at (509, 2)
+climb 3 local min slack 0 at (4143, 2)
+climb 4 local min slack 1 at (1308, 59)
+climb 5 local min slack 0 at (2201, 9)
+climb 6 local min slack 0 at (2258, 9)
+climb 7 local min slack 1 at (2016, 134)
+climb 8 local min slack 2 at (1027, 148)
+climb 9 local min slack 1 at (1243, 31)
+climb 10 local min slack 4 at (5059, 58)
+climb 11 local min slack 0 at (4239, 53)
+climb 12 local min slack 0 at (4259, 68)
+climb 13 local min slack 1 at (2665, 95)
+climb 14 local min slack 0 at (3864, 84)
+climb 15 local min slack 0 at (3270, 13)
+climb 16 local min slack 1 at (2418, 162)
+climb 17 local min slack 1 at (822, 9)
+climb 18 local min slack 0 at (1047, 131)
+climb 19 local min slack 3 at (709, 49)
+climb 20 local min slack 0 at (2159, 70)
+climb 21 local min slack 0 at (810, 81)
+climb 22 local min slack 0 at (1668, 21)
+climb 23 local min slack 1 at (1294, 26)
+climb 24 local min slack 1 at (1617, 62)
+climb 25 local min slack 2 at (637, 89)
+climb 26 local min slack 1 at (4026, 77)
+climb 27 local min slack 1 at (4852, 60)
+climb 28 local min slack 0 at (3409, 7)
+climb 29 local min slack 0 at (1329, 89)
+mode climb: 30 cases, max n = 5059, max m = 162, failures 0

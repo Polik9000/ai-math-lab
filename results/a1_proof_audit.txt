@@ -1,0 +1,9 @@
+n ≤ 200, m ≤ 16
+  K1 v_p(pravá strana) = Σ β_i: 81127 případů, selhání 0
+  K3 ⌊n/q⌋ − Σ⌊k_t/q⌋ ≤ β (každá úroveň): 33249 případů, selhání 0
+  K4 Q ≥ m, (Q = m ⇒ r > 0): 81127 případů, selhání 0
+  K4 Q ≤ mp − [r>0]: 81127 případů, selhání 0
+  K4 Q v dosažitelném rozsahu: 81127 případů, selhání 0
+  K4 1 ≤ x_t ≤ pP, Σ x_t = S: 81127 případů, selhání 0
+  K4 Σ⌈x_t/q⌉ = max(m, ⌈S/q⌉): 193311 případů, selhání 0
+  K4 rozložení k_t dosahuje v_p(pravá strana): 81127 případů, selhání 0

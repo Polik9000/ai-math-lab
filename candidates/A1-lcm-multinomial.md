@@ -1,5 +1,35 @@
 # A1: LCM multinomických koeficientů s nejvýše m částmi
 
+## VERDIKT (revize, 2. běh): **PŘEŽIL** – 4 nezávislé kontroly prošly; novost neověřena, Lean ne
+Pokus tvrzení vyvrátit nebo najít díru v důkazu nebyl úspěšný. To z něj **nedělá ověřený výsledek**: důkaz je stále jen
+AI-důkaz bez Leanu a bez lidské kontroly.
+
+| # | Kontrola | Čím | Výsledek |
+|---|---|---|---|
+| 1 | Literatura | `results/novelty/A_revision_literature.md` (Farhi, Hong, Guo, Bousla–Farhi, Farhi 1002.1383, MSE; OEIS, arXiv, Stack Exchange API) | multinomickou verzi jsem nenašel; Google Scholar nedostupný (403) |
+| 2 | Ruční audit důkazu řádek po řádku | tabulka níže | žádná díra |
+| 3 | Kroky důkazu na konkrétních hodnotách | `scripts/a1_proof_audit.py 200 16`, `results/a1_proof_audit.txt` | K1 (81 127), K3 na všech rozloženích pro n ≤ 12, m ≤ 4 (33 249), K4 (81 127 konstrukcí, 193 311 úrovní): 0 selhání |
+| 4 | Protipříklady, nová implementace levé strany: maximální počet přenosů při sčítání m čísel v soustavě o základu p, DP s přenosem jako stavem | `scripts/a1_attack.py`, `results/a1_attack.txt`: náhodně n ≤ 59 727, m ≤ 199 (200 dvojic, všechna p ≤ n+m); n+m u mocnin p ∈ {2,3,5,7,13}, m ∈ {2, 3, p−1, p, p+1, p², 2p+1, 50} (1 002); hill climbing na nejmenší rezervu kroku 4 (30) | 0 selhání |
+| 5 | Křížové kontroly levé strany | `a1_attack.py brute`: přímo velkými čísly přes všechna rozložení, m ≤ 5, n ≤ 40 (153 dvojic); `a1_attack.py knap`: DP přenosů proti max-plus batohu nad ciferným součtem (9 391 trojic n ≤ 120, m ≤ 8) | 0 selhání / 0 nesouladů |
+| – | Lean | nezkoušeno; viz `BLOCKED.md` | neověřeno |
+
+### Audit důkazu
+| Krok | Hodnocení | Poznámka |
+|---|---|---|
+| 1: v_p(pravá strana) = Σ β_i | OK | záměna sčítání j ↔ i; #{j ≤ m−1 : p^i | n+j} = ⌊N/q⌋ − ⌊n/q⌋ |
+| 2: Legendre | OK | |
+| 3: horní mez | OK | ⌊(x−1)/q⌋ = ⌈x/q⌉ − 1 pro x ≥ 1; Σ⌈x_t/q⌉ ≥ max(m, ⌈S/q⌉); ⌈(N+1)/q⌉ = ⌊N/q⌋ + 1 |
+| 4: existence e, Q ≥ m, Q ≤ mp − [r>0] | OK | z ⌈S/P⌉ > m a ⌈S/(pP)⌉ ≤ m |
+| 4: volba y_t | OK | rozsah součtů [m−1+[r=0], mp−[r>0]] obsahuje Q; mezihodnoty dosažitelné po jedné |
+| 4: rovnost na úrovních i ≤ e a i > e | OK | pro i ≤ e: q | P; pro i > e: x_t ≤ pP ≤ q |
+| 5: závěr přes valuace | OK | n = 0 zvlášť; prvočísla p > N mají obě valuace 0 |
+
+**Co zůstává neověřeno:** formální důkaz a novost. Pro m = 2 jde o Farhiho identitu. Multinomická verze je tak přímočaré
+zobecnění (stejná technika po prvočíslech), že je spíš pravděpodobné, že je známá. Hledání ji ale nenašla.
+
+---
+## Původní záznam (1. běh, ponechán beze změn)
+
 **Stav:** prošel kontrolami (rozsah, netriviální, novost označena). Důkaz sepsán (AI), **neověřen Leanem ani člověkem**.
 
 ## Znění
@@ -72,8 +102,8 @@ binomické/multinomické koeficienty → u-binomické, L(x) → lcm(u_1, …, u_
 - Test na úrovni valuací (`scripts/f_chain_test.py`, `results/f_chain_test.txt`): pro prvočíslo p je p^e | u_n ⟺ r_e | n
   pro řetězec r_1 | r_2 | …, takže v_p(u_n) = #{e : r_e | n}. Identita byla ověřena pro 168 řetězců
   (108 tvaru (z,…,z, zp, zp², …) jako u Lucasových posloupností a 60 s náhodnými podíly), n < 36: 0 selhání.
-- Farhiho identitu samotnou pro tyto posloupnosti dokázali Bousla a Farhi (arXiv:1907.06700, zmíněno ve výsledcích
-  web search; článek zde nebyl otevřen). Zobecnění tohoto kandidáta se v hledáních nenašlo.
+- Farhiho identitu samotnou pro tyto posloupnosti dokázali Bousla a Farhi (arXiv:1907.06700, Věta 2.1; v revizi
+  otevřeno a přečteno). Zobecnění tohoto kandidáta se v hledáních nenašlo.
 - Důkaz pro obecné řetězce nebyl přezkoumán (TODO): konstrukce v důkazu A1 pracuje s ciframi v soustavě o základu p
   a je potřeba ověřit, že stačí dělitelnost r_j | r_{j+1}.
 
