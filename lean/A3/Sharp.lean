@@ -133,8 +133,49 @@ theorem sharp : SharpStatement := by
   rw [h'] at this
   exact lt_irrefl _ this
 
+/-- The last row `N = 3·2^r − 1` has Farhi bound at most `1`. -/
+lemma rowBound_last_le {r N : ℕ} (hN : N + 1 = 3 * 2 ^ r) : rowBound 2 N ≤ 1 := by
+  have hM1 : 1 ≤ 2 ^ r := Nat.one_le_two_pow
+  have hpow2 : 2 ^ (r + 2) = 4 * 2 ^ r := by rw [pow_add]; ring
+  have hlog : Nat.log 2 (N + 1) < r + 2 := Nat.log_lt_of_lt_pow (by omega) (by omega)
+  have hv : r ≤ (N + 1).factorization 2 :=
+    (Nat.prime_two.pow_dvd_iff_le_factorization (by omega)).mp (hN ▸ Dvd.intro_left 3 rfl)
+  rw [rowBound]
+  omega
+
+/-- **Exact deficit** („v₂ levé strany je o 1 menší“): `v₂(lhs) + 1 = v₂(rhs)` for `c = 2^r + 2`,
+`n = 2c − 6`.  The lower bound uses `k*` (`kstar_ge` with `c − 1 = 2^r + 1` rows, where `2(c−1) ≤ n + 5`
+holds) and `rowBound_last_le` for the last row. -/
+theorem sharp_deficit (r : ℕ) :
+    (lhs (2 * (2 ^ r + 2) - 6) (2 ^ r + 2)).factorization 2 + 1
+      = (rhsNat (2 * (2 ^ r + 2) - 6) (2 ^ r + 2)).factorization 2 := by
+  have hlt := sharp_factorization r
+  have hM1 : 1 ≤ 2 ^ r := Nat.one_le_two_pow
+  generalize hn : 2 * (2 ^ r + 2) - 6 = n at hlt
+  have hn2 : n + 2 = 2 * 2 ^ r := by omega
+  rw [lhs_factorization, rhsNat_factorization Nat.prime_two] at hlt ⊢
+  refine le_antisymm hlt ?_
+  have hmem : kstar 2 n ∈ Finset.range (n + 1) :=
+    Finset.mem_range.mpr (Nat.lt_succ_of_le (kstar_le 2 n))
+  have hle : ∑ t ∈ Finset.range (2 ^ r + 2), ((n + t).choose (kstar 2 n)).factorization 2
+      ≤ (Finset.range (n + 1)).sup fun k => ∑ t ∈ Finset.range (2 ^ r + 2), ((n + t).choose k).factorization 2 :=
+    Finset.le_sup (f := fun k => ∑ t ∈ Finset.range (2 ^ r + 2), ((n + t).choose k).factorization 2) hmem
+  have hs1 : ∑ t ∈ Finset.range (2 ^ r + 2), ((n + t).choose (kstar 2 n)).factorization 2
+      = ∑ t ∈ Finset.range (2 ^ r + 1), ((n + t).choose (kstar 2 n)).factorization 2
+        + ((n + (2 ^ r + 1)).choose (kstar 2 n)).factorization 2 := Finset.sum_range_succ _ _
+  have hs2 : ∑ t ∈ Finset.range (2 ^ r + 2), rowBound 2 (n + t)
+      = ∑ t ∈ Finset.range (2 ^ r + 1), rowBound 2 (n + t) + rowBound 2 (n + (2 ^ r + 1)) :=
+    Finset.sum_range_succ _ _
+  have h1 : ∑ t ∈ Finset.range (2 ^ r + 1), rowBound 2 (n + t)
+      ≤ ∑ t ∈ Finset.range (2 ^ r + 1), ((n + t).choose (kstar 2 n)).factorization 2 :=
+    Finset.sum_le_sum fun t ht => kstar_ge Nat.prime_two (by omega) (Finset.mem_range.mp ht)
+  have h2 : rowBound 2 (n + (2 ^ r + 1)) ≤ 1 := rowBound_last_le (r := r) (by omega)
+  omega
+
 end A3
 
+#print axioms A3.rowBound_last_le
+#print axioms A3.sharp_deficit
 #print axioms A3.sharp_row0
 #print axioms A3.sharp_rowlast
 #print axioms A3.sharp_factorization

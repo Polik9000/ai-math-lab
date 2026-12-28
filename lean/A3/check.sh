@@ -7,7 +7,7 @@ set -euo pipefail
 MATHLIB=$(cd "$1" && pwd); shift
 ROOT=$(cd "$(dirname "$0")/.." && pwd)          # the `lean/` directory; module `A3.X` is `lean/A3/X.lean`
 OUT=$ROOT/.build; mkdir -p "$OUT/A3"
-MODS=${*:-Statement StatementCheck Kummer Farhi KStar Valuation Main Sharp}
+MODS=${*:-Statement StatementCheck Kummer Farhi KStar Valuation Main Sharp SharpInstances}
 cd "$MATHLIB"
 for m in $MODS; do
   echo "== A3.$m"
