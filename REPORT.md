@@ -2,14 +2,23 @@
 
 ## Revize kandidátů (2. běh: pokus kandidáty vyvrátit)
 Cílem bylo zjistit, kteří kandidáti přežijí, ne je potvrdit. Verdikty: ZNÁMÉ / VYVRÁCENO / DÍRA V DŮKAZU / PŘEŽIL.
+„PŘEŽIL“ znamená jen, že se vyvrátit nepodařilo. **Žádný z přeživších důkazů není ověřený** (Lean ani člověk).
+Pro každý kandidát se použil kód nezávislý na skriptech 1. běhu: jiná implementace levé strany a samostatná kontrola každého kroku důkazu.
 
 | Kandidát | Verdikt | Co bylo ověřeno (a čím) | Co zůstává neověřeno |
 |---|---|---|---|
-| [D1](candidates/D1-gaps-as-sums-of-two-gaps.md) (vč. D2 = část (b)) | **ZNÁMÉ** | (a) = Oliveira 1991, Věty (1.1)(ii), (1.3); (b) = Oliveira 1991, Věta (1.7)(i) se stejnými výjimkami (článek přečten ze skenu GDZ). Lean 4 + Mathlib: (a) celé, (b) těžký směr, bez `sorry`. Audit důkazu: žádná díra, 1 nepřesná vedlejší poznámka (m = 3). Kroky na datech: 93 141 pologrup rodu ≤ 20, 0 selhání. Náhodné a cílené hledání: rod až 79 600, 0 protipříkladů | Lean: případ x = F v (b) přes počítání (F ≥ 2g − 2); Buchweitz 1976 a Komeda 1998 nedostupné |
-| A3 | (probíhá) | | |
-| A2 | (probíhá) | | |
-| A1 | (probíhá) | | |
-| B2 | (probíhá) | | |
+| [D1](candidates/D1-gaps-as-sums-of-two-gaps.md) (vč. D2 = část (b)) | **ZNÁMÉ** | (a) = Oliveira 1991, Věty (1.1)(ii), (1.3); (b) = Oliveira 1991, Věta (1.7)(i) se stejnými výjimkami (článek přečten ze skenu GDZ). **Lean 4 + Mathlib**: (a) celé, (b) těžký směr a opačný směr pro výjimky, bez `sorry`, jen standardní axiomy. Audit důkazu: žádná díra, 1 nepřesná vedlejší poznámka (m = 3). Každý krok na všech 93 141 pologrupách rodu ≤ 20: 0 selhání. Náhodné a cílené hledání (rod až 79 600): 0 protipříkladů | Lean: případ x = F v (b) ve tvaru přes počítání (F ≥ 2g − 2); Buchweitz 1976 a Komeda 1998 nedostupné |
+| [A3](candidates/A3-lcm-consecutive-rows.md) | **PŘEŽIL** (4 kontroly) | audit řádek po řádku (bez díry; těsné jen pro p = 2, n = 2^{E+1}−2, c = 2^E+1, což odpovídá ostrosti); kroky v kódu: n ≤ 400, c ≤ 60, 34 mil. kontrol řádků; nová implementace přes Legendre: okraj c ≤ 300, náhodně n ≤ 20 000, mocniny prvočísel, těsná rodina do n = 131 074, hill climbing; velká čísla c ≤ 8, n ≤ 259. Vše 0 selhání. Literatura: 7 článků a 4 otázky MSE, nic | novost (Google Scholar nedostupný); Lean; dodatek o posloupnostech se silnou dělitelností neauditován |
+| [A2](candidates/A2-lcm-box-partitions.md) | **PŘEŽIL** (4 kontroly) | audit (bez díry; jeden krok jen naznačen, doplněno: R_q = 0 pro q ∈ (n+c, n+2c−1]); kroky v kódu: n ≤ 120, c ≤ 20, 5,3 mil. případů; nová implementace (numpy, superfaktoriály): okraj c ≤ 400, náhodně n ≤ 15 000, c ≤ 599, mocniny prvočísel (c až 4 096), hill climbing; velká čísla z MacMahonova součinu c ≤ 5, n ≤ 30. Vše 0 selhání | novost (i pro Narayanova čísla, c = 2); Lean (MacMahonův vzorec v Mathlibu chybí) |
+| [A1](candidates/A1-lcm-multinomial.md) | **PŘEŽIL** (4 kontroly) | audit (bez díry); kroky v kódu: n ≤ 200, m ≤ 16 (81 127 konstrukcí); nová levá strana přes DP přenosů, křížově proti hrubé síle (m ≤ 5, n ≤ 40) a max-plus batohu (9 391 trojic); útoky n ≤ 59 727, m ≤ 199, mocniny prvočísel, hill climbing. Vše 0 selhání | novost (přímočaré zobecnění Farhiho identity, spíš známé); Lean |
+| [B2](candidates/B2-maw-bispecial-identity.md) | **PŘEŽIL** (4 kontroly), pravděpodobně folklór | audit (bez díry); každý krok na 7 092 slovech; obě strany ze sufixového automatu (počet MAW algoritmem MF-trie z CMR 1998): všechna slova σ = 3 do n = 12, σ = 4 do 9, σ = 5 do 7, σ = 6 do 6 (381 963), náhodná do délky 59 944, strukturovaná do 50 001, hill climbing; automat proti definici na 4 500 slovech. Vše 0 selhání. Přečteny CMR 1998, Ficiho disertace, Fici–Restivo–Rizzo, Fici 2412.21145: identita tam není | **MRS 2002 a Carpi–de Luca 2001 nedostupné (HTTP 403)**, a právě tam by identita nejspíš byla; Lean |
+
+**Metrika revize:** 5/5 kandidátů má konečný verdikt. ZNÁMÉ: 1 (D1). PŘEŽIL: 4 (A3, A2, A1, B2), každý se 4 nezávislými kontrolami
+správnosti (ruční audit, kontrola kroků kódem, útok novou implementací, přímý výpočet nebo křížová kontrola). VYVRÁCENO: 0.
+DÍRA V DŮKAZU: 0. Literatura u přeživších nic nenašla, ale novost **není** ověřená.
+
+Max. 5 pokusů o vyvrácení na kandidáta: u každého přeživšího proběhlo 5 rodin útoků (okraj meze, náhodné, cílené na mocniny
+prvočísel nebo strukturovaná slova, těsné případy důkazu, hill climbing).
 
 ## Původní tabulka (1. běh)
 
@@ -38,4 +47,5 @@ Nic z níže uvedeného není ověřený důkaz, dokud to nepotvrdí Lean nebo �
 Běh skončil podle pravidla stagnace: oblasti E, F a G po sobě nedaly nového kandidáta.
 Metrika: **5** kandidátů prošlo kontrolami rozsahu, triviálnosti a novosti (A1, A2, A3, B2, D1).
 Žádný důkaz není ověřený (Lean ani člověk); u všech pěti je sepsaný důkaz AI a Lean je TODO (Mathlib není k dispozici).
+*(Poznámka 2. běhu: Mathlib se podařilo nainstalovat a D1 je formalizováno, viz revize nahoře.)*
 Doporučené další kroky: viz `NEXT.md` (otevřené body) a „nečteno“ ve sloupci Novost.

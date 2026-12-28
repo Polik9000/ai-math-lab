@@ -1,5 +1,26 @@
 # NEXT
 
+## Revize (2. běh): konkrétní kroky pro člověka
+Seřazeno podle hodnoty. Nic z toho jsem neudělal; rozhodnutí jsou na člověku.
+
+1. **B2: otevřít dva nedostupné zdroje.** F. Mignosi, A. Restivo, M. Sciortino, *Words and forbidden factors*, TCS 273 (2002)
+   99–117, doi:10.1016/S0304-3975(00)00436-9 a A. Carpi, A. de Luca, *Words and special factors*, TCS 259 (2001) 145–182,
+   doi:10.1016/S0304-3975(99)00334-5. Oba jsou podle Unpaywall v otevřeném archivu Elsevier, v prohlížeči by měly jít otevřít;
+   automaticky vrací 403. Hledat identitu MAW = σ + Σ_{bisp}(|L|−1)(|R|−1) nebo binárně MAW = BS + 2. Pokud tam je,
+   změnit verdikt B2 na ZNÁMÉ. Dále G. Fici, TCS 412 (2011) 3604–3615 (speciální faktory a faktorové automaty).
+2. **A1–A3: rešerše s přístupem, který jsem neměl.** Google Scholar, zbMATH nebo MathSciNet: „least common multiple“
+   spolu s „multinomial“, „Narayana“, „plane partitions“, „product of binomial coefficients“, „consecutive rows“.
+   Prohlédnout citace Farhiho článku (Amer. Math. Monthly 116 (2009) 836–839) a Bously–Farhiho.
+3. **A1–A3: lidská kontrola důkazů.** Každý je po prvočíslech na 1–2 strany (A2 má nejdelší případový rozbor, krok 6).
+   Audit, tabulky kroků a skripty jsou v `candidates/A*.md`; kontrolní skripty jsou `scripts/a*_proof_audit.py`.
+4. **Lean pro A3 nebo A1** (nejkratší z přeživších). Mathlib má Kummera (`padicValNat_choose`) i Legendre. Chybí jen
+   bookkeeping v_p(lcm přes Finset) = max a konstrukce k*. Prostředí: `lean/README.md`.
+5. **D1: zkontrolovat Lean soubor** (`lake env lean lean/D1Gaps.lean` v adresáři Mathlibu, verze v `lean/README.md`) a porovnat
+   s Oliveirovým důkazem Věty 1.7. Kandidát se do metriky nového výsledku nepočítá (je známý).
+6. **Oprava starého bodu níže:** „D1(b) pro m = 3: 4 = 2+2 je vždy výjimka“ neplatí obecně. Platí jen, je-li 4 mezera menší
+   než F (např. ⟨3,4,5⟩ mezeru 4 nemá).
+
+
 ## Výběr oblastí a zdůvodnění
 
 **A. LCM a GCD řádků kombinatorických trojúhelníků** (aritmetické funkce na celých číslech) – HOTOVO (A1–A3)

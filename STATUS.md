@@ -1,11 +1,13 @@
 # STATUS
 
-## Revize (2. běh) – pokus vyvrátit kandidáty D1, A3, A2, A1, B2
-- D1 (vč. D2): **ZNÁMÉ** (Oliveira 1991). Lean formalizace hotová (`lean/D1Gaps.lean`). Hotovo.
-- A3, A2, A1, B2: čekají.
-- Metrika revize: kandidátů s konečným verdiktem **1/5**.
+## Revize (2. běh) – pokus vyvrátit kandidáty D1, A3, A2, A1, B2 – HOTOVO
+- D1 (vč. D2): **ZNÁMÉ** (Oliveira 1991, Věty 1.1/1.3 a 1.7). Lean formalizace hotová (`lean/D1Gaps.lean`).
+- A3: **PŘEŽIL** (4 kontroly). A2: **PŘEŽIL** (4 kontroly). A1: **PŘEŽIL** (4 kontroly).
+- B2: **PŘEŽIL** (4 kontroly), pravděpodobně folklór; MRS 2002 a Carpi–de Luca 2001 nedostupné.
+- Metrika revize: kandidátů s konečným verdiktem **5/5**. Vyvráceno 0, díra v důkazu 0.
+- Žádný důkaz kromě D1 (Lean) není ověřený. Kroky pro člověka: `NEXT.md`, část „Revize“.
 
-
+### Metrika 1. běhu (před revizí)
 Metrika (kandidáti, kteří prošli všemi kontrolami: rozsah, netriviální, novost ověřena/označena): **5**
 
 | Oblast | Stav | Kandidáti |
