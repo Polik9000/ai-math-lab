@@ -1,24 +1,38 @@
-# A3 Lean: #print axioms po každém modulu (Lean v4.38.0-rc2, Mathlib d3bea86e)
+# A3 Lean: `#print axioms`
+
+Lean v4.38.0-rc2, Mathlib d3bea86ece979a8fe0aa59f535a44c34b8ddef21. Čisté sestavení všech modulů (`lean/A3/check.sh`, 2026-12-28): exit 0, 41 s, 0 chyb, 0 varování.
+Standardní axiomy Lean: propext, Classical.choice, Quot.sound. Žádný sorryAx, žádný Lean.ofReduceBool (native_decide), žádné vlastní axiomy.
+
+
+## A3.Statement (jen definice, nic k tisku)
+
+## A3.StatementCheck (jen `example`, nic k tisku)
+
 ## A3.Kummer
 'A3.mod_eq_pred_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A3.carry_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A3.kummer' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A3.card_not_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+
 ## A3.Farhi
 'A3.farhi_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A3.farhi_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+
 ## A3.KStar
 'A3.kstar_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A3.no_level_E2' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A3.key_ineq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A3.kstar_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+
 ## A3.Valuation
 'A3.rhs_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A3.lhs_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A3.rhsNat_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+
 ## A3.Main
 'A3.lhs_eq_rhsNat' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A3.statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+
 ## A3.Sharp
 'A3.rowBound_last_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A3.sharp_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -26,6 +40,7 @@
 'A3.sharp_rowlast' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A3.sharp_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A3.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+
 ## A3.SharpInstances
 'A3.direct_r0' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A3.direct_r1' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -34,5 +49,56 @@
 'A3.direct_r4' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A3.direct_r5' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A3.direct_r6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.direct_r7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.viaProof_r7' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+## A3.Todo (prázdný, nic k tisku)
+
+## A3.Axioms: všechna lemmata a věty (47 deklarací), z jednoho souboru po importu všech modulů
+'A3.mod_eq_pred_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.carry_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.kummer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.card_not_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.log_lt_log_succ_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.farhi_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.farhi_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.kstar_le' depends on axioms: [propext]
+'A3.kstar_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.lt_pow_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.no_level_E2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.key_ineq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.kstar_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.factorization_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.L_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.dvd_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.rhs_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.rhsNat_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.prod_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.lhs_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.lhs_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.sum_Icc_eq_sum_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.rhsNat_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.lhs_eq_rhsNat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.sharp_row0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.sharp_rowlast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.sharp_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.rowBound_last_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.sharp_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.direct_r0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.viaProof_r0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.direct_r1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.viaProof_r1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.direct_r2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.viaProof_r2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.direct_r3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.viaProof_r3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.direct_r4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.viaProof_r4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.direct_r5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.viaProof_r5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.direct_r6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.viaProof_r6' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A3.direct_r7' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A3.viaProof_r7' depends on axioms: [propext, Classical.choice, Quot.sound]

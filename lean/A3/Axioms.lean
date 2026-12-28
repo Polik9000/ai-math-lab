@@ -1,0 +1,51 @@
+import A3.SharpInstances
+
+/-! # A3: `#print axioms` for every lemma and theorem of the formalization (generated list) -/
+
+#print axioms A3.mod_eq_pred_iff
+#print axioms A3.carry_iff
+#print axioms A3.kummer
+#print axioms A3.card_not_dvd
+#print axioms A3.log_lt_log_succ_add_one
+#print axioms A3.farhi_le
+#print axioms A3.farhi_attained
+#print axioms A3.kstar_le
+#print axioms A3.kstar_dvd
+#print axioms A3.lt_pow_succ
+#print axioms A3.no_level_E2
+#print axioms A3.key_ineq
+#print axioms A3.kstar_ge
+#print axioms A3.factorization_L
+#print axioms A3.L_pos
+#print axioms A3.dvd_L
+#print axioms A3.rhs_eq
+#print axioms A3.rhsNat_ne_zero
+#print axioms A3.prod_ne_zero
+#print axioms A3.lhs_ne_zero
+#print axioms A3.lhs_factorization
+#print axioms A3.sum_Icc_eq_sum_range
+#print axioms A3.rhsNat_factorization
+#print axioms A3.lhs_eq_rhsNat
+#print axioms A3.statement
+#print axioms A3.sharp_row0
+#print axioms A3.sharp_rowlast
+#print axioms A3.sharp_factorization
+#print axioms A3.sharp
+#print axioms A3.rowBound_last_le
+#print axioms A3.sharp_deficit
+#print axioms A3.direct_r0
+#print axioms A3.viaProof_r0
+#print axioms A3.direct_r1
+#print axioms A3.viaProof_r1
+#print axioms A3.direct_r2
+#print axioms A3.viaProof_r2
+#print axioms A3.direct_r3
+#print axioms A3.viaProof_r3
+#print axioms A3.direct_r4
+#print axioms A3.viaProof_r4
+#print axioms A3.direct_r5
+#print axioms A3.viaProof_r5
+#print axioms A3.direct_r6
+#print axioms A3.viaProof_r6
+#print axioms A3.direct_r7
+#print axioms A3.viaProof_r7

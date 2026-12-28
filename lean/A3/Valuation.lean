@@ -58,7 +58,7 @@ lemma lhs_factorization (n c p : ℕ) :
   rw [Finset.factorization_lcm (fun k hk => prod_ne_zero hk)]
   refine Finset.sup_congr rfl fun k hk => ?_
   have hk' : k ≤ n := Nat.lt_succ_iff.mp (Finset.mem_range.mp hk)
-  rw [Nat.factorization_prod (fun t _ => (Nat.choose_pos (by omega)).ne'), Finsupp.finsetSum_apply]
+  rw [Nat.factorization_prod (fun t _ => (Nat.choose_pos (by omega)).ne'), sum_apply]
 
 lemma sum_Icc_eq_sum_range (f : ℕ → ℕ) (c : ℕ) :
     ∑ t ∈ Finset.Icc 1 c, f t = ∑ t ∈ Finset.range c, f (t + 1) := by
@@ -69,7 +69,7 @@ lemma sum_Icc_eq_sum_range (f : ℕ → ℕ) (c : ℕ) :
 lemma rhsNat_factorization {p : ℕ} (hp : p.Prime) (n c : ℕ) :
     (rhsNat n c).factorization p = ∑ t ∈ Finset.range c, rowBound p (n + t) := by
   unfold rhsNat
-  rw [Nat.factorization_prod (fun t ht => ?_), Finsupp.finsetSum_apply, sum_Icc_eq_sum_range]
+  rw [Nat.factorization_prod (fun t ht => ?_), sum_apply, sum_Icc_eq_sum_range]
   · refine Finset.sum_congr rfl fun t _ => ?_
     rw [Nat.factorization_div (dvd_L (by omega)), Finsupp.tsub_apply, factorization_L hp, rowBound]
     rfl
