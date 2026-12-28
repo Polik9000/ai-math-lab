@@ -7,3 +7,8 @@
 ## A3.Farhi
 'A3.farhi_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A3.farhi_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+## A3.KStar
+'A3.kstar_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.no_level_E2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.key_ineq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.kstar_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
