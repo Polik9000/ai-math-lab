@@ -16,4 +16,13 @@ Nic z níže uvedeného není ověřený důkaz, dokud to nepotvrdí Lean nebo �
 |---|---|---|---|
 | [C1](candidates/C1-mindom-vs-tdom.md) | mindom(G) ≤ tdom(G) pro souvislé G, n ≥ 3; rovnost jen pro korony | souvislé grafy n = 4..10 (11 989 760), stromy n ≤ 17 | protipříklady: stromy n = 15 (2) a n = 17 (5) |
 | [C2](candidates/C2-domination-polynomial-at-minus-one.md) | D(G,−1) = (−1)^{α(G)} pro chordální G | stromy n ≤ 16 (32 506), chordální souvislé grafy n ≤ 8 (1 966) | známé: důsledek věty Taylan (2016) přes arXiv:2312.02639, Věta 4.5; lesy: Marietti–Testa |
+| [G1](candidates/G1-differences-vs-triple-sums.md) | \|A−A\| + \|A\| − 1 ≤ \|3A\| pro konečné A ⊂ Z | všech 4 194 303 množin s rozpětím ≤ 22: 0 porušení | explicitní protipříklad {0,3,6,9,12,15,17,18,20,24,26,30,32,34} (\|A−A\| = 67, \|3A\| = 79); i \|A−A\| ≤ \|3A\| obecně neplatí (Ruzsa, arXiv:1601.04146) |
 | B1, B3, B4 a další z oblasti B | viz STATUS.md | – | známé nebo triviální |
+| Oblast E (rozklady) | EV ~ LR, DE ~ G2 ~ NR, rovnosti součtů | n ≤ 24 (refinace Eulera n ≤ 30) | známé (Andrews–Deutsch / Smoot–Yang, arXiv:2312.09973; Stanley) nebo jednořádkové GF |
+| Oblast F (u-analogie) | A1, A3 pro posloupnosti se silnou dělitelností | 168 řetězců dělitelů, 6 Lucasových posloupností | zobecnění vlastních kandidátů, připsáno k A1/A3 |
+
+## Konec běhu
+Běh skončil podle pravidla stagnace: oblasti E, F a G po sobě nedaly nového kandidáta.
+Metrika: **5** kandidátů prošlo kontrolami rozsahu, triviálnosti a novosti (A1, A2, A3, B2, D1).
+Žádný důkaz není ověřený (Lean ani člověk); u všech pěti je sepsaný důkaz AI a Lean je TODO (Mathlib není k dispozici).
+Doporučené další kroky: viz `NEXT.md` (otevřené body) a „nečteno“ ve sloupci Novost.

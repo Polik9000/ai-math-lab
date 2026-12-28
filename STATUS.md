@@ -10,9 +10,9 @@ Metrika (kandidáti, kteří prošli všemi kontrolami: rozsah, netriviální, n
 | D. Numerické pologrupy | hotovo | D1 |
 | E. Rozklady čísel (partitions) | hotovo, bez kandidáta | – |
 | F. Posloupnosti se silnou dělitelností (u-analogie oblasti A) | hotovo, bez nového kandidáta | – (zobecnění A1, A3 připsána k nim) |
-| G. další | – | – |
+| G. Součtové a rozdílové množiny A ⊆ [0, n] | hotovo, bez kandidáta | – (G1 vyvrácen) |
 
-Stagnace: oblastí bez nového kandidáta po sobě: **2** (E, F). Konec při 3.
+Stagnace: oblastí bez nového kandidáta po sobě: **3** (E, F, G). **Konec běhu podle pravidla stagnace.**
 
 ## Oblast A (hotovo)
 - Prohledáno ~55 trojúhelníků (lcm i gcd řádku) fitem p-adických valuací (`scripts/a_lcm_rows.py`, `results/a_search.txt`).
@@ -60,6 +60,12 @@ Stagnace: oblastí bez nového kandidáta po sobě: **2** (E, F). Konec při 3.
 - Analogie oblasti A pro posloupnosti se silnou dělitelností (Fibonacci, Pell, q-čísla, Lucasovy posloupnosti).
 - Farhiho identita pro ně je známá (Bousla–Farhi, arXiv:1907.06700).
 - A1 a A3 platí i v této obecnosti (přímý test a test na úrovni valuací pro 168 řetězců dělitelů, 0 selhání; `results/f_chain_test.txt`). Je to zobecnění vlastních kandidátů, proto je připsáno k A1 a A3 a nepočítá se jako nový kandidát.
+
+## Oblast G (hotovo, bez kandidáta)
+- `scripts/g_sumsets.c`: 19 aditivních statistik (|A+A|, |A−A|, |3A|, jednoznačné součty, bloky, …) pro všechny {0,n} ⊆ A ⊆ [0,n], n ≤ 22 (4 194 303 množin); reference `scripts/g_reference.py`, n ≤ 12: 0 nesouladů.
+- `scripts/g_search.py` (afinní meze, `results/g_search.txt`): téměř vše klasické (Freiman, Cauchy–Davenport v Z, |A+A| ≤ 2n+1) nebo součet dvou triviálních mezí (např. RA + LO ≤ 2n + 3 − K, rovnosti Fibonacciho čísla). Minimum 4 jednoznačných součtů je triviální (0, a_1, n + a_{k−2}, 2n).
+- `scripts/g_equidist.py`: žádné netriviální rovnosti rozdělení (`results/g_equidist.txt` prázdný).
+- G1 (|A−A| + |A| − 1 ≤ |3A|): platí pro n ≤ 22, ale hill climbing našel explicitní protipříklad s rozpětím 34; zamítnuto (viz kandidát).
 
 ## Prostředí
 - nauty 2.9.3 a Lean 4.37.1 nainstalovány do scratchpadu (mimo repozitář).

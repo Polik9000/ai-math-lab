@@ -27,7 +27,11 @@
 **F. Posloupnosti se silnou dělitelností** – HOTOVO, bez nového kandidáta (zobecnění A1, A3)
 - Objekt: u-binomické koeficienty pro Fibonacciho, Pellova, q-čísla. Proč: stejný aparát jako v A (valuace), rychlé.
 
-**G.** – další (výběr viz níže, poslední pokus před stagnací)
+**G. Součtové a rozdílové množiny A ⊆ [0, n]** – HOTOVO, bez kandidáta (G1 vyvrácen)
+- Proč: 2^{n−1} množin, bitové operace, rychlé. Výsledek: jen klasické meze; G1 padl na protipříkladu.
+
+**Konec běhu: stagnace (E, F, G bez nového kandidáta).** Kdyby se pokračovalo: domněnky A1/A2/A3 a D1
+převést do Lean s Mathlib, dočíst „nečtené“ zdroje (Komeda 1998, Oliveira 1991, MRS 2002, Carpi–de Luca 2001).
 
 ## Otevřené body z oblasti A
 - Lean formalizace A1/A3 (TODO; A3 je nejkratší kandidát).
@@ -47,3 +51,6 @@
 
 ## Otevřené body z oblasti F
 - Důkaz zobecnění A1 pro obecné řetězce dělitelů (TODO). Analogie A2 (u-MacMahonovy krabice) netestována.
+
+## Otevřené body z oblasti G
+- Nejmenší rozpětí protipříkladu k |A−A| + |A| − 1 ≤ |3A| (heuristicky 34; úplné ověření 23..33 neproběhlo).

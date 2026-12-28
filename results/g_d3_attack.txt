@@ -1,0 +1,12 @@
+seed 1:
+random: trials 40000 min slack 0 at k = 9
+COUNTEREXAMPLE [2, 3, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 48, 50, 52, 54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74]
+seed 2:
+random: trials 40000 min slack 0 at k = 8
+COUNTEREXAMPLE [10, 12, 14, 16, 20, 22, 26, 28, 29, 31, 32, 34, 37, 40, 43, 46, 49, 52, 55, 58, 61, 64, 67, 70, 73, 76, 79]
+seed 3:
+random: trials 40000 min slack 0 at k = 9
+COUNTEREXAMPLE [24, 27, 30, 33, 36, 39, 41, 42, 44, 48, 50, 54, 56, 58]
+seed 4:
+random: trials 40000 min slack 0 at k = 14
+COUNTEREXAMPLE [15, 18, 21, 24, 27, 30, 33, 35, 36, 38, 42, 44, 48, 50, 52]
