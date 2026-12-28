@@ -4,3 +4,6 @@
 'A3.carry_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A3.kummer' depends on axioms: [propext, Classical.choice, Quot.sound]
 'A3.card_not_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+## A3.Farhi
+'A3.farhi_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A3.farhi_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
