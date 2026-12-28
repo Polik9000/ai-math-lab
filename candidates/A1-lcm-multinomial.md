@@ -64,6 +64,19 @@ Rovnost tedy nastává na všech úrovních a k_t = x_t − 1 dosahuje v_p(prav�
 
 **Krok 5.** v_p(M(n,m)) je maximum v_p přes všechna rozložení, takže se rovná v_p(pravé strany) pro každé p. Obě strany jsou kladná racionální čísla se stejnými valuacemi, a jsou proto rovny. ∎
 
+## Zobecnění na posloupnosti se silnou dělitelností (oblast F, dodatek)
+Pro posloupnost kladných celých čísel u se silnou dělitelností (gcd(u_a, u_b) = u_gcd(a,b), např. Fibonacciho,
+Pellova čísla, q-čísla (q^n − 1)/(q − 1), obecné Lucasovy posloupnosti v absolutní hodnotě) nahraď n! → u_1⋯u_n,
+binomické/multinomické koeficienty → u-binomické, L(x) → lcm(u_1, …, u_x) a n → u_n.
+- Přímý test (`scripts/f_lucas_probe.py`): Fibonacci, q = 2, q = 3, Pell, (P,Q) = (3,1): m = 2, 3, 4, n < 40, 0 selhání.
+- Test na úrovni valuací (`scripts/f_chain_test.py`, `results/f_chain_test.txt`): pro prvočíslo p je p^e | u_n ⟺ r_e | n
+  pro řetězec r_1 | r_2 | …, takže v_p(u_n) = #{e : r_e | n}. Identita byla ověřena pro 168 řetězců
+  (108 tvaru (z,…,z, zp, zp², …) jako u Lucasových posloupností a 60 s náhodnými podíly), n < 36: 0 selhání.
+- Farhiho identitu samotnou pro tyto posloupnosti dokázali Bousla a Farhi (arXiv:1907.06700, zmíněno ve výsledcích
+  web search; článek zde nebyl otevřen). Zobecnění tohoto kandidáta se v hledáních nenašlo.
+- Důkaz pro obecné řetězce nebyl přezkoumán (TODO): konstrukce v důkazu A1 pracuje s ciframi v soustavě o základu p
+  a je potřeba ověřit, že stačí dělitelnost r_j | r_{j+1}.
+
 ## Lean
 
 TODO. Důkaz není krátký: potřebuje Legendreův vzorec pro multinomické koeficienty, lcm přes Finset a explicitní konstrukci. Formalizaci jsem nezkoušel.

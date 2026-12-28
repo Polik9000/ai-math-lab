@@ -49,6 +49,20 @@ Vztah „lcm součinů dělí součin lcm“ je triviální. Rovnost ale vyžadu
 
 k* tedy dosahuje horní meze ve všech řádcích najednou, pro každé p. ∎
 
+## Zobecnění na posloupnosti se silnou dělitelností (oblast F, dodatek)
+Pro posloupnost kladných celých čísel u se silnou dělitelností (gcd(u_a, u_b) = u_gcd(a,b), např. Fibonacciho,
+Pellova čísla, q-čísla (q^n − 1)/(q − 1), obecné Lucasovy posloupnosti v absolutní hodnotě) nahraď n! → u_1⋯u_n,
+binomické/multinomické koeficienty → u-binomické, L(x) → lcm(u_1, …, u_x) a n → u_n.
+- Přímý test (`scripts/f_lucas_probe.py`): Fibonacci, q = 2, q = 3, Pell, (P,Q) = (3,1): c = 2..6, 2c−5 ≤ n < 50, 0 selhání.
+- Test na úrovni valuací (`scripts/f_chain_test.py`, `results/f_chain_test.txt`): pro prvočíslo p je p^e | u_n ⟺ r_e | n
+  pro řetězec r_1 | r_2 | …, takže v_p(u_n) = #{e : r_e | n}. Identita byla ověřena pro 168 řetězců
+  (108 tvaru (z,…,z, zp, zp², …) jako u Lucasových posloupností a 60 s náhodnými podíly), n < 60: 0 selhání.
+- Farhiho identitu samotnou pro tyto posloupnosti dokázali Bousla a Farhi (arXiv:1907.06700, zmíněno ve výsledcích
+  web search; článek zde nebyl otevřen). Zobecnění tohoto kandidáta se v hledáních nenašlo.
+- Důkaz: argument výše přechází doslova, s p^j → r_j, E = max{e : r_e ≤ n+1}, k* = n − ((n+1) mod r_E), P = nejmenší
+  r_j > n+1. Používá se jen to, že dva různé členy řetězce se liší aspoň dvojnásobně (r_E ≤ P/2, další různý modul ≥ 2P);
+  opakované členy (r_e = r_{e+1}) dávají jen stejnou podmínku dvakrát. (AI, neověřeno.)
+
 ## Lean
 
 TODO. Krátké není: potřebuje Kummerovu větu ve tvaru „počet j s k mod p^j > N mod p^j“ (Mathlib má `Nat.Prime.multiplicity_choose`, ale převod a lcm přes Finset jsou práce navíc). Formalizaci jsem nezkoušel.

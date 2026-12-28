@@ -8,9 +8,11 @@ Metrika (kandidáti, kteří prošli všemi kontrolami: rozsah, netriviální, n
 | B. Statistiky na binárních slovech | hotovo | B2 |
 | C. Malé grafy a stromy (nauty) | hotovo, bez kandidáta | – (C1 vyvrácen, C2 známé) |
 | D. Numerické pologrupy | hotovo | D1 |
-| E. Rozklady čísel (partitions) | další | – |
+| E. Rozklady čísel (partitions) | hotovo, bez kandidáta | – |
+| F. Posloupnosti se silnou dělitelností (u-analogie oblasti A) | hotovo, bez nového kandidáta | – (zobecnění A1, A3 připsána k nim) |
+| G. další | – | – |
 
-Stagnace: oblastí bez nového kandidáta po sobě: **0** (D dala D1). Konec při 3.
+Stagnace: oblastí bez nového kandidáta po sobě: **2** (E, F). Konec při 3.
 
 ## Oblast A (hotovo)
 - Prohledáno ~55 trojúhelníků (lcm i gcd řádku) fitem p-adických valuací (`scripts/a_lcm_rows.py`, `results/a_search.txt`).
@@ -43,6 +45,21 @@ Stagnace: oblastí bez nového kandidáta po sobě: **0** (D dala D1). Konec př
 - `scripts/d_search.py` (rody 6..18): rovnosti rozdělení, symetrická sdružená rozdělení, meze nezávislé na g (`results/d_search.txt`).
 - **Kandidát D1:** mezery, které nejsou součtem dvou mezer, jsou pro m ≥ 3 přesně {1} nebo {1, F} (symetrická S); zjemnění (b) pro dvě různé mezery s výjimkami S_m a ⟨4,5⟩. Ověřeno na všech 23 663 126 pologrupách rodu ≤ 31. Důkaz sepsán; opírá se o známá lemmata Bras-Amorós–Bulygin (arXiv:0810.1619), proto je netrivialita hraniční.
 - Zahozeno jako triviální: L = SS + 1 (každý nenulový prvek S pod F je součtem dvou mezer: jinak by s−1, …, s−m+1 ∈ S a vodič by byl ≤ s); M + G2 ≤ g + 1 (rovnost přesně pro F < 2m, počítáno Fibonacciho čísly, známé); min |2G| = 2g − 1 (|A+A| ≥ 2|A| − 1); |2G| ≤ 3g − 3 do g = 15 a 2 výjimky v g = 16 (Buchweitz, známé); ostatní meze v (3) jsou jednořádkové.
+
+## Oblast E (hotovo, bez kandidáta)
+- `scripts/e_partitions.c`: 41 statistik pro každý rozklad a jeho konjugát (n ≤ 40), proti referenci `scripts/e_reference.py` pro n ≤ 14: 0 nesouladů.
+- `scripts/e_search.py` (n = 4..24): rovnosti rozdělení X ~ Y + c, symetrická sdružená rozdělení, rovnosti součtů (`results/e_search.txt`). `scripts/e_euler.py`: refinace Eulerovy věty (distinct vs. odd, n = 6..30, `results/e_euler.txt`).
+- Nalezeno jen známé nebo jednořádkové:
+  - K ~ L, OD ~ ALT, SM ~ ML, SG ~ G1, G2 ~ NR: konjugace.
+  - DE ~ G2 ~ NR (různé sudé velikosti ~ opakované velikosti): jednořádková identita generujících funkcí Π(1+(x−1)q^{2j})/Π(1−q^j).
+  - EV ~ LR (počet sudých částí ~ největší opakovaná část): známé (problém Andrewse a Deutsche, Smoot–Yang, arXiv:2312.09973; nalezeno web search, článek neotevřen); trojúhelník je OEIS A116482.
+  - Σ D = Σ ONES (Stanley), Σ SG = Σ DO, Σ DE = Σ P2 = Σ NR = Σ G2: jednořádkové generující funkce.
+  - RUNS(distinct) ~ D(odd) (Sylvester), ALT(distinct) ~ K(odd) (známá refinace Eulerovy věty), ostatní triviální (konstantní statistiky).
+
+## Oblast F (hotovo, bez nového kandidáta)
+- Analogie oblasti A pro posloupnosti se silnou dělitelností (Fibonacci, Pell, q-čísla, Lucasovy posloupnosti).
+- Farhiho identita pro ně je známá (Bousla–Farhi, arXiv:1907.06700).
+- A1 a A3 platí i v této obecnosti (přímý test a test na úrovni valuací pro 168 řetězců dělitelů, 0 selhání; `results/f_chain_test.txt`). Je to zobecnění vlastních kandidátů, proto je připsáno k A1 a A3 a nepočítá se jako nový kandidát.
 
 ## Prostředí
 - nauty 2.9.3 a Lean 4.37.1 nainstalovány do scratchpadu (mimo repozitář).

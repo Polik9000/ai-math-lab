@@ -1,0 +1,21 @@
+== n=6..30: 2025 distinct, 2025 odd partitions
+== X on distinct ~ Y + c on odd
+  MM(distinct) ~ EV(odd)+1
+  MM(distinct) ~ DE(odd)+1
+  MM(distinct) ~ P2(odd)+1
+  ML(distinct) ~ EV(odd)+1
+  ML(distinct) ~ DE(odd)+1
+  ML(distinct) ~ P2(odd)+1
+  RUNS(distinct) ~ D(odd)
+  RUNS(distinct) ~ RUNS(odd)
+  RUNS(distinct) ~ DO(odd)
+  ALT(distinct) ~ K(odd)
+  ALT(distinct) ~ OD(odd)
+  LR(distinct) ~ EV(odd)
+  LR(distinct) ~ DE(odd)
+  LR(distinct) ~ P2(odd)
+  NR(distinct) ~ EV(odd)
+  NR(distinct) ~ DE(odd)
+  NR(distinct) ~ P2(odd)
+== within distinct: X ~ Y + c not pointwise
+== within odd: X ~ Y + c not pointwise

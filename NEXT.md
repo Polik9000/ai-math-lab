@@ -19,10 +19,15 @@
 - Proč: rychlý úplný výčet podle rodu, jednoduše zadané objekty, hodně invariantů. Hledají se rovnosti rozdělení dvou invariantů na pologrupách daného rodu a meze s charakterizací extrémů.
 - Riziko: rozsáhlá známá literatura (Wilfova domněnka, Kaplanova čísla, Zhaiova asymptotika). Novost se musí prověřit pečlivě.
 
-**E. Rozklady čísel (partitions)** – DALŠÍ
+**E. Rozklady čísel (partitions)** – HOTOVO, bez kandidáta
 - Objekt: všechny rozklady n ≤ ~60–80 a statistiky (počet částí, největší část, Durfeeho čtverec, počet různých částí, rank, crank, počet částí rovných 1, hooky, …).
 - Proč: rychlý výčet (p(60) ≈ 10⁶), jednoduché objekty. Hledají se rovnosti rozdělení dvou statistik a jejich zjemnění.
 - Riziko: obrovská literatura (Andrews, Fine, MacMahon). Rovnosti rozdělení bývají známé; novost se musí kontrolovat přes OEIS po řádcích tabulek.
+
+**F. Posloupnosti se silnou dělitelností** – HOTOVO, bez nového kandidáta (zobecnění A1, A3)
+- Objekt: u-binomické koeficienty pro Fibonacciho, Pellova, q-čísla. Proč: stejný aparát jako v A (valuace), rychlé.
+
+**G.** – další (výběr viz níže, poslední pokus před stagnací)
 
 ## Otevřené body z oblasti A
 - Lean formalizace A1/A3 (TODO; A3 je nejkratší kandidát).
@@ -39,3 +44,6 @@
 ## Otevřené body z oblasti D
 - D1(b) pro m = 3: popsat výjimky (4 = 2+2 je vždy výjimka, další sporadické).
 - Obecně r(x) ≥ k pro mezery k < x < F při m ≥ k+2, až na konečně mnoho rodin? Nezkoumáno (minimum r je 1 pro každé m kvůli S_m).
+
+## Otevřené body z oblasti F
+- Důkaz zobecnění A1 pro obecné řetězce dělitelů (TODO). Analogie A2 (u-MacMahonovy krabice) netestována.

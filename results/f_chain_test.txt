@@ -1,0 +1,14 @@
+('arbitrary', 'A1', 2): 60 chains, failing 0
+('arbitrary', 'A1', 3): 60 chains, failing 0
+('arbitrary', 'A1', 4): 60 chains, failing 0
+('arbitrary', 'A3', 2): 60 chains, failing 0
+('arbitrary', 'A3', 3): 60 chains, failing 0
+('arbitrary', 'A3', 4): 60 chains, failing 0
+('arbitrary', 'A3', 5): 60 chains, failing 0
+('lucas', 'A1', 2): 108 chains, failing 0
+('lucas', 'A1', 3): 108 chains, failing 0
+('lucas', 'A1', 4): 108 chains, failing 0
+('lucas', 'A3', 2): 108 chains, failing 0
+('lucas', 'A3', 3): 108 chains, failing 0
+('lucas', 'A3', 4): 108 chains, failing 0
+('lucas', 'A3', 5): 108 chains, failing 0

@@ -1,0 +1,25 @@
+== 7331 partitions, n = 4..24
+== (1) equidistributions
+  K ~ L   [conjugation]
+  EV ~ LR   [UNEXPLAINED]  refined by: []
+  OD ~ ALT   [conjugation]
+  SM ~ ML   [conjugation]
+  SG ~ G1   [conjugation]
+  DE ~ G2   [UNEXPLAINED]  refined by: ['OD']
+  DE ~ NR   [UNEXPLAINED]  refined by: []
+  G2 ~ NR   [conjugation]
+  DIAG2 ~ DR   [identical]
+== (2) symmetric joint distributions
+  (K, L) symmetric   [conjugation]
+  (OD, ALT) symmetric   [conjugation]
+  (SM, ML) symmetric   [conjugation]
+  (SG, G1) symmetric   [conjugation]
+  (G2, NR) symmetric   [conjugation]
+== (3) equal totals without equidistribution
+  sum D = sum ONES 
+  sum RANK = sum CRANK 
+  sum SG = sum DO 
+  sum DE = sum P2 
+  sum DO = sum G1 
+  sum G2 = sum P2 
+  sum P2 = sum NR 

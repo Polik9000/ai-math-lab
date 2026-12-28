@@ -1,0 +1,4 @@
+[1,1,1,2,1,2,2,1,3,3,1,4,4,2,1,5,6,3,1,6,8,5,2,1,8,11,7,3,1,10] 1 hits
+   A116482 Triangle read by rows: T(n,k) is the number of partitions of n having k even parts (n>=0, 0<=k<=floor(n/2)).
+[largest repeated part] ERROR HTTP Error 429: Too Many Requests
+[partitions even parts largest repeated part] ERROR HTTP Error 429: Too Many Requests
