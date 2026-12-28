@@ -1,0 +1,2 @@
+A007323 (offset 0,3): n_g equal for g=0..31: True
+A158206 (offset 1,5, 60 terms in OEIS data): symmetric count of genus g == A158206(2g-1) for g=1..30: True

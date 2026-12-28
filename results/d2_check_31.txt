@@ -1,0 +1,1 @@
+semigroups g<=31: 23663126  D1 failures 0  D2 failures 0  (exception cases met 28)  lemma5 cases 27 failures 0

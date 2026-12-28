@@ -14,12 +14,15 @@
 - Objekt: souvislé grafy do n = 9–10, stromy do n ≈ 20.
 - Proč: objev na n ≤ 8, ověření na řádově větší množině. Hledají se nerovnosti mezi invarianty, které nejsou důsledkem známých řetězců.
 
-**D. Numerické pologrupy** – DALŠÍ
-- Objekt: všechny numerické pologrupy s rodem g ≤ ~25 (strom pologrup, počet n_g roste jako φ^g; g = 25 má ~4,6 milionu pologrup) a invarianty: Frobeniovo číslo F, rod g, multiplicita m, embedding dimension e, typ t, počet mezer nad/pod F/2, počet Apéryho prvků, počet „special gaps“, počet ideálů atd.
+**D. Numerické pologrupy** – HOTOVO (D1)
+- Objekt: všechny numerické pologrupy s rodem g ≤ ~30 (strom pologrup, počet n_g roste zhruba jako φ^g; přesné počty spočítá a ověří skript proti OEIS A007323) a invarianty: Frobeniovo číslo F, rod g, multiplicita m, embedding dimension e, typ t, počet mezer nad/pod F/2, počet Apéryho prvků, počet „special gaps“, počet ideálů atd.
 - Proč: rychlý úplný výčet podle rodu, jednoduše zadané objekty, hodně invariantů. Hledají se rovnosti rozdělení dvou invariantů na pologrupách daného rodu a meze s charakterizací extrémů.
 - Riziko: rozsáhlá známá literatura (Wilfova domněnka, Kaplanova čísla, Zhaiova asymptotika). Novost se musí prověřit pečlivě.
 
-**Rezerva:** E. rozklady čísel (partitions).
+**E. Rozklady čísel (partitions)** – DALŠÍ
+- Objekt: všechny rozklady n ≤ ~60–80 a statistiky (počet částí, největší část, Durfeeho čtverec, počet různých částí, rank, crank, počet částí rovných 1, hooky, …).
+- Proč: rychlý výčet (p(60) ≈ 10⁶), jednoduché objekty. Hledají se rovnosti rozdělení dvou statistik a jejich zjemnění.
+- Riziko: obrovská literatura (Andrews, Fine, MacMahon). Rovnosti rozdělení bývají známé; novost se musí kontrolovat přes OEIS po řádcích tabulek.
 
 ## Otevřené body z oblasti A
 - Lean formalizace A1/A3 (TODO; A3 je nejkratší kandidát).
@@ -32,3 +35,7 @@
 ## Otevřené body z oblasti C
 - mindom ≤ tdom pro grafy s minimálním stupněm ≥ 2 (protipříklady C1 jsou stromy s visícími P2): nezkoumáno.
 - Charakterizace stromů s TDOM(T,−1) = 1 (Hu a kol. dávají jen {0,1}): nezkoumáno.
+
+## Otevřené body z oblasti D
+- D1(b) pro m = 3: popsat výjimky (4 = 2+2 je vždy výjimka, další sporadické).
+- Obecně r(x) ≥ k pro mezery k < x < F při m ≥ k+2, až na konečně mnoho rodin? Nezkoumáno (minimum r je 1 pro každé m kvůli S_m).

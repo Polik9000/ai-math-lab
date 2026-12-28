@@ -1,0 +1,50 @@
+[abs:"sum of two gaps"] 1 hits
+    1904.03798v1 Magnetism study on a triangular lattice antiferromagnet Cu$_2$(OH)$_3$Br
+[abs:"sums of two gaps"] 1 hits
+    1904.03798v1 Magnetism study on a triangular lattice antiferromagnet Cu$_2$(OH)$_3$Br
+[abs:"numerical semigroup" AND abs:"sum of two gaps"] 0 hits
+[abs:"numerical semigroup" AND abs:"gaps" AND abs:"sumset"] 1 hits
+    2611.33046v1 Undershoot of h-fold sumsets: Apéry spectra, similar ordering and the three-distance theorem
+[abs:"symmetric numerical semigroup" AND abs:"children"] 0 hits
+[abs:"Buchweitz" AND abs:"gaps"] 0 hits
+[abs:Buchweitz AND abs:semigroup] 5 hits
+    alg-geom/9407012v3 On certain N--sheeted coverings and numerical semigroups which cannot be realized as Weierstrass semigroups
+    1202.6331v2 The Proportion of Weierstrass Semigroups
+    2011.09187v2 The Buchweitz set of a numerical semigroup
+    2111.07721v1 On nonnegatively graded Weierstrass points
+    2508.12581v2 Tilting theory for hypersurface singularities of dimension one
+[abs:"Weierstrass semigroup" AND abs:"two gaps"] 0 hits
+[ti:"gaps" AND abs:"numerical semigroup" AND abs:"symmetric"] 3 hits
+    2611.20086v1 Structure of gaps and generalized Wilf's conjecture
+    2609.03049v3 Power sums of the roots of gap polynomials irreducible numerical semigroups
+    2011.01690v3 Supersymmetric gaps of a numerical semigroup with two generators
+[abs:"two distinct gaps"] 25 hits
+    2510.23800v1 Observation of a pronounced Hebel-Slichter peak in the spin-lattice relaxation rate and implications for gap and pairing symmetry in LaNiGa$
+    0708.1042v1 Exotic Superconducting Properties in the Electron-Hole Compensated Heavy Fermion `Semimetal' URu2Si2
+    cond-mat/0203204v1 Dynamic Jahn-Teller Mechanism of Superconductivity in MgB$_2$
+    0802.3166v1 The nodal gap component as a good candidate for the superconducting order parameter in cuprates
+    2608.21284v1 Two distinct gap structures in the mid-infrared optical conductivity of the Hubbard model
+    0711.0480v2 A competing order scenario of two-gap behavior in hole doped cuprates
+    0807.3294v1 Coexistence of competing orders with two energy gaps in real and momentum space in high-Tc superconductor Bi2Sr2-xLaxCuO6+delta
+    cond-mat/9905026v1 The superconducting gap Δ_{c}, the pseudogap Δ_{p} and pair fluctuations above Tc in overdoped YCaBaCuO from femtosecond time-domain spectro
+    1408.5495v1 Envelope Word and Gap Sequence in Doubling Sequence
+    2402.02508v2 Signatures of two gaps in the spin susceptibility of a cuprate superconductor
+    cond-mat/0112452v2 Superconducting energy gap distribution in c-axis oriented MgB$_2$ thin film from point contact study
+    cond-mat/0201550v3 Reflection of two-gap nature in penetration depth measurements of MgB$_2$ film
+    2508.17327v2 Orbital-selective two-gap superconductivity in kagome metal CsV3Sb5
+    2510.00134v2 Interplay of competing bond-order and loop-current fluctuations as a possible mechanism for superconductivity in kagome metals
+    1404.7093v1 Optical study of hybridization and hidden order in URu$_2$Si$_2$
+    1109.1361v1 Occurrence of Fermi Pockets without Pseudogap Hypothesis and Clarification of the Energy Distribution Curves of Angle-Resolved Photoemission
+    1006.0586v1 Model for the occurrence of Fermi pockets without the pseudogap hypothesis in underdoped cuprate superconductors - Interplay of Jahn-Teller 
+    2510.04793v2 Refined spin Hamiltonian on the Cairo pentagonal lattice of Bi2Fe4O9
+    2012.05255v2 Theory of competing excitonic orders in insulating WTe$_2$ monolayers
+    2305.03398v3 Symmetry-protected topological phases, conformal criticalities, and duality in exactly solvable SO($n$) spin chains
+    2103.10341v4 Half-integer anomalous currents in 2D materials from a QFT viewpoint
+    1406.5382v3 Symmetry-protected topological phases and transition in a frustrated spin-$\frac{1}{2}$ XXZ chain
+    2612.22071v1 Floquet engineering of Chern topology in altermagnetic mirror Chern insulators
+    1605.03969v1 Crossover From Strong to Weak Pairing States in $t-J-U$ Model Studied by A Slave Spin Method
+    1411.3338v1 Spin-Orbit-Free Topological Insulators
+[abs:"pseudo-symmetric" AND abs:"children"] 0 hits
+[abs:"pseudo-symmetric numerical semigroup" AND abs:"minimal generator"] ERROR HTTP Error 429: Unknown Error
+[abs:"semigroup tree" AND abs:"irreducible"] ERROR HTTP Error 429: Unknown Error
+[abs:"numerical semigroup" AND abs:"leaves" AND abs:"symmetric"] ERROR HTTP Error 429: Unknown Error

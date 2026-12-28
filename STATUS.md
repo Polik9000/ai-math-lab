@@ -1,15 +1,16 @@
 # STATUS
 
-Metrika (kandidáti, kteří prošli všemi kontrolami: rozsah, netriviální, novost ověřena/označena): **4**
+Metrika (kandidáti, kteří prošli všemi kontrolami: rozsah, netriviální, novost ověřena/označena): **5**
 
 | Oblast | Stav | Kandidáti |
 |---|---|---|
 | A. LCM/GCD řádků kombinatorických trojúhelníků | hotovo | A1, A2, A3 |
 | B. Statistiky na binárních slovech | hotovo | B2 |
 | C. Malé grafy a stromy (nauty) | hotovo, bez kandidáta | – (C1 vyvrácen, C2 známé) |
-| D. Numerické pologrupy | další | – |
+| D. Numerické pologrupy | hotovo | D1 |
+| E. Rozklady čísel (partitions) | další | – |
 
-Stagnace: oblastí bez nového kandidáta po sobě: **1** (C). Konec při 3.
+Stagnace: oblastí bez nového kandidáta po sobě: **0** (D dala D1). Konec při 3.
 
 ## Oblast A (hotovo)
 - Prohledáno ~55 trojúhelníků (lcm i gcd řádku) fitem p-adických valuací (`scripts/a_lcm_rows.py`, `results/a_search.txt`).
@@ -36,6 +37,12 @@ Stagnace: oblastí bez nového kandidáta po sobě: **1** (C). Konec při 3.
 - **C1 vyvrácen:** mindom ≤ tdom s rovností jen pro korony H∘K1. Platí na všech 11 716 571 souvislých grafech n = 10 a na stromech n ≤ 14, ale stromy n = 15 (2×) a n = 17 (5×) jsou protipříklady. Viz `candidates/C1-mindom-vs-tdom.md`, `results/c1_counterexamples.txt`.
 - **C2 známé:** D(G,−1) = (−1)^{α(G)} pro chordální G. Plyne z Taylanovy věty (dominance complex chordálního grafu ≃ S^{τ−1}, citováno jako Věta 4.5 v arXiv:2312.02639); pro lesy Marietti–Testa arXiv:math/0703351. Viz `candidates/C2-domination-polynomial-at-minus-one.md`.
 - Dále známé: TDOM(F,−1) ∈ {0,1} (Hu a kol., arXiv:1607.00400, Věta 7); IND(T,−1) ∈ {−1,0,1}; CDOM(T,−1) = 0 je triviální.
+
+## Oblast D (hotovo)
+- `scripts/d_semigroups.c`: 23 statistik všech pologrup rodu ≤ 23 (průchod stromem), proti nezávislé referenci `scripts/d_reference.py` (výčet podmnožin) pro g ≤ 12: 0 nesouladů. Počty n_g souhlasí s OEIS A007323 do g = 31.
+- `scripts/d_search.py` (rody 6..18): rovnosti rozdělení, symetrická sdružená rozdělení, meze nezávislé na g (`results/d_search.txt`).
+- **Kandidát D1:** mezery, které nejsou součtem dvou mezer, jsou pro m ≥ 3 přesně {1} nebo {1, F} (symetrická S); zjemnění (b) pro dvě různé mezery s výjimkami S_m a ⟨4,5⟩. Ověřeno na všech 23 663 126 pologrupách rodu ≤ 31. Důkaz sepsán; opírá se o známá lemmata Bras-Amorós–Bulygin (arXiv:0810.1619), proto je netrivialita hraniční.
+- Zahozeno jako triviální: L = SS + 1 (každý nenulový prvek S pod F je součtem dvou mezer: jinak by s−1, …, s−m+1 ∈ S a vodič by byl ≤ s); M + G2 ≤ g + 1 (rovnost přesně pro F < 2m, počítáno Fibonacciho čísly, známé); min |2G| = 2g − 1 (|A+A| ≥ 2|A| − 1); |2G| ≤ 3g − 3 do g = 15 a 2 výjimky v g = 16 (Buchweitz, známé); ostatní meze v (3) jsou jednořádkové.
 
 ## Prostředí
 - nauty 2.9.3 a Lean 4.37.1 nainstalovány do scratchpadu (mimo repozitář).
