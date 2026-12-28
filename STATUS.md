@@ -1,18 +1,31 @@
 # STATUS
 
-Metrika (kandidáti, kteří prošli všemi kontrolami: rozsah, netriviální, novost ověřena/označena): **3**
+Metrika (kandidáti, kteří prošli všemi kontrolami: rozsah, netriviální, novost ověřena/označena): **4**
 
 | Oblast | Stav | Kandidáti |
 |---|---|---|
 | A. LCM/GCD řádků kombinatorických trojúhelníků | hotovo | A1, A2, A3 |
-| B. Statistiky na binárních slovech | další | – |
-| C. Malé grafy a stromy (nauty) | čeká | – |
+| B. Statistiky na binárních slovech | hotovo | B2 |
+| C. Malé grafy a stromy (nauty) | další | – |
 
 ## Oblast A (hotovo)
 - Prohledáno ~55 trojúhelníků (lcm i gcd řádku) fitem p-adických valuací (`scripts/a_lcm_rows.py`, `results/a_search.txt`).
 - Zahozeno jako triviální nebo známé: lcm_k C(n,k) (Farhi), lcm_k kC(n,k) = L(n) (Nair), lcm C(2n,k) a lcm C(2n+1,2k) (specializace Farhiho), lcm k²C(n,k) a gcd-tvary typu gcd_k kC(n,k) = n (jedna řádka algebry).
 - Zbylé nálezy se slily do tří rodin: A1 (multinomické), A2 (MacMahonovy krabice, obsahuje Narayanova čísla), A3 (součin po sobě jdoucích řádků).
 - Všechny tři mají sepsaný důkaz (AI, neověřený). Lean: TODO, nic z toho není krátké.
+
+## Oblast B (hotovo)
+- C program `scripts/b_wordstats.c`: 34 statistik na všech binárních slovech, n ≤ 20 uloženo, n = 21..24 souhrnně. Proti referenci v Pythonu: 0 nesouladů.
+- Hledány rovnosti rozdělení (i zjemněné podle počtu jedniček, s posunem, „zrcadlené“ n+c−t, na podtřídách), symetrická sdružená rozdělení, bodové meze konstantní v n a extrémy.
+- Jediná rovnost rozdělení: INV ~ MAJ (MacMahon, známé; slouží jako kontrola správnosti).
+- **Kandidát B2:** MAW = BS + 2, zobecněno na σ písmen.
+- Zahozeno:
+  - B1 „každé slovo délky n má přesně n privilegovaných faktorů“ – známé (Peltomäki, arXiv:1306.6768: každá pozice přidá právě jeden nový privilegovaný faktor).
+  - B3 „max MAW = n, 6 maximalizátorů“ – známé (mez Mignosi–Restivo–Sciortino 2002; maximalizátory z Ficiho Prop. 9, arXiv:2412.21145, přes B2).
+  - B4 „max počet neohraničených faktorů = ⌊n²/4⌋+2, maximalizátory = konjugáty 0^⌊n/2⌋1^⌈n/2⌉, počet lcm(n,2)“ – ověřeno do n = 24, ale **triviální**: neohraničený faktor délky ≥ 2 začíná a končí různými písmeny, první výskyty dávají prosté zobrazení do dvojic (i<j) s w_i≠w_j, kterých je #0·#1.
+  - max LY = ⌊n²/4⌋+2 – známé (Glen–Simpson–Smyth, arXiv:1701.00928). max PL – v OEIS A090701 (Ravsky).
+  - BORD + LUB ≤ n, PER + BORD ≤ n, LPF + PL ≤ n+1, PL + LPS ≤ n+1, LRF + SAW ≤ n, LRF + PL ≤ n, BORD + PL ≤ n – triviální nebo slabé (těsné jen na 0^n), mají důkaz na jeden či dva řádky.
+  - ONES + PL ≤ n+1 (tj. PL ≤ min(#0,#1)+1) – nezkoumáno do hloubky; pravděpodobně snadné. Zapsáno do NEXT.md.
 
 ## Prostředí
 - nauty 2.9.3 a Lean 4.37.1 nainstalovány do scratchpadu (mimo repozitář).

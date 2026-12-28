@@ -1,0 +1,20 @@
+[abs:"minimal absent words" AND abs:bispecial] 1 hits
+    2402.18090v3 Computing Minimal Absent Words and Extended Bispecial Factors with CDAWG Space
+[abs:"minimal forbidden" AND abs:"special factors"] 0 hits
+[abs:"minimal absent words" AND abs:"number of"] 6 hits
+    1806.02718v1 Alignment-free sequence comparison using absent words
+    1502.06370v1 A framework for space-efficient string kernels
+    2105.08496v3 Combinatorics of minimal absent words for a sliding window
+    1909.02804v2 Minimal Unique Substrings and Minimal Absent Words in a Sliding Window
+    2004.01493v4 R-enum: Enumeration of Characteristic Substrings in BWT-runs Bounded Space
+    2202.13591v2 Minimal Absent Words on Run-Length Encoded Strings
+[abs:"unbordered factors" AND abs:"maximum number"] 0 hits
+## Minimal Unique Substrings and Minimal Absent Words in a Sliding Window
+A substring $u$ of a string $T$ is called a minimal unique substring (MUS) of $T$ if $u$ occurs exactly once in $T$ and any proper substring of $u$ occurs at least twice in $T$. A string $w$ is called a minimal absent word (MAW) of $T$ if $w$ does not occur in $T$ and any proper substring of $w$ occurs in $T$. In this paper, we study the problems of computing MUSs and MAWs in a sliding window over a given string $T$. We first show how the set of MUSs can change in a sliding window over $T$, and present an $O(n\logσ)$-time and $O(d)$-space algorithm to compute MUSs in a sliding window of width $d$ over $T$, where $σ$ is the maximum number of distinct characters in every window. We then give tight upper and lower bounds on the maximum number of changes in the set of MAWs in a sliding window over $T$. Our bounds improve on the previous results in [Crochemore et al., 2017].
+
+## Combinatorics of minimal absent words for a sliding window
+A string $w$ is called a minimal absent word (MAW) for another string $T$ if $w$ does not occur in $T$ but the proper substrings of $w$ occur in $T$. For example, let $Σ= \{\mathtt{a, b, c}\}$ be the alphabet. Then, the set of MAWs for string $w = \mathtt{abaab}$ is $\{\mathtt{aaa, aaba, bab, bb, c}\}$. In this paper, we study combinatorial properties of MAWs in the sliding window model, namely, how the set of MAWs changes when a sliding window of fixed length $d$ is shifted over the input string $T$ of length $n$, where $1 \leq d &lt; n$. We present \emph{tight} upper and lower bounds on the maximum number of changes in the set of MAWs for a sliding window over $T$, both in the cases of general alphabets and binary alphabets. Our bounds improve on the previously known best bounds [Crochemore et al., 2020].
+
+## Alignment-free sequence comparison using absent words
+Sequence comparison is a prerequisite to virtually all comparative genomic analyses. It is often realised by sequence alignment techniques, which are computationally expensive. This has led to increased research into alignment-free techniques, which are based on measures referring to the composition of sequences in terms of their constituent patterns. These measures, such as $q$-gram distance, are usually computed in time linear with respect to the length of the sequences. In this paper, we focus on the complementary idea: how two sequences can be efficiently compared based on information that does not occur in the sequences. A word is an {\em absent word} of some sequence if it does not occur in the sequence. An absent word is {\em minimal} if all its proper factors occur in the sequence. Here we present the first linear-time and linear-space algorithm to compare two sequences by considering {\em all} their minimal absent words. In the process, we present results of combinatorial interest, and also extend the proposed techniques to compare circular sequences. We also present an algorithm that, given a word $x$ of length $n$, computes the largest integer for which all factors of $x$ of that length occur in some minimal absent word of $x$ in time and space $\cO(n)$. Finally, we show that the known asymptotic upper bound on the number of minimal absent words of a word is tight.
+

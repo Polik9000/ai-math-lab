@@ -1,0 +1,37 @@
+[2,2,6,4,10,6,14,8,18,10,22,12,26,14] 2 hits
+   A109043 a(n) = lcm(n,2).
+   A204904 p(n)-q(n), where (p(n), q(n)) is the least pair of odd primes for which n divides p(n)-q(n).
+[1,2,3,5,7,9,11,14,17,20,24,28,32,36] 2 hits
+   A056834 a(n) = floor(n^2/7).
+   A183140 a(n) = [1/s]+[2/s]+...+[n/s], where s=2+sqrt(2) and []=floor.
+[1,2,2,2,2,3,3,4,4,4,5,5,5,6] 2 hits
+   A090701 a(n) is the minimal number k such that every binary word of length n can be divided into k palindromes.
+   A339332 Sums of antidiagonals in A283683.
+[1,2,3,4,5,5,6,6,7,7,8,8,8,9] 1 hits
+   A354535 a(n) is the number of different tile sizes after n iterations of the "Square Multiscale" substitution.
+[2,2,6,6,6,8,6,6,6,6,6,6,6] 0 hits
+[2,8,24,66,172,434,1068,2572,6084,14170] 0 hits
+[4,10,22,52,120,276,622,1404,3126,6898] 0 hits
+[2,8,26,74,198,504,1246,3008,7142,16720] 0 hits
+[2,7,20,52,130,314,744,1732,3980,9040] 0 hits
+[2,6,12,28,56,132,268,596,1260,2676] 0 hits
+[unbordered factors] 3 hits
+   A309894 Number of unbordered factors of length n in the Thue-Morse sequence A010060.
+   A225179 a(n) = min{2 + c_n + 2(c_1 + c_2 + ... + c_(n-1)) | n = p + q, 1 <= p < q < n, gcd(p, q) = 1, and p/q has continued fraction expansion [0; c_1, c_2, .
+   A334600 Number of length-n binary strings having a unique border.
+[minimal absent words] 1 hits
+   A400892 Number of length-n traces next to an alternating middle column in Rule 30.
+[privileged words] 10 hits
+   A231208 Number of binary "privileged words" of length n.
+   A297184 Number of closed binary words of length n that are not privileged.
+   A297185 One-half of the number of closed binary words of length n that are not privileged.
+   A235609 List of privileged words over the alphabet {1,2}.
+   A003849 The infinite Fibonacci word (start with 0, apply 0->01, 1->0, take limit).
+   A096268 Period-doubling sequence (or period-doubling word): fixed point of the morphism 0 -> 01, 1 -> 00.
+[closed factors] 10 hits
+   A394421 a(1) = 1, a(2) = 2; for n > 2, a(n) is an unused number that is as close as possible to a(n-1), shares a factor with a(n-1), and rad(a(n)*a(n-1)) has 
+   A394413 a(1) = 1, a(2) = 2; for n > 2, a(n) is an unused positive number that shares a factor with a(n-1) while being as close as possible to a(n-2). If two s
+   A336799 The numbers visited on a square spiral, with a(1)=1, a(2)=2, a(3) = 6, when stepping to an unvisited number as close as possible to the n = 1 starting
+   A344467 Numbers that return to the origin when performing a non-backtracking walk on a 2D square lattice where at each step the walk moves as close as possibl
+   A394418 a(1) = 1, a(2) = 2; for n > 2, a(n) is an unused positive number that shares a factor with a(n-1) while being as close as possible to a(n-2). If two s
+   A268241 Number of closed factors of length n in Thue-Morse sequence A010060.

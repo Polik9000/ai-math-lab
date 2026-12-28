@@ -1,0 +1,1 @@
+sigma=3, n<=9: words 29523, failures 0
