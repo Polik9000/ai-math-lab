@@ -1,11 +1,17 @@
 # STATUS
 
+## 3. běh – formalizace A3 v Lean 4 + Mathlib – HOTOVO
+- Hlavní věta prošla: **ano** (`A3.statement`). Ostrost pro všechna r: **ano** (`A3.sharp`), přesný deficit v₂ = 1 (`A3.sharp_deficit`).
+- Metrika: **47/47** lemmat a vět bez `sorry`; `Todo.lean` prázdný; jen standardní axiomy (`results/a3_lean_axioms.txt`).
+- Znění (`lean/A3/Statement.lean`) proti kandidátovi: věcná nesrovnalost žádná, jen název souboru v zadání (`REPORT.md`).
+- Verdikt v `candidates/A3-lcm-consecutive-rows.md`: **formalizováno**. Novost A3 dál neověřena.
+
 ## Revize (2. běh) – pokus vyvrátit kandidáty D1, A3, A2, A1, B2 – HOTOVO
 - D1 (vč. D2): **ZNÁMÉ** (Oliveira 1991, Věty 1.1/1.3 a 1.7). Lean formalizace hotová (`lean/D1Gaps.lean`).
 - A3: **PŘEŽIL** (4 kontroly). A2: **PŘEŽIL** (4 kontroly). A1: **PŘEŽIL** (4 kontroly).
 - B2: **PŘEŽIL** (4 kontroly), pravděpodobně folklór; MRS 2002 a Carpi–de Luca 2001 nedostupné.
 - Metrika revize: kandidátů s konečným verdiktem **5/5**. Vyvráceno 0, díra v důkazu 0.
-- Žádný důkaz kromě D1 (Lean) není ověřený. Kroky pro člověka: `NEXT.md`, část „Revize“.
+- Žádný důkaz kromě D1 (Lean) není ověřený (stav po 2. běhu; ve 3. běhu přibyl A3 v Leanu). Kroky pro člověka: `NEXT.md`, část „Revize“.
 
 ### Metrika 1. běhu (před revizí)
 Metrika (kandidáti, kteří prošli všemi kontrolami: rozsah, netriviální, novost ověřena/označena): **5**

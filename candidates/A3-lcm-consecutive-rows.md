@@ -1,5 +1,34 @@
 # A3: LCM součinu c po sobě jdoucích řádků Pascalova trojúhelníku
 
+## VERDIKT (3. běh, Lean): **formalizováno**
+Tvrzení i ostrost meze jsou dokázány v Lean 4 + Mathlib, bez `sorry`, bez vlastních axiomů, bez `native_decide`
+(`lean/A3/`, Lean v4.38.0-rc2, Mathlib d3bea86e). Kontrola: `lean/A3/check.sh /cesta/k/mathlib4` (41 s, 0 chyb, 0 varování).
+
+| Výrok | Lean | Stav |
+|---|---|---|
+| Tvrzení: pro c ≥ 1, n ≥ max(0, 2c−5) platí identita | `A3.statement : A3.Statement` (`Main.lean`) | dokázáno |
+| Mez je ostrá: c = 2^r+2, n = 2c−6 ⇒ identita selhává, **pro všechna r** | `A3.sharp : A3.SharpStatement` (`Sharp.lean`) | dokázáno |
+| v₂ levé strany je v tom případě přesně o 1 menší | `A3.sharp_deficit` (`Sharp.lean`) | dokázáno |
+| r = 0..7 přímým výpočtem (nezávisle na důkazu) | `A3.direct_r0` … `direct_r7`, `decide +kernel` (`SharpInstances.lean`) | ověřeno |
+| Lemma 1 (Kummer), Lemma 2 (Farhi), konstrukce k*, klíčová nerovnost | `kummer`, `farhi_le`, `farhi_attained`, `kstar_ge`, `no_level_E2`, `key_ineq` | dokázáno |
+
+`#print axioms` u všech 47 deklarací: jen `propext, Classical.choice, Quot.sound` (`results/a3_lean_axioms.txt`).
+Znění v `lean/A3/Statement.lean` je doslovný přepis oddílu „Znění“ níže. Pravá strana je v ℚ, podmínka na n v ℤ.
+Porovnání bod po bodu je v `REPORT.md` („Kontrola znění“): věcná nesrovnalost žádná. Předpoklad c ≥ 1 není v důkazu potřeba.
+
+**Co to mění:** důkaz A3 už není jen „AI, neověřeno“: potvrdil ho Lean. Člověk má zkontrolovat jen, že 7 řádků
+`Statement.lean` odpovídá znění. **Co to nemění:** novost dál není ověřená (viz 2. běh). Dodatek o posloupnostech se silnou
+dělitelností (oblast F) formalizován není. Řádek „Lean: nezkoušeno“ v tabulce 2. běhu níže je tím překonán.
+
+**Důkaz ostrosti** (nový, v Leanu `Sharp.lean`; v 1. běhu byl jen výpočet). Buď M = 2^r, n = 2M−2, c = M+2, p = 2.
+Mez řádku N je e(N) − v₂(N+1), kde e(N) = ⌊log₂(N+1)⌋, a součet těchto mezí je v₂ pravé strany.
+- k ≠ M−1 (pak r ≥ 1): v řádku t = 0 (N = 2M−2) je mez r. Úroveň j = r ale není přenos, protože N mod M = M−2 a
+  k mod M ≠ M−1 (jinak k = M−1, protože k ≤ 2M−2). Proto v₂ C(N,k) ≤ r−1 < r.
+- k = M−1: v řádku t = c−1 (N = 3M−1) je mez ≥ 1, protože e = r+1 a v₂(3M) = r. Přenos tam není žádný:
+  pro j ≤ r je N mod 2^j = 2^j−1, pro j = r+1 je N mod 2M = M−1 = k.
+Každé k tedy v nějakém řádku nedosáhne meze, takže v₂(levá) < v₂(pravá). Deficit je přesně 1, protože k* = M−1 dosáhne meze
+ve všech řádcích t ≤ c−2 (konstrukce k* pro c−1 řádků, kde 2(c−1) ≤ n+5 platí) a mez posledního řádku je ≤ 1.
+
 ## VERDIKT (revize, 2. běh): **PŘEŽIL** – 4 nezávislé kontroly prošly; novost neověřena, Lean ne
 Pokus tvrzení vyvrátit nebo najít díru v důkazu nebyl úspěšný. To z něj **nedělá ověřený výsledek**: důkaz je stále jen
 AI-důkaz bez Leanu a bez lidské kontroly. Skeptická poznámka: důkaz je Farhiho důkaz přes Kummerovu větu, rozšířený o volbu

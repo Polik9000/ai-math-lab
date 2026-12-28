@@ -7,6 +7,8 @@
   při novém kontejneru se musí instalace zopakovat (postup v `lean/README.md`).
 - (2. běh) Nedostupné plné texty: Komeda, Semigroup Forum 57 (1998) – paywall Springer; Buchweitz, disertace Hannover 1976;
   Rosales–García-Sánchez 2009 (kniha). Rocha, diplomová práce UFC 2015: stažení přerušeno proxy (`repositorio.ufc.br`).
+- (3. běh) Lean 4 + Mathlib šel znovu použít (stejný toolchain a cache), nic neblokovalo. A3 je formalizováno (`lean/A3/`),
+  bez zablokovaných lemmat.
 - (2. běh) Lean pro A1, A2, A3, B2 nezkoušen. Mathlib běží (viz D1), takže nejde o technickou blokádu, ale o rozhodnutí
   kvůli rozsahu. A1 a A3 potřebují v_p lcm přes Finset, Kummera/Legendre (`padicValNat_choose`, `Nat.factorization_lcm`)
   a explicitní konstrukci maximalizátoru: odhadem stovky řádků. A2 potřebuje MacMahonův vzorec, který v Mathlibu není.

@@ -1,5 +1,13 @@
 # NEXT
 
+## 3. běh (A3 v Lean): kroky pro člověka
+1. **Zkontrolovat znění** `lean/A3/Statement.lean` (7 řádků kódu) proti oddílu „Znění“ v `candidates/A3-lcm-consecutive-rows.md`.
+   Jen tohle Lean neumí potvrdit. Tabulka bod po bodu je v `REPORT.md`, „Kontrola znění“.
+2. **Spustit kontrolu** `lean/A3/check.sh /cesta/k/mathlib4` (verze v `lean/README.md`) a porovnat s `results/a3_lean_axioms.txt`.
+3. **Novost A3** zůstává neověřená (bod 2 níže). Formalizace na ní nic nemění.
+4. **A1 v Lean** by mohl převzít `Kummer.lean`, `Farhi.lean` a `Valuation.lean`. Chybí Kummer pro multinomické koeficienty
+   (součet přenosů přes části) a konstrukce maximalizátoru A1.
+
 ## Revize (2. běh): konkrétní kroky pro člověka
 Seřazeno podle hodnoty. Nic z toho jsem neudělal; rozhodnutí jsou na člověku.
 
@@ -13,7 +21,7 @@ Seřazeno podle hodnoty. Nic z toho jsem neudělal; rozhodnutí jsou na člověk
    Prohlédnout citace Farhiho článku (Amer. Math. Monthly 116 (2009) 836–839) a Bously–Farhiho.
 3. **A1–A3: lidská kontrola důkazů.** Každý je po prvočíslech na 1–2 strany (A2 má nejdelší případový rozbor, krok 6).
    Audit, tabulky kroků a skripty jsou v `candidates/A*.md`; kontrolní skripty jsou `scripts/a*_proof_audit.py`.
-4. **Lean pro A3 nebo A1** (nejkratší z přeživších). Mathlib má Kummera (`padicValNat_choose`) i Legendre. Chybí jen
+4. **Lean pro A3 nebo A1** (nejkratší z přeživších). *(3. běh: A3 hotovo, viz výše.)* Mathlib má Kummera (`padicValNat_choose`) i Legendre. Chybí jen
    bookkeeping v_p(lcm přes Finset) = max a konstrukce k*. Prostředí: `lean/README.md`.
 5. **D1: zkontrolovat Lean soubor** (`lake env lean lean/D1Gaps.lean` v adresáři Mathlibu, verze v `lean/README.md`) a porovnat
    s Oliveirovým důkazem Věty 1.7. Kandidát se do metriky nového výsledku nepočítá (je známý).
