@@ -1,0 +1,11 @@
+n ≤ 120, c ≤ 20
+  S0 MacMahon: součin = H(a)H(b)H(c)H(a+b+c)/(H(a+b)H(b+c)H(c+a)): 343 případů, selhání 0
+  S5 a* ∈ [0, n] (pro n ≥ c−2): 50158 případů, selhání 0
+  S2 G(x) = c⌊x/q⌋ + αρ + (ρ−T)₊ + K: 5330595 případů, selhání 0
+  S3 κ ∈ {0,1}: 5330595 případů, selhání 0
+  S3 V_q(a) = (ν−T)₊ − Φ(a): 5330595 případů, selhání 0
+  S5 V_q ≡ 0 pro q > n+c: 7313 případů, selhání 0
+  S6 R_q = 0 pro q > n+c: 7313 případů, selhání 0
+  S4 V_q(a) ≤ C_q: 4922510 případů, selhání 0
+  S6 C_q = R_q (q ≤ n+c): 66745 případů, selhání 0
+  S5 V_q(a*) = C_q (q | P): 64747 případů, selhání 0

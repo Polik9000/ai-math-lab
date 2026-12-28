@@ -1,5 +1,42 @@
 # A2: LCM počtů rovinných rozkladů v krabici a × (n−a) × c
 
+## VERDIKT (revize, 2. běh): **PŘEŽIL** – 4 nezávislé kontroly prošly; novost neověřena, Lean ne
+Pokus tvrzení vyvrátit nebo najít díru v důkazu nebyl úspěšný. To z něj **nedělá ověřený výsledek**: důkaz je stále jen
+AI-důkaz bez Leanu a bez lidské kontroly.
+
+| # | Kontrola | Čím | Výsledek |
+|---|---|---|---|
+| 1 | Literatura | `results/novelty/A_revision_literature.md`: Farhi 2009, Hong 2009, Guo 2010, Farhi 1002.1383 (celý), Bousla–Farhi, 4 otázky na MSE; dotazy na OEIS, arXiv a Stack Exchange API | tvrzení ani vzorec pro Narayanova čísla (c = 2) nenalezeny. Google Scholar nedostupný (403) |
+| 2 | Ruční audit důkazu řádek po řádku | tabulka níže | žádná díra; jedno místo zdůvodněno jen zběžně (q ∈ (n+c, n+2c−1] v kroku 6), doplněno |
+| 3 | Kroky důkazu na konkrétních hodnotách | `scripts/a2_proof_audit.py 120 20` (nový, nezávislý na `a2_proof_checks.py`), `results/a2_proof_audit.txt` | S0 (343 krabic), S2/S3 (5 330 595), S4 (4 922 510), S5 (64 747 + 50 158), S6 (66 745 + 7 313): 0 selhání |
+| 4 | Protipříklady, nová implementace valuací (numpy, Legendre přes superfaktoriály) | `scripts/a2_attack.py`, `results/a2_attack.txt`: okraj n ∈ [c−2, c+11] pro c ≤ 400 (5 599 dvojic); náhodně n ≤ 15 000, c ≤ 599 (300); n+c a n+2c−1 u mocnin prvočísel, c až 4 096 (1 141); hill climbing na nejmenší rezervu a* ∈ [0, n] (30 lokálních minim, 14× rezerva 0) | 0 selhání |
+| 5 | Přímý výpočet ve velkých číslech z MacMahonova součinu (ne ze superfaktoriálů) | `a2_attack.py bigint`: c ≤ 5, n ≤ 30 (149 dvojic) | 0 selhání |
+| – | Lean | nezkoušeno: chybí MacMahonův vzorec v Mathlibu; viz `BLOCKED.md` | neověřeno |
+
+Kontroly 3–5 používají kód nezávislý na skriptech 1. běhu. Implementace valuací v útoku se shoduje se známými selháními
+pod mezí (c = 3, n = 0; c = 6, n ≤ 3; c = 7, n ≤ 2), takže chyby vůbec umí najít.
+
+### Audit důkazu
+| Krok | Hodnocení | Poznámka |
+|---|---|---|
+| 0: superfaktoriálový tvar, V_q = G(0)+G(n)−G(a)−G(b) | OK | algebra přepočítána ručně, S0 a S3 v kódu |
+| 1: valuace pravé strany | OK | v_p(L(x)) = #{i : p^i ≤ x}; jmenovatel po úrovních |
+| 2: tvar G | OK | 5,3 mil. případů |
+| 3: V_q(a) = (ν−T)₊ − Φ(a) | OK | odvozeno znovu: V = κ(c − αq) + (ν−T)₊ − (ρ_a−T)₊ − (ρ_b−T)₊ |
+| 4: horní mez C_q | OK | (x−T)₊ + (y−T)₊ ≥ (x+y−2T)₊; mez platí bez ohledu na to, který případ κ nastane |
+| 5: a* ∈ [0, n] | OK | jediné místo, kde se používá n ≥ c−2; pro P ≥ c i P < c ověřeno ručně |
+| 5: tři případy γ = 0; γ ≥ 1, ν+γ < q; γ ≥ 1, ν+γ ≥ q | OK | každou nerovnost B−γ ≤ A a A ≤ B−γ jsem přepočítal ve dvou podpřípadech |
+| 5: úrovně q > n+c | OK | argumenty h jsou ≤ n+c < q |
+| 6: C_q = R_q pro q ≤ n+c | OK | tři případy pro u; 66 745 případů |
+| 6: R_q = 0 pro q > n+c | **zdůvodnění chybělo, tvrzení platí** | text píše jen „α = 0 a oba členy se odečtou“. Doplněk: pro q ∈ (n+c, n+2c−1] je #{t ∈ [c, 2c−1] : n+t ≥ q} = n+2c−q a jediný násobek q v [n+1, n+2c−1] má násobnost min(s−1, 2c+1−s) = 2c+1−s = n+2c−q pro s = q−n+1 ≥ c+2; rozdíl je 0. V kódu 7 313 případů |
+| závěr | OK | |
+
+**Co zůstává neověřeno:** formální důkaz (Lean nebo člověk) a novost. Tvrzení je přirozené zobecnění Farhiho identity
+a pro c = 2 dává identitu pro lcm Narayanových čísel. Taková identita může být v literatuře, kterou hledání nepokryla.
+
+---
+## Původní záznam (1. běh, ponechán beze změn)
+
 **Stav:** prošel kontrolami (rozsah, netriviální, novost označena). Důkaz sepsán (AI, pokus 2), **neověřen Leanem ani člověkem**.
 
 ## Znění

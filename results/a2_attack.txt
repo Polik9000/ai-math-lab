@@ -1,0 +1,36 @@
+mode boundary: 5599 pairs (n, c) with n >= c-2, max n = 411, max c = 400, failures 0
+mode random: 300 pairs (n, c) with n >= c-2, max n = 14996, max c = 599, failures 0
+mode ppow: 1141 pairs (n, c) with n >= c-2, max n = 8193, max c = 4096, failures 0
+mode climb: 30 pairs (n, c) with n >= c-2, max n = 2035, max c = 2019, failures 0
+mode bigint: 149 pairs (n, c) with n >= c-2, max n = 30, max c = 5, failures 0
+climb 0 local min slack 1 at (612, 612)
+climb 1 local min slack 0 at (990, 991)
+climb 2 local min slack 0 at (1452, 1453)
+climb 3 local min slack 2 at (1129, 1127)
+climb 4 local min slack 2 at (1496, 1497)
+climb 5 local min slack 0 at (1751, 1753)
+climb 6 local min slack 19 at (886, 888)
+climb 7 local min slack 0 at (935, 937)
+climb 8 local min slack 10 at (1246, 1227)
+climb 9 local min slack 2 at (625, 623)
+climb 10 local min slack 4 at (1435, 1429)
+climb 11 local min slack 0 at (351, 353)
+climb 12 local min slack 0 at (256, 257)
+climb 13 local min slack 4 at (992, 993)
+climb 14 local min slack 5 at (1464, 1466)
+climb 15 local min slack 0 at (387, 389)
+climb 16 local min slack 0 at (1866, 1867)
+climb 17 local min slack 0 at (539, 541)
+climb 18 local min slack 10 at (2035, 2019)
+climb 19 local min slack 6 at (154, 143)
+climb 20 local min slack 0 at (600, 601)
+climb 21 local min slack 7 at (924, 922)
+climb 22 local min slack 0 at (1150, 1151)
+climb 23 local min slack 2 at (173, 171)
+climb 24 local min slack 0 at (1996, 1997)
+climb 25 local min slack 3 at (349, 350)
+climb 26 local min slack 1 at (1230, 1230)
+climb 27 local min slack 3 at (447, 446)
+climb 28 local min slack 0 at (618, 619)
+climb 29 local min slack 0 at (1221, 1223)
+mode climb: 30 pairs (n, c) with n >= c-2, max n = 2035, max c = 2019, failures 0

@@ -1,0 +1,8 @@
+[abs:"least common multiple" AND abs:"binomial coefficients"] 2 hits
+    1002.1383v2 An analog of the arithmetic triangle obtained by replacing the products by the least common multiples
+    2612.32680v1 Polynomial Binomid Sequences: Finiteness and Classification in Degree Three
+[abs:"least common multiple" AND abs:"Pascal"] 1 hits
+    2609.23024v2 Extremal Least Common Multiples in Rows of Pascal's Triangle
+[abs:"least common multiple" AND abs:"product" AND abs:binomial] ERROR HTTP Error 429: Unknown Error
+[ti:"least common multiple" AND abs:binomial] ERROR HTTP Error 429: Unknown Error
+[abs:Farhi AND abs:"least common multiple"] ERROR HTTP Error 429: Unknown Error
