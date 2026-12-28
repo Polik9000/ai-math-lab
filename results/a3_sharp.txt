@@ -1,0 +1,8 @@
+r=0 c=3 n=0: v2(lcm)=0, v2(formula)=1, FAILS
+r=1 c=4 n=2: v2(lcm)=3, v2(formula)=4, FAILS
+r=2 c=6 n=6: v2(lcm)=10, v2(formula)=11, FAILS
+r=3 c=10 n=14: v2(lcm)=27, v2(formula)=28, FAILS
+r=4 c=18 n=30: v2(lcm)=68, v2(formula)=69, FAILS
+r=5 c=34 n=62: v2(lcm)=165, v2(formula)=166, FAILS
+r=6 c=66 n=126: v2(lcm)=390, v2(formula)=391, FAILS
+r=7 c=130 n=254: v2(lcm)=903, v2(formula)=904, FAILS

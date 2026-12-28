@@ -1,0 +1,5 @@
+A1 N=300 M/C=12 cases 211904 failures 0 []
+
+real	0m1.294s
+user	0m1.303s
+sys	0m0.040s

@@ -1,0 +1,17 @@
+PP c=1 lcm: OK up to n=150: L(n+1)^1 * (n+1)^-1
+PP c=1 gcd: no fit
+PP c=2 lcm: OK up to n=150: L(n+2)^1 * L(n+3)^1 * (n+1)^-1 * (n+2)^-2 * (n+3)^-1
+PP c=2 gcd: no fit
+PP c=3 lcm: OK up to n=150: L(n+3)^1 * L(n+4)^1 * L(n+5)^1 * (n+1)^-1 * (n+2)^-2 * (n+3)^-3 * (n+4)^-2 * (n+5)^-1 * 2^2
+PP c=3 gcd: no fit
+PP c=4 lcm: OK up to n=150: L(n+4)^1 * L(n+5)^1 * L(n+6)^1 * L(n+7)^1 * (n+1)^-1 * (n+2)^-2 * (n+3)^-3 * (n+4)^-4 * (n+5)^-3 * (n+6)^-2 * (n+7)^-1 * 2^4 * 3^2
+PP c=4 gcd: no fit
+PP c=5 lcm: no fit
+PP c=5 gcd: no fit
+PP c=6 lcm: no fit
+PP c=6 gcd: no fit
+multinomial m=2: L(n+1)^1 * (n+1)^-1
+multinomial m=3: L(n+2)^1 * L((n+2)//2)^1 * (n+1)^-1 * (n+2)^-1
+multinomial m=4: L(n+3)^1 * L((n+3)//2)^1 * L((n+3)//3)^1 * (n+1)^-1 * (n+2)^-1 * (n+3)^-1
+multinomial m=5: L(n+4)^1 * L((n+4)//2)^1 * L((n+4)//3)^1 * L((n+4)//4)^1 * (n+1)^-1 * (n+2)^-1 * (n+3)^-1 * (n+4)^-1
+multinomial m=6: L(n+5)^1 * L((n+5)//2)^1 * L((n+5)//3)^1 * L((n+5)//4)^1 * L((n+5)//5)^1 * (n+1)^-1 * (n+2)^-1 * (n+3)^-1 * (n+4)^-1 * (n+5)^-1

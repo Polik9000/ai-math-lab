@@ -1,0 +1,2 @@
+levels 11220 per-level mismatches 0 []
+(n,c,p) triples 7467 without simultaneous maximizer 0

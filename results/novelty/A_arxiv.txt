@@ -1,0 +1,7 @@
+[abs:"least common multiple" AND abs:multinomial] 0 hits
+[abs:"least common multiple" AND abs:Narayana] 0 hits
+[abs:"least common multiple" AND abs:"plane partitions"] 0 hits
+[abs:"least common multiple" AND abs:"binomial coefficients"] 2 hits
+    1002.1383v2 An analog of the arithmetic triangle obtained by replacing the products by the least common multiples
+    2612.32680v1 Polynomial Binomid Sequences: Finiteness and Classification in Degree Three
+[ti:"least common multiple" AND abs:Farhi] ERROR HTTP Error 429: Unknown Error

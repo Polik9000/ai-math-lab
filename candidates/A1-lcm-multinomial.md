@@ -1,0 +1,69 @@
+# A1: LCM multinomických koeficientů s nejvýše m částmi
+
+**Stav:** prošel kontrolami (rozsah, netriviální, novost označena). Důkaz sepsán (AI), **neověřen Leanem ani člověkem**.
+
+## Znění
+
+Značení: L(x) = lcm(1, 2, …, x), L(0) = 1. Pro n ≥ 0 a m ≥ 1 buď
+
+M(n, m) = lcm { n! / (k₁! k₂! ⋯ k_m!) : k_i ≥ 0 celá, k₁ + ⋯ + k_m = n }.
+
+**Tvrzení.** Pro všechna n ≥ 0, m ≥ 1:
+
+M(n, m) = ∏_{j=1}^{m−1} L(⌊(n+m−1)/j⌋) / ∏_{j=1}^{m−1} (n+j).
+
+Ekvivalentně (přes n! = ∏_{j≥1} L(⌊n/j⌋), což plyne z Legendreova vzorce):
+M(n, m) = n! / ∏_{j=m}^{n+m−1} L(⌊(n+m−1)/j⌋).
+
+Pro m = 2 je to Farhiho identita lcm_k C(n,k) = L(n+1)/(n+1) ([arXiv:0906.2295](https://arxiv.org/abs/0906.2295)). Pro m ≥ n dostaneme M = n!.
+
+Prvních pár členů pro m = 3: 1, 2, 6, 12, 60, 180, 420, 1680, 15120, 12600, 138600 (n = 1..11).
+
+## Objev
+
+`scripts/a_lcm_rows.py` a `scripts/a_families.py`: fit p-adických valuací pro n ≤ 27 a m ≤ 6 (lineární soustava pro exponenty ansatzu ∏ L(⌊(n+j)/d⌋)^e · ∏ (n+j)^f). Explicitně se vzorec porovnal pro n ≤ 30 a m ≤ 6.
+
+## Ověření rozsahu
+
+`scripts/a_verify.py A1 300 12`: pro každé prvočíslo p ≤ n+m se spočítá max_k v_p(multinomický koeficient) přesně, dynamickým programováním nad ciferným součtem v soustavě o základu p (Legendre: v_p = (Σ s_p(k_i) − s_p(n))/(p−1)). Výsledek se porovná s v_p pravé strany.
+- Rozsah: 0 ≤ n ≤ 300, 2 ≤ m ≤ 12, všechna prvočísla p ≤ n+m.
+- **211 904 trojic (n, m, p), 0 selhání.** (`results/a1_verify.txt`)
+- Konstrukce maximalizátoru z důkazu (krok 4) strojově ověřena na 43 720 trojicích (n ≤ 160, m ≤ 13), 0 selhání (`scripts/a_proof_checks.py`, `results/a_proof_checks.txt`).
+
+## Triviálnost
+
+Neplyne z definice ani z jedné řádky algebry: horní mez je Legendre po úrovních, ale rovnost vyžaduje, aby jediné rozložení dosáhlo maxima na všech úrovních p^i najednou (krok 4). Jde o zobecnění Farhiho identity, ne o její přímý důsledek.
+
+## Novost (označeno: v prohledaných zdrojích nenalezeno; netvrdím, že je nové)
+
+- OEIS, hledání podle členů `1,2,6,12,60,180,420,1680,15120,12600,138600` (m=3) a `1,2,6,24,60,360,1260,10080,15120,151200` (m=4): **0 zásahů**. Slovní hledání „least common multiple multinomial“: jen nesouvisející posloupnosti (A219365, A219434, A000670, A000045). (`results/novelty/A_oeis.txt`)
+- arXiv API, `abs:"least common multiple" AND abs:multinomial`: 0 zásahů. (`results/novelty/A_arxiv.txt`)
+- Formal Conjectures (klon z 2026-12-28, commit 017f9f7): žádný soubor nekombinuje lcm a multinomické/binomické koeficienty v tomto smyslu.
+- Web (2 dotazy): nalezeny jen identity pro jeden řádek binomických koeficientů (Farhi; Hong [arXiv:0907.3401](https://arxiv.org/abs/0907.3401); q-analogie Guo [arXiv:0907.2870](https://arxiv.org/abs/0907.2870); Bousla–Farhi [arXiv:1907.06700](https://arxiv.org/abs/1907.06700)). Multinomickou verzi jsem nenašel.
+- Pozor: jde o přirozené zobecnění, takže je dost pravděpodobné, že je známé v literatuře, kterou tato hledání nepokryla.
+
+## Důkaz (pokus 1, úplný; AI, neověřeno)
+
+Fixuj prvočíslo p, piš N = n+m−1, S = N+1 = n+m. Pro n = 0 jsou obě strany 1. Dále n ≥ 1.
+
+**Krok 1 (valuace pravé strany).** v_p(L(x)) = #{i ≥ 1 : p^i ≤ x}. Proto
+Σ_{j=1}^{m−1} v_p L(⌊N/j⌋) = Σ_{i≥1} #{1 ≤ j ≤ m−1 : j·p^i ≤ N} = Σ_i min(m−1, ⌊N/p^i⌋),
+Σ_{j=1}^{m−1} v_p(n+j) = Σ_i #{j ∈ [1, m−1] : p^i | n+j} = Σ_i (⌊N/p^i⌋ − ⌊n/p^i⌋).
+Rozdíl: v_p(pravá strana) = Σ_{i≥1} β_i, kde β_i = ⌊n/p^i⌋ − max(0, ⌊N/p^i⌋ − (m−1)).
+
+**Krok 2 (Legendre).** v_p(n!/∏k_t!) = Σ_{i≥1} (⌊n/p^i⌋ − Σ_t ⌊k_t/p^i⌋).
+
+**Krok 3 (horní mez).** Polož x_t = k_t + 1 ≥ 1, Σ x_t = S. Pak ⌊k_t/q⌋ = ⌈x_t/q⌉ − 1 a Σ_t ⌈x_t/q⌉ ≥ max(m, ⌈S/q⌉). Odtud Σ_t ⌊k_t/q⌋ ≥ max(0, ⌈S/q⌉ − m) = max(0, ⌊N/q⌋ + 1 − m). Každý sčítanec v kroku 2 je tedy ≤ β_i, a proto v_p(každý multinomický koeficient) ≤ v_p(pravá strana).
+
+**Krok 4 (dosažení).** Buď e ≥ 0 největší s ⌈S/p^e⌉ > m (existuje, protože ⌈S/1⌉ = n+m > m a ⌈S/p^i⌉ → 1). Polož P = p^e, S = QP + r, 0 ≤ r < P. Z ⌈S/P⌉ > m plyne Q ≥ m (a r > 0, pokud Q = m). Z ⌈S/(pP)⌉ ≤ m plyne S ≤ mpP, tedy Q ≤ mp, a Q ≤ mp − 1, pokud r > 0.
+Zvol celá y_1, …, y_m s y_t ∈ [1, p] pro t < m, y_m ∈ [1, p] pro r = 0, y_m ∈ [0, p−1] pro r > 0 a Σ y_t = Q. To jde, protože Q leží v dosažitelném rozsahu součtů [m−1+[r=0], mp−[r>0]].
+Polož x_t = y_t·P (t < m), x_m = y_m·P + r. Pak 1 ≤ x_t ≤ pP a Σ x_t = S. Pro úroveň q = p^i:
+- i ≤ e: q | P, proto Σ_t ⌈x_t/q⌉ = QP/q + ⌈r/q⌉ = ⌈S/q⌉ = max(m, ⌈S/q⌉), protože ⌈S/q⌉ ≥ ⌈S/P⌉ > m.
+- i > e: q ≥ pP ≥ x_t ≥ 1, proto každé ⌈x_t/q⌉ = 1 a součet je m = max(m, ⌈S/q⌉), protože ⌈S/q⌉ ≤ ⌈S/(pP)⌉ ≤ m.
+Rovnost tedy nastává na všech úrovních a k_t = x_t − 1 dosahuje v_p(pravá strana).
+
+**Krok 5.** v_p(M(n,m)) je maximum v_p přes všechna rozložení, takže se rovná v_p(pravé strany) pro každé p. Obě strany jsou kladná racionální čísla se stejnými valuacemi, a jsou proto rovny. ∎
+
+## Lean
+
+TODO. Důkaz není krátký: potřebuje Legendreův vzorec pro multinomické koeficienty, lcm přes Finset a explicitní konstrukci. Formalizaci jsem nezkoušel.
