@@ -1,3 +1,8 @@
 accepted published: {('peninsqu', True): 50, ('squincir', True): 50, ('triincir', True): 50, ('triinpen', True): 50, ('triinsqu', True): 49}
 rejected damaged (pieces enlarged by 1e-7): {('peninsqu', True): 49, ('squincir', True): 49, ('triincir', True): 49, ('triinpen', True): 49, ('triinsqu', True): 48}
 no certificate: 1 files with exact touches undecided by intervals: 47
+triRcir: reconstructed records accepted 48/48, value agrees with all digits on the web 36/48, enlarged by 1e-7 rejected 48/48
+squRcir: reconstructed records accepted 48/48, value agrees with all digits on the web 41/48, enlarged by 1e-7 rejected 48/48
+triRpen: reconstructed records accepted 48/48, value agrees with all digits on the web 33/48, enlarged by 1e-7 rejected 48/48
+triRsqu: reconstructed records accepted 48/48, value agrees with all digits on the web 36/48, enlarged by 1e-7 rejected 48/48
+penRsqu: reconstructed records accepted 48/48, value agrees with all digits on the web 37/48, enlarged by 1e-7 rejected 48/48

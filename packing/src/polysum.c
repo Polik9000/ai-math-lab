@@ -118,19 +118,28 @@ static double viol(const Cfg*c){ /* sum of violations */
 static double sum(const Cfg*c){double s=0;for(int i=0;i<N;i++)s+=c->p[i][3];return s;}
 static int cmpi(const void*a,const void*b);static double key[NM];
 static int cmpi(const void*a,const void*b){double x=key[*(int*)a],y=key[*(int*)b];return x<y?-1:x>y;}
-static long nlp=0;
+static long nlp=0;static double cutoff=-1;static double CF=3; /* abandon a local search that cannot reach cutoff */
+/* symmetry: SYM=0 none, f>=2 rotation C_f, -1 mirror x->-x. Pieces 0..MB-1 are the variables, the rest are images. */
+static int SYM=0,MB,NF;           /* NF = number of fixed base pieces (centre / on the axis), stored last among bases */
+static int bi[NM],mult[NM];static double Q_[NM][4],sg_[NM],ofs[NM];static int fixd[NM];
+static void symsetup(int sym,int nf){SYM=sym;NF=nf;int f=sym==0?1:sym<0?2:sym;MB=(N-nf)/f+nf;int j=MB;
+  for(int i=0;i<MB;i++){bi[i]=i;Q_[i][0]=Q_[i][3]=1;Q_[i][1]=Q_[i][2]=0;sg_[i]=1;ofs[i]=0;fixd[i]=i>=MB-nf;mult[i]=fixd[i]?1:f;}
+  for(int i=0;i<MB-nf;i++)for(int g=1;g<f;g++,j++){bi[j]=i;if(sym<0){Q_[j][0]=-1;Q_[j][1]=Q_[j][2]=0;Q_[j][3]=1;sg_[j]=-1;ofs[j]=M_PI;}
+    else{double a=2*M_PI*g/f;Q_[j][0]=cos(a);Q_[j][1]=-sin(a);Q_[j][2]=sin(a);Q_[j][3]=cos(a);sg_[j]=1;ofs[j]=a;}}}
+static void expand(Cfg*c){for(int j=MB;j<N;j++){double*b=c->p[bi[j]],*p=c->p[j];p[0]=Q_[j][0]*b[0]+Q_[j][1]*b[1];p[1]=Q_[j][2]*b[0]+Q_[j][3]*b[1];p[2]=sg_[j]*b[2]+ofs[j];p[3]=b[3];}}
+
 /* sequential LP; returns merit value; c feasible to ~tol on exit */
 static double slp(Cfg*c,double Dl,double stop,int maxit){
-  const double nu=4;int m=4*N;double cst[VM],l[VM],u[VM],d[VM],sc[NM];
+  const double nu=4;int m=4*MB;double cst[VM],l[VM],u[VM],d[VM],sc[NM];
   double V=viol(c),f=-sum(c)+nu*V;
   /* order by x */
-  {int id[NM];for(int i=0;i<N;i++){id[i]=i;key[i]=c->p[i][0]*0.8+c->p[i][1]*0.6;}qsort(id,N,sizeof(int),cmpi);Cfg q=*c;for(int i=0;i<N;i++)memcpy(c->p[i],q.p[id[i]],32);}
+  if(!SYM){int id[NM];for(int i=0;i<N;i++){id[i]=i;key[i]=c->p[i][0]*0.8+c->p[i][1]*0.6;}qsort(id,N,sizeof(int),cmpi);Cfg q=*c;for(int i=0;i<N;i++)memcpy(c->p[i],q.p[id[i]],32);}
   int small=0;
   for(int it=0;it<maxit;it++){
     nr=0;
-    for(int i=0;i<N;i++){double*a=c->p[i];sc[i]=1/fmax(SR*a[3],0.3*SR/sqrt(N)*(C?1:1.7));
+    for(int i=0;i<MB;i++){double*a=c->p[i];sc[i]=1/fmax(SR*a[3],0.3*SR/sqrt(N)*(C?1:1.7));
       for(int q=0;q<4;q++){cst[4*i+q]=0;l[4*i+q]=-Dl;u[4*i+q]=Dl;}
-      cst[4*i+3]=-1;l[4*i+3]=fmax(-Dl,-a[3]-1e-12);
+      cst[4*i+3]=-mult[i];if(fixd[i]){if(SYM>0){l[4*i]=l[4*i+1]=l[4*i+2]=-1e-15;u[4*i]=u[4*i+1]=u[4*i+2]=1e-15;}else{l[4*i]=l[4*i+2]=-1e-15;u[4*i]=u[4*i+2]=1e-15;}}l[4*i+3]=fmax(-Dl,-a[3]-1e-12);
       double reach=(2+SR)*Dl*1.5;
       for(int v=0;v<K;v++){double cv=cos(a[2]+2*M_PI*v/K),sv=sin(a[2]+2*M_PI*v/K);double x=a[0]+SR*a[3]*cv,y=a[1]+SR*a[3]*sv;
         if(!C){double r=sqrt(x*x+y*y);if(r<1-reach)continue;Row*w=&R[nr++];w->nz=4;for(int q=0;q<4;q++)w->ix[q]=4*i+q;
@@ -138,7 +147,8 @@ static double slp(Cfg*c,double Dl,double stop,int maxit){
         else for(int k=0;k<C;k++){double g=CA-cnx[k]*x-cny[k]*y;if(g>reach)continue;Row*w=&R[nr++];w->nz=4;for(int q=0;q<4;q++)w->ix[q]=4*i+q;
           double nx=cnx[k],ny=cny[k];w->a[0]=nx;w->a[1]=ny;w->a[2]=SR*a[3]*(-nx*sv+ny*cv)*sc[i];w->a[3]=SR*(nx*cv+ny*sv);w->b=g;}
       }}
-    for(int i=0;i<N;i++)for(int j=i+1;j<N;j++){double*a=c->p[i],*b=c->p[j];double dx=b[0]-a[0],dy=b[1]-a[1],rr=SR*(a[3]+b[3])+2.2*(2+SR)*Dl;
+    for(int j=MB;j<N;j++)sc[j]=sc[bi[j]];
+    for(int i=0;i<MB;i++)for(int j=i+1;j<N;j++){if(bi[j]<i)continue;double*a=c->p[i],*b=c->p[j];double dx=b[0]-a[0],dy=b[1]-a[1],rr=SR*(a[3]+b[3])+2.2*(2+SR)*Dl;
       if(dx*dx+dy*dy>=rr*rr)continue;int e1=0,e2=0;double g=sepax(a,b,&e1),h=sepax(b,a,&e2);int I=i,J=j,e=e1;if(h>g){I=j;J=i;e=e2;g=h;}
       if(g>2.2*(2+SR)*Dl)continue;
       a=c->p[I];b=c->p[J];dx=b[0]-a[0];dy=b[1]-a[1];double ph=a[2]+M_PI/K+2*M_PI*e/K,nx=cos(ph),ny=sin(ph);
@@ -146,13 +156,15 @@ static double slp(Cfg*c,double Dl,double stop,int maxit){
         double G0=nx*X+ny*Y-SA*a[3];if(G0>2.5*(2+SR)*Dl)continue;if(nr>=RM-20)break;
         Row*w=&R[nr++];w->nz=8;for(int q=0;q<4;q++){w->ix[q]=4*I+q;w->ix[4+q]=4*J+q;}
         w->a[0]=nx;w->a[1]=ny;w->a[2]=-(-ny*X+nx*Y)*sc[I];w->a[3]=SA;
-        w->a[4]=-nx;w->a[5]=-ny;w->a[6]=-SR*b[3]*(-nx*sv+ny*cv)*sc[J];w->a[7]=-SR*(nx*cv+ny*sv);w->b=G0;}}
+        w->a[4]=-nx;w->a[5]=-ny;w->a[6]=-SR*b[3]*(-nx*sv+ny*cv)*sc[J];w->a[7]=-SR*(nx*cv+ny*sv);w->b=G0;
+        if(SYM)for(int h=0;h<8;h+=4){int P=h?J:I;if(P>=MB){double A0=w->a[h],A1=w->a[h+1];w->a[h]=A0*Q_[P][0]+A1*Q_[P][2];w->a[h+1]=A0*Q_[P][1]+A1*Q_[P][3];w->a[h+2]*=sg_[P];int b0=4*bi[P];for(int q=0;q<4;q++)w->ix[h+q]=b0+q;}}}}
     double pf=lp(m,cst,l,u,nu,fmax(1e-14,fmin(1e-5,stop*0.05)),d);nlp++;
     double pred=f+sum(c)-pf; /* f = -sum+nu V ; model value = -sum + pf */
-    Cfg q=*c;for(int i=0;i<N;i++){q.p[i][0]+=d[4*i];q.p[i][1]+=d[4*i+1];q.p[i][2]+=d[4*i+2]*sc[i];q.p[i][3]=fmax(0,q.p[i][3]+d[4*i+3]);}
-    double V2=viol(&q),f2=-sum(&q)+nu*V2;double act=f-f2;
+    Cfg q=*c;for(int i=0;i<MB;i++){q.p[i][0]+=d[4*i];q.p[i][1]+=d[4*i+1];q.p[i][2]+=d[4*i+2]*sc[i];q.p[i][3]=fmax(0,q.p[i][3]+d[4*i+3]);}
+    expand(&q);double V2=viol(&q),f2=-sum(&q)+nu*V2;double act=f-f2;
     if(act>0){*c=q;f=f2;V=V2;}
     if(act>0.7*pred)Dl=fmin(Dl*2,0.2);else if(act<0.25*pred)Dl*=act<0?0.25:0.5;
+    if(it>=4&&-f+CF*pred<cutoff)break;
     if(pred<stop){if(++small>=2)break;}else small=0;
     if(Dl<1e-13)break;
   }
@@ -199,22 +211,24 @@ static void move(Cfg*c){
   double r=U();double s0=sum(c)/N;
   if(r<0.45){ /* remove few, reinsert into holes / at random */
     int k=1+(int)(3*U()*U());double mean=s0;int bias=U()<.5;
-    for(int q=0;q<k;q++){int i=rnd64()%N;if(bias)for(int t=0;t<2;t++){int j=rnd64()%N;if(c->p[j][3]<c->p[i][3])i=j;}
+    for(int q=0;q<k;q++){int i=rnd64()%MB;if(bias)for(int t=0;t<2;t++){int j=rnd64()%MB;if(c->p[j][3]<c->p[i][3])i=j;}
       c->p[i][3]=0;double bx=0,by=0,bg=-1e9;int tr=U()<.3?1:(int)(1+60*U());for(int t=0;t<tr;t++){double x,y;randpt(&x,&y);double g=hole(c,x,y);if(g>bg){bg=g;bx=x;by=y;}}
       c->p[i][0]=bx;c->p[i][1]=by;c->p[i][2]=2*M_PI*U();c->p[i][3]=mean*(0.1+0.6*U());}
-    if(U()<.5)for(int i=0;i<N;i++)c->p[i][3]*=0.97;
+    if(U()<.5)for(int i=0;i<MB;i++)c->p[i][3]*=0.97;
   }else if(r<0.65){ /* local scramble */
     double x,y;randpt(&x,&y);double rad=s0*(0.8+1.6*U()),am=0.1+0.7*U();
-    for(int i=0;i<N;i++){double X=c->p[i][0]-x,Y=c->p[i][1]-y;if(X*X+Y*Y<rad*rad){c->p[i][0]+=am*s0*G()*.5;c->p[i][1]+=am*s0*G()*.5;c->p[i][2]+=am*G()*2;c->p[i][3]*=0.6;}}
+    for(int i=0;i<MB;i++){double X=c->p[i][0]-x,Y=c->p[i][1]-y;if(X*X+Y*Y<rad*rad){c->p[i][0]+=am*s0*G()*.5;c->p[i][1]+=am*s0*G()*.5;c->p[i][2]+=am*G()*2;c->p[i][3]*=0.6;}}
   }else if(r<0.8){ /* global jitter */
-    double am=exp(log(0.02)+U()*log(12));for(int i=0;i<N;i++){c->p[i][0]+=am*s0*G();c->p[i][1]+=am*s0*G();c->p[i][2]+=am*G()*1.5;c->p[i][3]*=1-am;}
+    double am=exp(log(0.02)+U()*log(12));for(int i=0;i<MB;i++){c->p[i][0]+=am*s0*G();c->p[i][1]+=am*s0*G();c->p[i][2]+=am*G()*1.5;c->p[i][3]*=1-am;}
   }else if(r<0.9){ /* swap sizes / rotate one */
-    int i=rnd64()%N,j=rnd64()%N;double t=c->p[i][3];c->p[i][3]=c->p[j][3];c->p[j][3]=t;if(U()<.5)c->p[i][2]+=M_PI/K*(U()<.5?1:2*U());
+    int i=rnd64()%MB,j=rnd64()%MB;double t=c->p[i][3];c->p[i][3]=c->p[j][3];c->p[j][3]=t;if(U()<.5)c->p[i][2]+=M_PI/K*(U()<.5?1:2*U());
   }else{ /* rotate a disc-shaped cluster */
     double x,y;randpt(&x,&y);double rad=s0*(1+2.0*U()),a=(U()<.5?M_PI/K:2*M_PI*U());double ca=cos(a),sa=sin(a);
-    for(int i=0;i<N;i++){double X=c->p[i][0]-x,Y=c->p[i][1]-y;if(X*X+Y*Y<rad*rad){c->p[i][0]=x+ca*X-sa*Y;c->p[i][1]=y+sa*X+ca*Y;c->p[i][2]+=a;c->p[i][3]*=0.8;}}
+    for(int i=0;i<MB;i++){double X=c->p[i][0]-x,Y=c->p[i][1]-y;if(X*X+Y*Y<rad*rad){c->p[i][0]=x+ca*X-sa*Y;c->p[i][1]=y+sa*X+ca*Y;c->p[i][2]+=a;c->p[i][3]*=0.8;}}
   }
-  for(int i=0;i<N;i++){double*p=c->p[i];for(int t=0;t<50;t++){int in=1;if(!C)in=p[0]*p[0]+p[1]*p[1]<1;else for(int k=0;k<C;k++)if(cnx[k]*p[0]+cny[k]*p[1]>CA)in=0;if(in)break;p[0]*=.93;p[1]*=.93;}}
+  for(int i=0;i<MB;i++){double*p=c->p[i];for(int t=0;t<50;t++){int in=1;if(!C)in=p[0]*p[0]+p[1]*p[1]<1;else for(int k=0;k<C;k++)if(cnx[k]*p[0]+cny[k]*p[1]>CA)in=0;if(in)break;p[0]*=.93;p[1]*=.93;}}
+  for(int i=0;i<MB;i++)if(fixd[i]){c->p[i][0]=0;if(SYM>0)c->p[i][1]=0;else{double e=M_PI/K;c->p[i][2]=M_PI/2+e*floor((c->p[i][2]-M_PI/2)/e+0.5);}}
+  expand(c);
 }
 static int load(const char*f,Cfg*c){FILE*g=fopen(f,"r");if(!g)return 0;double v;int n=0;if(fscanf(g,"%lf",&v)!=1){fclose(g);return 0;}
   memset(c,0,sizeof*c);while(n<NM&&fscanf(g,"%lf %lf %lf %lf",&c->p[n][0],&c->p[n][1],&c->p[n][2],&c->p[n][3])==4)n++;fclose(g);return n;}
@@ -227,9 +241,41 @@ int main(int ac,char**av){
   rs[0]=sd*0x9E3779B97F4A7C15ULL+1;rs[1]=sd^0xD1B54A32D192ED03ULL;for(int i=0;i<20;i++)rnd64();
   SR=1/(2*sin(M_PI/K));SA=1/(2*tan(M_PI/K));for(int k=0;k<K;k++){cb[k]=cos(2*M_PI*k/K);sb[k]=sin(2*M_PI*k/K);cm[k]=cos(M_PI/K+2*M_PI*k/K);sm_[k]=sin(M_PI/K+2*M_PI*k/K);}
   if(C){CA=1/(2*tan(M_PI/C));CR=1/(2*sin(M_PI/C));for(int k=0;k<C;k++){double a=-M_PI/2+2*M_PI*k/C;cnx[k]=cos(a);cny[k]=sin(a);}}else CR=1;
-  double t0=now(),best=-1,tb=0;Cfg B,cur,q;long nl=0;int verb=getenv("VERB")!=0;
+  double t0=now(),best=-1,tb=0;Cfg B,cur,q;long nl=0;int verb=getenv("VERB")!=0;if(getenv("CF"))CF=atof(getenv("CF"));
   /* extra seeds: solutions of neighbouring n */
   Cfg sdv[40];int sn[40],ns=0;for(int a=8;a<ac&&ns<40;a++){int k=load(av[a],&sdv[ns]);if(k>0){sn[ns]=k;ns++;}}
+  symsetup(0,0);const char*se=getenv("SYM");int symmode=se?atoi(se):0; /* SYM=1: search in random symmetric subspaces, relax into full space */
+  if(symmode){
+    double sb[16];for(int i=0;i<16;i++)sb[i]=-1;long tr=0,imp=0;
+    while(now()-t0<T){tr++;
+      int f,nf;for(;;){double r=U();if(r<0.4){f=-1;nf=N%2+2*(rnd64()%3);if(nf>N)continue;}
+        else{if(C==0)f=2+rnd64()%5;else if(C==4)f=U()<.6?2:4;else f=C;nf=N%f;if(nf>1)continue;if(nf==1&&K%f)continue;}
+        break;}
+      symsetup(f,nf);double s0=typ();
+      double tb1=-1;
+      for(int z=0;z<5;z++){for(int i=0;i<MB;i++){randpt(&q.p[i][0],&q.p[i][1]);q.p[i][2]=2*M_PI*U();q.p[i][3]=s0*.3;if(fixd[i]){q.p[i][0]=0;if(f>0)q.p[i][1]=0;q.p[i][2]=M_PI/2+(U()<.5?0:M_PI/K);}}
+        expand(&q);slp(&q,0.05,1e-4,60);double v=value(&q);nl++;if(v>tb1){tb1=v;cur=q;}}
+      slp(&cur,0.03,1e-6,80);double cv=value(&cur),tv=cv;Cfg tc=cur;int stall=0;
+      while(stall<60+8*MB&&now()-t0<T){q=cur;move(&q);cutoff=cv*(1-0.03/N);slp(&q,0.04,1e-4,40);cutoff=-1;double v=value(&q);nl++;
+        if(v>cv-0.004*cv/N*2){slp(&q,0.01,1e-7,40);v=value(&q);}
+        double Tm=0.004*cv/N*(stall%60<30?0.15:1)*2;stall++;
+        if(v>cv+1e-7||U()<exp((v-cv)/Tm)){cur=q;cv=v;}
+        if(v>tv+1e-7){tv=v;tc=q;stall=0;}
+        if(stall==40+4*MB){cur=tc;cv=tv;}}
+      /* relax without symmetry */
+      symsetup(0,0);q=tc;for(int i=0;i<N;i++)for(int e=0;e<3;e++)q.p[i][e]+=1e-3*s0*G();
+      slp(&q,0.01,1e-7,80);slp(&tc,0.001,1e-13,60);if(value(&q)<value(&tc))q=tc;
+      Cfg c2=q;double c2v=value(&q);for(int z=0;z<(c2v>0.997*fbest(bf)?3*N:10);z++){q=c2;move(&q);cutoff=c2v*(1-0.01/N);slp(&q,0.04,1e-4,40);cutoff=-1;double v=value(&q);nl++;if(v>c2v-0.002*c2v/N){slp(&q,0.01,1e-7,40);v=value(&q);}if(v>c2v+1e-7){c2v=v;c2=q;z=0;}}
+      if(verb)fprintf(stderr,"%.0fs sym %d nf %d: %.8f relaxed %.8f\n",now()-t0,f,nf,tv,c2v);
+      if(c2v>best){slp(&c2,0.001,1e-13,60);best=value(&c2);B=c2;tb=now()-t0;imp+=save(bf,&B,best);}
+    }
+    printf("k%d c%d n%d seed %llu SYM best %.12f at %.0fs traj %ld loc %ld lp %ld\n",K,C,N,sd,best,tb,tr,nl,nlp);return 0;
+  }
+  if(T<=0){ /* polish mode: refine the configuration in bestfile, write result to argv[7] */
+    Cfg z;if(load(bf,&z)!=N){printf("bad seed\n");return 1;}
+    for(int t=0;t<24;t++){q=z;double am=t?0.004*(t%6):0;for(int i=0;i<N;i++){q.p[i][0]+=am*z.p[i][3]*G();q.p[i][1]+=am*z.p[i][3]*G();q.p[i][2]+=am*G();q.p[i][3]*=0.99-0.02*(t%4);}
+      slp(&q,0.002*(1+t%5),1e-13,200);double v=value(&q);if(v>best){best=v;B=q;}}
+    save(av[7],&B,best);printf("%.10f\n",best);return 0;}
   double cv=-1;int stall=0,runs=0;
   while(now()-t0<T){
     if(cv<0||stall>40+6*N){ /* new trajectory */
@@ -243,7 +289,7 @@ int main(int ac,char**av){
       }
       slp(&cur,0.03,1e-6,80);cv=value(&cur);nl++;
     }
-    q=cur;move(&q);slp(&q,0.04,1e-4,40);double v=value(&q);nl++;
+    q=cur;move(&q);cutoff=cv*(1-0.02/N);slp(&q,0.04,1e-4,40);cutoff=-1;double v=value(&q);nl++;
     if(v>cv-0.004*cv/N){slp(&q,0.01,1e-7,40);v=value(&q);}
     double Tm=0.03*cv/N*(stall%60<30?0.15:1)*0.1;
     if(v>cv+1e-7){cur=q;cv=v;stall=0;}

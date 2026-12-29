@@ -11,24 +11,31 @@ def ulp(s): return 10.0**-(len(s.split('.')[1]) if '.' in s else 9)
 def best(cat,n):
     try: return float(open(f'{H}/best/{cat}/{n}.txt').readline())
     except Exception: return -1.
+def recon(cat,n): return float(open(f'{H}/records/reconstructed/{cat}/{n}.txt').readline())
+def status(c,n,b,r):
+    """A = beats every value the truncated web number can stand for and the polished picture;
+    B = beats the polished reconstruction of the published picture and the shown digits, but not provably the hidden digits"""
+    w=recon(c,n)
+    if b<=w+1e-9: return 'same' if b>w-1e-9 else 'below'
+    return 'A' if b>=float(r)+ulp(r)+1e-9 else 'B' if b>float(r) else 'b'
 if __name__=='__main__':
     T=float(sys.argv[1]);order=sys.argv[2];cats=sys.argv[3].split(',') if len(sys.argv)>3 else list(CATS)
     lo,hi=(int(sys.argv[4]),int(sys.argv[5])) if len(sys.argv)>5 else (3,50);rounds=int(sys.argv[6]) if len(sys.argv)>6 else 1
     os.makedirs(f'{H}/work',exist_ok=True);lock=threading.Lock()
-    R={c:rec(c) for c in cats}
+    R={c:rec(c) for c in cats};MODES=[int(x) for x in os.environ.get('MODES','0,1').split(',')]
     for rd in range(rounds):
-        jobs=[(c,n) for n in range(hi,lo-1,-1) for c in cats]
-        if order=='weak': jobs.sort(key=lambda j:best(*j)/float(R[j[0]][j[1]]))   # most behind first
-        if order=='open': jobs=[j for j in jobs if best(*j)<float(R[j[0]][j[1]])+ulp(R[j[0]][j[1]])]
+        jobs=[(c,n,m) for n in range(hi,lo-1,-1) for c in cats for m in MODES]
+        if order=='weak': jobs.sort(key=lambda j:best(*j[:2])/float(R[j[0]][j[1]]))   # most behind first
+        if order=='open': jobs=[j for j in jobs if best(*j[:2])<float(R[j[0]][j[1]])+ulp(R[j[0]][j[1]])]
         q=queue.Queue();[q.put(j) for j in jobs]
         def w():
             while True:
-                try: c,n=q.get_nowait()
+                try: c,n,md=q.get_nowait()
                 except queue.Empty: return
                 os.makedirs(f'{H}/best/{c}',exist_ok=True);f=f'{H}/best/{c}/{n}.txt'
                 nb=[f'{H}/best/{c}/{m}.txt' for m in (n+1,n-1,n+2,n-2) if os.path.exists(f'{H}/best/{c}/{m}.txt')]
-                b0=best(c,n);sd=random.randrange(1<<40)
-                o=subprocess.run([f'{H}/polysum',*map(str,CATS[c]),str(n),str(T),str(sd),f,'0',*nb],capture_output=True,text=True).stdout.strip()
-                b=best(c,n);r=R[c][n];st='RECORD' if b>=float(r)+ulp(r)+1e-9 else 'match' if b>=float(r)-1e-9 else 'below'
-                with lock: open(f'{H}/work/log.csv','a').write(f'{time.time():.0f},{c},{n},{T:.0f},{b0:.10f},{b:.10f},{r},{b-float(r):+.6f},{st},"{o}"\n')
+                b0=best(c,n);sd=random.randrange(1<<40);Tn=max(8,T*min(1,(n/45)**1.5))
+                o=subprocess.run([f'{H}/polysum',*map(str,CATS[c]),str(n),str(round(Tn,1)),str(sd),f,'0',*nb],capture_output=True,text=True,env=dict(os.environ,SYM=str(md))).stdout.strip()
+                b=best(c,n);r=R[c][n];st=status(c,n,b,r)
+                with lock: open(f'{H}/work/log.csv','a').write(f'{time.time():.0f},{c},{n},{Tn:.0f}{'s' if md else ''},{b0:.10f},{b:.10f},{r},{b-float(r):+.6f},{st},"{o}"\n')
         ts=[threading.Thread(target=w) for _ in range(4)];[t.start() for t in ts];[t.join() for t in ts]
