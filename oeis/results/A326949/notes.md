@@ -1,0 +1,5 @@
+**Co se počítá:** a(n) = součet přes k <= n počtu neizomorfních systémů množin, které pokrývají přesně k bodů a mají různé stopy bodů (T_0). Prázdná množina smí v systému být.
+**Metoda 1 (`prog1.py`):** Burnsideovo lemma pro všechny systémy (2^(počet cyklů na podmnožinách)) a inverzní plethysmus: dosazení p_i -> x^i - x^(2i).
+**Metoda 2 (`prog2.py`):** Burnsideovo lemma, podmínka T_0 a pokrytí přímou Möbiovou inverzí přes všechny rozklady množiny {0..k}; bez plethysmu.
+**Společný prvek:** obě metody stojí na Burnsideově lemmatu, liší se zpracování T_0. Obě reprodukují a(0)-a(5), kde a(5) spočítal Max Alekseyev.
+**Rozsah:** obě metody do n = 8. Hodnota n = 9 (149 číslic) je jen v `out1.txt`.
