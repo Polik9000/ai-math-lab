@@ -1,0 +1,22 @@
+n,value,value_text,author,date,raw
+3,2,??PARSE 1-2.,Evert Stenlund,June 2010,??PARSE 1-2. | s = 1 | Trivial. || s = 3/2 = 1.5 | Trivial. || s = 1.930+ | Found by Evert Stenlund | in June 2010.
+4,2,??PARSE 1-2.,Evert Stenlund,June 2010,??PARSE 1-2. | s = 1 | Trivial. || s = 3/2 = 1.5 | Trivial. || s = 1.930+ | Found by Evert Stenlund | in June 2010.
+9,8,??PARSE 5-8.,Evert Stenlund,June 2010,??PARSE 5-8. | s = 2 | Trivial. || s = 2 + √2/3 = 2.471+ | Found by Evert Stenlund | in June 2010. || s = 5/2 = 2.5 | Trivial.
+10,8,??PARSE 5-8.,Evert Stenlund,June 2010,??PARSE 5-8. | s = 2 | Trivial. || s = 2 + √2/3 = 2.471+ | Found by Evert Stenlund | in June 2010. || s = 5/2 = 2.5 | Trivial.
+11,2.779,s = 2.779+,Evert Stenlund,June 2010,s = 2.779+ | Found by Evert Stenlund | in June 2010.
+12,2.897,s = 6 (1 + √2) / 5 = 2.897+,Maurizio Morandi,June 2010,s = 6 (1 + √2) / 5 = 2.897+ | Found by Maurizio Morandi | in June 2010.
+13,2.976,s = 2.976+,David W. Cantrell,July 2012,s = 2.976+ | Found by David W. Cantrell | in July 2012.
+19,18,??PARSE 14-18.,Maurizio Morandi,June 2010,??PARSE 14-18. | s = 3 | Trivial. || s = 3 + 1/√5 = 3.447+ | Found by Maurizio Morandi | in June 2010. || 20-21. | s = 7/2 = 3.5 | Trivial.
+22,3.745,s = 3.745+,David W. Cantrell,July 2012,s = 3.745+ | Found by David W. Cantrell | in July 2012.
+23,3.83361,s = 3.83361+,Joshua Wolk,September 2026,s = 3.83361+ | Found by Joshua Wolk | in September 2026.
+24,3.88042,s = 3.88042+,Joshua Wolk,September 2026,s = 3.88042+ | Found by Joshua Wolk | in September 2026.
+25,3.939,??PARSE s = 3.939+,David W. Cantrell; Joshua Wolk,September 2026,??PARSE s = 3.939+ | Found by David W. Cantrell | in August 2012. || s = 3.97638+ | Found by Joshua Wolk | in September 2026. || 27-32. | s = 4 | Trivial.
+26,3.939,??PARSE s = 3.939+,David W. Cantrell; Joshua Wolk,September 2026,??PARSE s = 3.939+ | Found by David W. Cantrell | in August 2012. || s = 3.97638+ | Found by Joshua Wolk | in September 2026. || 27-32. | s = 4 | Trivial.
+33,4.414,??PARSE s = 3 + √2 = 4.414+,Maurizio Morandi; David W. Cantrell,July 2012,??PARSE s = 3 + √2 = 4.414+ | Found by Maurizio Morandi | in July 2012. || s = 4 + √2/3 = 4.471+ | Found by David W. Cantrell | in July 2012. || 35-36. | s = 9/2 = 4.5 | Trivial.
+34,4.414,??PARSE s = 3 + √2 = 4.414+,Maurizio Morandi; David W. Cantrell,July 2012,??PARSE s = 3 + √2 = 4.414+ | Found by Maurizio Morandi | in July 2012. || s = 4 + √2/3 = 4.471+ | Found by David W. Cantrell | in July 2012. || 35-36. | s = 9/2 = 4.5 | Trivial.
+37,4.71566,s = 4.71566+,Yanis Gomes,December 2026,s = 4.71566+ | Found by Yanis Gomes | in December 2026.
+38,4.78325,s = 4.78325+,Joshua Wolk ,September 2026,s = 4.78325+ | Found by Joshua Wolk in September 2026.
+39,4.82808,s = 4.82808+,Joshua Wolk,September 2026,s = 4.82808+ | Found by Joshua Wolk | in September 2026.
+40,4.88214,s = 4.88214+,Yanis Gomes,October 2026,s = 4.88214+ | Found by Yanis Gomes | in October 2026.
+41,4.92311,s = 4.92311+,Joshua Wolk,September 2026,s = 4.92311+ | Found by Joshua Wolk | in September 2026.
+42,4.94325,s = 4.94325+,Yanis Gomes,October 2026,s = 4.94325+ | Found by Yanis Gomes | in October 2026.

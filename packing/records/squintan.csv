@@ -1,0 +1,39 @@
+n,value,value_text,author,date,raw
+1,2,s = 2,Trivial,,s = 2 | Trivial.
+2,2.828,s = 2√2 = 2.828+,Trivial,,s = 2√2 = 2.828+ | Trivial.
+3,3,s = 3,Trivial,,s = 3 | Trivial.
+4,3.535,s = 5 / √2 = 3.535,Erich Friedman,March 2005,s = 5 / √2 = 3.535 | Found by Erich Friedman | in March 2005.
+5,4,s = 4,Erich Friedman,March 2005,s = 4 | Found by Erich Friedman | in March 2005.
+6,4,s = 4,Trivial,,s = 4 | Trivial.
+7,4.414,s = 3 + √2 = 4.414+,Erich Friedman,March 2005,s = 3 + √2 = 4.414+ | Found by Erich Friedman | in March 2005.
+8,4.828,s = 2 + 2√2 = 4.828+,Erich Friedman,March 2005,s = 2 + 2√2 = 4.828+ | Found by Erich Friedman | in March 2005.
+9,4.949,s = 7 / √2 = 4.949+,Erich Friedman,March 2005,s = 7 / √2 = 4.949+ | Found by Erich Friedman | in March 2005.
+10,5,s = 5,Trivial,,s = 5 | Trivial.
+11,5.414,s = 4 + √2 = 5.414+,Erich Friedman,March 2005,s = 4 + √2 = 5.414+ | Found by Erich Friedman | in March 2005.
+12,5.656,s = 4√2 = 5.656+,Erich Friedman,March 2005,s = 4√2 = 5.656+ | Found by Erich Friedman | in March 2005.
+13,5.828,s = 3 + 2√2 = 5.828+,Erich Friedman,March 2005,s = 3 + 2√2 = 5.828+ | Found by Erich Friedman | in March 2005.
+14,6,s = 6,Erich Friedman,March 2005,s = 6 | Found by Erich Friedman | in March 2005.
+15,6,s = 6,Trivial,,s = 6 | Trivial.
+16,6.363,s = 9 / √2 = 6.363+,Erich Friedman,March 2005,s = 9 / √2 = 6.363+ | Found by Erich Friedman | in March 2005.
+17,6.414,s = 5 + √2 = 6.414+,Erich Friedman,March 2005,s = 5 + √2 = 6.414+ | Found by Erich Friedman | in March 2005.
+18,6.828,s = 4 + 2√2 = 6.828+,Erich Friedman,March 2005,s = 4 + 2√2 = 6.828+ | Found by Erich Friedman | in March 2005.
+19,6.949,s = 2 + 7 / √2 = 6.949+,David W. Cantrell,May 2005,s = 2 + 7 / √2 = 6.949+ | Found by David W. Cantrell | in May 2005.
+20,7,s = 7,Erich Friedman,March 2005,s = 7 | Found by Erich Friedman | in March 2005.
+21,7,s = 7,Trivial,,s = 7 | Trivial.
+22,7.363,s = 1 + 9 / √2 = 7.363+,Erich Friedman,March 2005,s = 1 + 9 / √2 = 7.363+ | Found by Erich Friedman | in March 2005.
+23,7.414,s = 6 + √2 = 7.414+,Erich Friedman,March 2005,s = 6 + √2 = 7.414+ | Found by Erich Friedman | in March 2005.
+24,7.707,s = 7 + 1 / √2 = 7.707+,David W. Cantrell,May 2005,s = 7 + 1 / √2 = 7.707+ | Found by David W. Cantrell | in May 2005.
+25,7.778,??PARSE s = 11 / √2 = 7.778+,Erich Friedman,March 2026,??PARSE s = 11 / √2 = 7.778+ | Trivial. || s = 5 + 2√2 = 7.828+ | Found by Erich Friedman | in March 2026. || s = 8 | Trivial.
+26,7.778,??PARSE s = 11 / √2 = 7.778+,Erich Friedman,March 2026,??PARSE s = 11 / √2 = 7.778+ | Trivial. || s = 5 + 2√2 = 7.828+ | Found by Erich Friedman | in March 2026. || s = 8 | Trivial.
+29,8.36396,s = 8.36396+,Joshua Wolk,September 2026,s = 8.36396+ | Found by Joshua Wolk | in September 2026.
+30,8.41421,s = 7 + √2 = 8.41421+,Joshua Wolk,September 2026,s = 7 + √2 = 8.41421+ | Found by Joshua Wolk | in September 2026.
+31,8.48528,s = 8.48528+,Joshua Wolk,September 2026,s = 8.48528+ | Found by Joshua Wolk | in September 2026.
+32,8.77817,s = 8.77817+,Joshua Wolk,September 2026,s = 8.77817+ | Found by Joshua Wolk | in September 2026.
+33,8.82842,s = 6 + 2√2 = 8.82842+,Yanis Gomes,October 2026,s = 6 + 2√2 = 8.82842+ | Found by Yanis Gomes | in October 2026.
+34,8.94974,s = 4 + 7/√2 = 8.94974+,Yanis Gomes,October 2026,s = 4 + 7/√2 = 8.94974+ | Found by Yanis Gomes | in October 2026.
+37,9,??PARSE s = 9,Joshua Wolk; Joshua Wolk,September 2026,??PARSE s = 9 | Trivial. || s = 9.24264+ | Found by Joshua Wolk | in September 2026. || s = 8 + √2 = 9.41421+ | Found by Joshua Wolk | in September 2026.
+40,9.72383,??PARSE s = 9.72383+,Yanis Gomes; Yanis Gomes; Joshua Wolk,September 2026,??PARSE s = 9.72383+ | Found by Yanis Gomes | in October 2026. || s = 7 + 2√2 = 9.82842+ | Found by Yanis Gomes | in October 2026. || s = 9.89949+ | Found by Joshua Wolk | in September 2026.
+43,9.72383,??PARSE s = 9.72383+,Yanis Gomes; Yanis Gomes; Joshua Wolk,September 2026,??PARSE s = 9.72383+ | Found by Yanis Gomes | in October 2026. || s = 7 + 2√2 = 9.82842+ | Found by Yanis Gomes | in October 2026. || s = 9.89949+ | Found by Joshua Wolk | in September 2026.
+46,10,??PARSE s = 10,Joshua Wolk; Joshua Wolk,September 2026,??PARSE s = 10 | Trivial. || s = 10.24264+ | Found by Joshua Wolk | in September 2026. || s = 9 + √2 = 10.41421+ | Found by Joshua Wolk | in September 2026.
+49,10.60660,s = 10.60660+,Joshua Wolk,September 2026,s = 10.60660+ | Found by Joshua Wolk | in September 2026.
+50,10.65685,s = 10.65685+,Oihan Barreneche,October 2026,s = 10.65685+ | Found by Oihan Barreneche | in October 2026.

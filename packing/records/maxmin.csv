@@ -1,0 +1,50 @@
+n,value,value_text,author,date,raw
+2,1,r 2 = 1,Trivial,,r 2 = 1 | Trivial.
+3,1,r 2 = 1,Trivial,,r 2 = 1 | Trivial.
+4,2,r 2 = 2,,,r 2 = 2 | Proved by Paul Bateman | and Paul Erdös in 1951.
+5,2.618,r 2 = (3 + √5) / 2 = 2.618+,,,r 2 = (3 + √5) / 2 = 2.618+ | Proved by Paul Bateman | and Paul Erdös in 1951.
+6,3.618,r 2 = (5 + √5) / 2 = 3.618+,,,r 2 = (5 + √5) / 2 = 3.618+ | Proved by Paul Bateman | and Paul Erdös in 1951.
+7,4,r 2 = 4,,,r 2 = 4 | Proved by Paul Bateman | and Paul Erdös in 1951.
+8,5.048,r 2 = 1 / (2 – 2cos(π/7)) = 5.048+,,,r 2 = 1 / (2 – 2cos(π/7)) = 5.048+ | Proved by Andras Bezdek | and Ferenc Fodor in 1999.
+9,6.600,r 2 = 6.600+,David Cantrell in February 2009. Proved by Novain Shibu and Hanchu Huang independently ,December 2026,r 2 = 6.600+ | Found by David Cantrell in February 2009. | Proved by Novain Shibu and Hanchu Huang | independently in December 2026.
+10,7.713,r 2 = 7.713+,David Cantrell in February 2009. Proved by Mingyu Jeong ,December 2026,r 2 = 7.713+ | Found by David Cantrell in February 2009. | Proved by Mingyu Jeong in December 2026.
+11,8.222,r 2 = 8.222+,David Cantrell in February 2009. Proved by Mingyu Jeong ,December 2026,r 2 = 8.222+ | Found by David Cantrell in February 2009. | Proved by Mingyu Jeong in December 2026.
+12,8.464,r 2 = 5 + 2√3 = 8.464+,Ingo Rechenberg in 2006. Proved by Mingyu Jeong ,December 2026,r 2 = 5 + 2√3 = 8.464+ | Found by Ingo Rechenberg in 2006. | Proved by Mingyu Jeong in December 2026.
+13,9.930,r 2 = 9.930+,David Cantrell in February 2009. Proved by Mingyu Jeong ,December 2026,r 2 = 9.930+ | Found by David Cantrell in February 2009. | Proved by Mingyu Jeong in December 2026.
+14,10.994,r 2 = 10.994+,David Cantrell,February 2009,r 2 = 10.994+ | Found by David Cantrell | in February 2009.
+15,12.038,r 2 = 12.038+,David Cantrell,February 2009,r 2 = 12.038+ | Found by David Cantrell | in February 2009.
+16,12.889,r 2 = 12.889+,Ryan Chi and d/dx,September 2026,r 2 = 12.889+ | Found by Ryan Chi and d/dx | in September 2026.
+17,14.090,r 2 = 14.090+,David Cantrell,February 2009,r 2 = 14.090+ | Found by David Cantrell | in February 2009.
+18,14.725,r 2 = 14.725+,David Cantrell,February 2009,r 2 = 14.725+ | Found by David Cantrell | in February 2009.
+19,14.928,r 2 = 8 + 4√3 = 14.928+,David Cantrell,February 2009,r 2 = 8 + 4√3 = 14.928+ | Found by David Cantrell | in February 2009.
+20,16.734,r 2 = 16.734+,David Cantrell,February 2009,r 2 = 16.734+ | Found by David Cantrell | in February 2009.
+21,17.774,r 2 = 17.774+,Timo Berthold et al,January 2026,r 2 = 17.774+ | Found by Timo Berthold et al | in January 2026.
+22,19.053,r 2 = 19.053+,Timo Berthold et al,January 2026,r 2 = 19.053+ | Found by Timo Berthold et al | in January 2026.
+23,20.039,r 2 = 20.039+,David Cantrell,February 2009,r 2 = 20.039+ | Found by David Cantrell | in February 2009.
+24,3,r 2 = 14 + 4√3,Charles Audet et al,January 2010,r 2 = 14 + 4√3 | Found by Charles Audet et al | in January 2010.
+25,22.121,r 2 = 22.121+,David Cantrell,February 2009,r 2 = 22.121+ | Found by David Cantrell | in February 2009.
+26,22.810,r 2 = 22.810+,Charles Audet et al,January 2010,r 2 = 22.810+ | Found by Charles Audet et al | in January 2010.
+27,23.083,r 2 = 23.083+,Ingo Rechenberg,2006,r 2 = 23.083+ | Found by Ingo Rechenberg | in 2006.
+28,24.981,r 2 = 24.981+,Charles Audet et al,January 2010,r 2 = 24.981+ | Found by Charles Audet et al | in January 2010.
+29,25.924,r 2 = 25.924+,Timo Berthold et al,January 2026,r 2 = 25.924+ | Found by Timo Berthold et al | in January 2026.
+30,26.879,r 2 = 26.879+,Charles Audet et al,January 2010,r 2 = 26.879+ | Found by Charles Audet et al | in January 2010.
+31,28,r 2 = 28,Gianluca Costantino,August 2026,r 2 = 28 | Found by Gianluca Costantino | in August 2026.
+32,29.22375,r 2 = 29.22375+,Yanis Gomes,November 2026,r 2 = 29.22375+ | Found by Yanis Gomes | in November 2026.
+33,29.80601,r 2 = 29.80601+,Yanis Gomes,November 2026,r 2 = 29.80601+ | Found by Yanis Gomes | in November 2026.
+34,30.90470,r 2 = 30.90470,Matt Van Horn,November 2026,r 2 = 30.90470 | Found by Matt Van Horn | in November 2026.
+35,32.07769,r 2 = 32.07769+,Yanis Gomes,November 2026,r 2 = 32.07769+ | Found by Yanis Gomes | in November 2026.
+36,32.83385,r 2 = 32.83385+,Yanis Gomes,November 2026,r 2 = 32.83385+ | Found by Yanis Gomes | in November 2026.
+37,33.163,r 2 = csc(π/18) 2 = 33.163+,Jason Yang,October 2026,r 2 = csc(π/18) 2 = 33.163+ | Found by Jason Yang | in October 2026.
+38,35.26616,r 2 = 35.26616+,Yanis Gomes,November 2026,r 2 = 35.26616+ | Found by Yanis Gomes | in November 2026.
+39,36.28378,r 2 = 36.28378+,Yanis Gomes,November 2026,r 2 = 36.28378+ | Found by Yanis Gomes | in November 2026.
+40,37.08127,r 2 = 37.08127+,Yanis Gomes,November 2026,r 2 = 37.08127+ | Found by Yanis Gomes | in November 2026.
+41,38.70712,r 2 = 38.70712+,Matt Van Horn,November 2026,r 2 = 38.70712+ | Found by Matt Van Horn | in November 2026.
+42,39,r 2 = 39,Matt Van Horn,November 2026,r 2 = 39 | Found by Matt Van Horn | in November 2026.
+43,40.63406,r 2 = 40.63406+,Matt Van Horn,November 2026,r 2 = 40.63406+ | Found by Matt Van Horn | in November 2026.
+44,41.63370,r 2 = 41.63370+,Matt Van Horn,November 2026,r 2 = 41.63370+ | Found by Matt Van Horn | in November 2026.
+45,42.36644,r 2 = 42.36644+,Matt Van Horn,November 2026,r 2 = 42.36644+ | Found by Matt Van Horn | in November 2026.
+46,43.71614,r 2 = 43.71614+,Matt Van Horn,November 2026,r 2 = 43.71614+ | Found by Matt Van Horn | in November 2026.
+47,44.59452,r 2 = 44.59452+,Matt Van Horn,November 2026,r 2 = 44.59452+ | Found by Matt Van Horn | in November 2026.
+48,44.98168,r 2 = 44.98168+,Matt Van Horn,November 2026,r 2 = 44.98168+ | Found by Matt Van Horn | in November 2026.
+49,46.94482,r 2 = 46.94482+,Matt Van Horn,November 2026,r 2 = 46.94482+ | Found by Matt Van Horn | in November 2026.
+50,47.93329,r 2 = 47.93329+,Matt Van Horn,November 2026,r 2 = 47.93329+ | Found by Matt Van Horn | in November 2026.

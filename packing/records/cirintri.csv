@@ -1,0 +1,16 @@
+n,value,value_text,author,date,raw
+1,3.464,s = 2√3 = 3.464+,Trivial,,s = 2√3 = 3.464+ | Trivial.
+2,5.464,s = 2 + 2√3 = 5.464+,Trivial,,s = 2 + 2√3 = 5.464+ | Trivial.
+3,5.464,s = 2 + 2√3 = 5.464+,Trivial,,s = 2 + 2√3 = 5.464+ | Trivial.
+4,6.928,s = 4√3 = 6.928+,,,s = 4√3 = 6.928+ | Proved by Milano in 1987.
+5,7.464,s = 4 + 2√3 = 7.464+,,,s = 4 + 2√3 = 7.464+ | Proved by Milano in 1987.
+6,7.464,s = 4 + 2√3 = 7.464+,,,s = 4 + 2√3 = 7.464+ | Proved by Oler/Groemer in 1961.
+7,8.928,s = 2 + 4√3 = 8.928+,,,s = 2 + 4√3 = 8.928+ | Proved by Melissen in 1993.
+8,9.293,s = 2 + 2√3 + 2√33/3 = 9.293+,,,s = 2 + 2√3 + 2√33/3 = 9.293+ | Proved by Melissen in 1993.
+9,9.464,s = 6 + 2√3 = 9.464+,,,s = 6 + 2√3 = 9.464+ | Proved by Melissen in 1993.
+10,9.464,s = 6 + 2√3 = 9.464+,,,s = 6 + 2√3 = 9.464+ | Proved by Oler/Groemer in 1961.
+11,10.730,s = 4 + 2√3 + 4√6/3 = 10.730+,,,s = 4 + 2√3 + 4√6/3 = 10.730+ | Proved by Melissen in 1993.
+12,10.928,s = 4 + 4√3 = 10.928+,,,s = 4 + 4√3 = 10.928+ | Proved by Melissen in 1994.
+13,11.406,s = 4 + 2√6/3 + 10√3/3 = 11.406+,Melissen ,1993,s = 4 + 2√6/3 + 10√3/3 = 11.406+ | Found by Melissen in 1993.
+14,11.464,s = 8 + 2√3 = 11.464+,Erdős/Oler ,1961,s = 8 + 2√3 = 11.464+ | Found by Erdős/Oler in 1961.
+15,11.464,s = 8 + 2√3 = 11.464+,,,s = 8 + 2√3 = 11.464+ | Proved by Erdős/Groemer in 1961.

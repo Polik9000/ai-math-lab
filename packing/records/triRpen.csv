@@ -1,0 +1,51 @@
+n,value,value_text,author,date,raw
+1,1.27977,Σ s = cos(18°)/cos(42°) = 1.27977+,Trivial,,Σ s = cos(18°)/cos(42°) = 1.27977+ | Trivial.
+2,1.86834,Σ s = (1+√5)/√3 = 1.86834+,Trivial,,Σ s = (1+√5)/√3 = 1.86834+ | Trivial | A continuum of solutions.
+3,2.68270,Σ s = 2.68270+,Jonathan Viquerat,June 2026,Σ s = 2.68270+ | Found by Jonathan Viquerat | in June 2026.
+4,3.37307,Σ s = 3.37307+,Jonathan Viquerat,June 2026,Σ s = 3.37307+ | Found by Jonathan Viquerat | in June 2026.
+5,4.03202,Σ s = 15/(3+2√3sin(12˚)) = 4.03202+,Jonathan Viquerat,June 2026,Σ s = 15/(3+2√3sin(12˚)) = 4.03202+ | Found by Jonathan Viquerat | in June 2026.
+6,4.33548,Σ s = 4.33548+,Jonathan Viquerat,June 2026,Σ s = 4.33548+ | Found by Jonathan Viquerat | in June 2026.
+7,4.67519,Σ s = 4.67519+,Jonathan Viquerat,June 2026,Σ s = 4.67519+ | Found by Jonathan Viquerat | in June 2026.
+8,5.01502,Σ s = 5.01502+,Jonathan Viquerat,June 2026,Σ s = 5.01502+ | Found by Jonathan Viquerat | in June 2026.
+9,5.34770,Σ s = 5.34770+,Jonathan Viquerat,October 2026,Σ s = 5.34770+ | Found by Jonathan Viquerat | in October 2026.
+10,5.67685,Σ s = 5.67685+,Pedro Martins,July 2026,Σ s = 5.67685+ | Found by Pedro Martins | in July 2026.
+11,5.99822,Σ s = 5.99822+,Jonathan Viquerat,June 2026,Σ s = 5.99822+ | Found by Jonathan Viquerat | in June 2026.
+12,6.31699,Σ s = 6.31699+,Joost de Winter,October 2026,Σ s = 6.31699+ | Found by Joost de Winter | in October 2026.
+13,6.59263,Σ s = 6.59263+,Pedro Martins,July 2026,Σ s = 6.59263+ | Found by Pedro Martins | in July 2026.
+14,6.91179,Σ s = 6.91179+,Pedro Martins,July 2026,Σ s = 6.91179+ | Found by Pedro Martins | in July 2026.
+15,7.17437,Σ s = 7.17437+,Jonathan Viquerat,October 2026,Σ s = 7.17437+ | Found by Jonathan Viquerat | in October 2026.
+16,7.48786,Σ s = 7.48786+,Jonathan Viquerat,October 2026,Σ s = 7.48786+ | Found by Jonathan Viquerat | in October 2026.
+17,7.74732,Σ s = 7.74732+,Jonathan Viquerat,October 2026,Σ s = 7.74732+ | Found by Jonathan Viquerat | in October 2026.
+18,7.96356,Σ s = 7.96356+,Jonathan Viquerat,October 2026,Σ s = 7.96356+ | Found by Jonathan Viquerat | in October 2026.
+19,8.22207,Σ s = 8.22207+,Joost de Winter,October 2026,Σ s = 8.22207+ | Found by Joost de Winter | in October 2026.
+20,8.51465,Σ s = 8.51465+,Pedro Martins,July 2026,Σ s = 8.51465+ | Found by Pedro Martins | in July 2026.
+21,8.65807,Σ s = 8.65807+,Jonathan Viquerat,October 2026,Σ s = 8.65807+ | Found by Jonathan Viquerat | in October 2026.
+22,8.89359,Σ s = 8.89359+,Jonathan Viquerat,October 2026,Σ s = 8.89359+ | Found by Jonathan Viquerat | in October 2026.
+23,9.06340,Σ s = 9.06340+,Jonathan Viquerat,October 2026,Σ s = 9.06340+ | Found by Jonathan Viquerat | in October 2026.
+24,9.27320,Σ s = 9.27320+,Joost de Winter,October 2026,Σ s = 9.27320+ | Found by Joost de Winter | in October 2026.
+25,9.46826,Σ s = 9.46826+,Jonathan Viquerat,October 2026,Σ s = 9.46826+ | Found by Jonathan Viquerat | in October 2026.
+26,9.66343,Σ s = 9.66343+,Pedro Martins,October 2026,Σ s = 9.66343+ | Found by Pedro Martins | in October 2026.
+27,9.85993,Σ s = 9.85993+,Pedro Martins,October 2026,Σ s = 9.85993+ | Found by Pedro Martins | in October 2026.
+28,10.04286,Σ s = 10.04286+,Pedro Martins,October 2026,Σ s = 10.04286+ | Found by Pedro Martins | in October 2026.
+29,10.24927,Σ s = 10.24927+,Pedro Martins,October 2026,Σ s = 10.24927+ | Found by Pedro Martins | in October 2026.
+30,10.43887,Σ s = 10.43887+,Joost de Winter,October 2026,Σ s = 10.43887+ | Found by Joost de Winter | in October 2026.
+31,10.62546,Σ s = 10.62546+,Pedro Martins,October 2026,Σ s = 10.62546+ | Found by Pedro Martins | in October 2026.
+32,10.78799,Σ s = 10.78799+,Pedro Martins,October 2026,Σ s = 10.78799+ | Found by Pedro Martins | in October 2026.
+33,10.97649,Σ s = 10.97649+,Pedro Martins,October 2026,Σ s = 10.97649+ | Found by Pedro Martins | in October 2026.
+34,11.14702,Σ s = 11.14702+,Pedro Martins,October 2026,Σ s = 11.14702+ | Found by Pedro Martins | in October 2026.
+35,11.32301,Σ s = 11.32301+,Joost de Winter,October 2026,Σ s = 11.32301+ | Found by Joost de Winter | in October 2026.
+36,11.49407,Σ s = 11.49407+,Joost de Winter,October 2026,Σ s = 11.49407+ | Found by Joost de Winter | in October 2026.
+37,11.66499,Σ s = 11.66499+,Pedro Martins,October 2026,Σ s = 11.66499+ | Found by Pedro Martins | in October 2026.
+38,11.83386,Σ s = 11.83386+,Pedro Martins,October 2026,Σ s = 11.83386+ | Found by Pedro Martins | in October 2026.
+39,12.01613,Σ s = 12.01613+,Pedro Martins,October 2026,Σ s = 12.01613+ | Found by Pedro Martins | in October 2026.
+40,12.19203,Σ s = 12.19203+,Joost de Winter,October 2026,Σ s = 12.19203+ | Found by Joost de Winter | in October 2026.
+41,12.32075,Σ s = 12.32075+,Sean Harding,November 2026,Σ s = 12.32075+ | Found by Sean Harding | in November 2026.
+42,12.50118,Σ s = 12.50118+,Pedro Martins,October 2026,Σ s = 12.50118+ | Found by Pedro Martins | in October 2026.
+43,12.64015,Σ s = 12.64015+,Pedro Martins,October 2026,Σ s = 12.64015+ | Found by Pedro Martins | in October 2026.
+44,12.81525,Σ s = 12.81525+,Pedro Martins,October 2026,Σ s = 12.81525+ | Found by Pedro Martins | in October 2026.
+45,12.98616,Σ s = 12.98616+,Joost de Winter,October 2026,Σ s = 12.98616+ | Found by Joost de Winter | in October 2026.
+46,13.09197,Σ s = 13.09197+,Pedro Martins,October 2026,Σ s = 13.09197+ | Found by Pedro Martins | in October 2026.
+47,13.25878,Σ s = 13.25878+,Joost de Winter,October 2026,Σ s = 13.25878+ | Found by Joost de Winter | in October 2026.
+48,13.36921,Σ s = 13.36921+,Seungbin Im,December 2026,Σ s = 13.36921+ | Found by Seungbin Im | in December 2026.
+49,13.53192,Σ s = 13.53192+,Pedro Martins,October 2026,Σ s = 13.53192+ | Found by Pedro Martins | in October 2026.
+50,13.65753,Σ s = 13.65753+,Sean Harding,November 2026,Σ s = 13.65753+ | Found by Sean Harding | in November 2026.

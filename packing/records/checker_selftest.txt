@@ -1,0 +1,3 @@
+accepted published: {('peninsqu', True): 50, ('squincir', True): 50, ('triincir', True): 50, ('triinpen', True): 50, ('triinsqu', True): 49}
+rejected damaged (pieces enlarged by 1e-7): {('peninsqu', True): 49, ('squincir', True): 49, ('triincir', True): 49, ('triinpen', True): 49, ('triinsqu', True): 48}
+no certificate: 1 files with exact touches undecided by intervals: 47

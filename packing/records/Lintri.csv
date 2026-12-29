@@ -1,0 +1,51 @@
+n,value,value_text,author,date,raw
+1,3.64492,s = 2√2 + √6/3 = 3.64492+,Trivial,,s = 2√2 + √6/3 = 3.64492+ | Trivial.
+2,5.15470,s = 4 + 2/√3 = 5.15470+,Trivial,,s = 4 + 2/√3 = 5.15470+ | Trivial.
+3,5.59807,s = 3 + 3√3/2 = 5.59807+,Jonathan Viquerat,May 2026,s = 3 + 3√3/2 = 5.59807+ | Found by Jonathan Viquerat | in May 2026.
+4,6.58646,s = 6.58646+,Jonathan Viquerat,May 2026,s = 6.58646+ | Found by Jonathan Viquerat | in May 2026.
+5,7.15470,s = 6 + 2/√3 = 7.15470+,Jonathan Viquerat,May 2026,s = 6 + 2/√3 = 7.15470+ | Found by Jonathan Viquerat | in May 2026.
+6,7.46410,s = 4 + 2√3 = 7.46410+,Maurizio Morandi,May 2026,s = 4 + 2√3 = 7.46410+ | Found by Maurizio Morandi | in May 2026.
+7,8.15470,s = 7 + 2/√3 = 8.15470+,Jonathan Viquerat,May 2026,s = 7 + 2/√3 = 8.15470+ | Found by Jonathan Viquerat | in May 2026.
+8,8.68219,s = 8.68219+,Joshua Wolk,September 2026,s = 8.68219+ | Found by Joshua Wolk | in September 2026.
+9,9.04145,s = 5 + 7/√3 = 9.04145+,Maurizio Morandi,May 2026,s = 5 + 7/√3 = 9.04145+ | Found by Maurizio Morandi | in May 2026.
+10,9.46410,s = 6 + 2√3 = 9.46410+,Maurizio Morandi,May 2026,s = 6 + 2√3 = 9.46410+ | Found by Maurizio Morandi | in May 2026.
+11,9.77350,s = 4 + 10/√3 = 9.77350+,Maurizio Morandi,May 2026,s = 4 + 10/√3 = 9.77350+ | Found by Maurizio Morandi | in May 2026.
+12,10.21346,s = 10.21346+,Joshua Wolk,September 2026,s = 10.21346+ | Found by Joshua Wolk | in September 2026.
+13,10.57223,s = 10.57223+,Yanis Gomes,December 2026,s = 10.57223+ | Found by Yanis Gomes | in December 2026.
+14,11.04048,s = 11.04048+,Yanis Gomes,December 2026,s = 11.04048+ | Found by Yanis Gomes | in December 2026.
+15,11.23760,s = 2 + 16/√3 = 11.23760+,Joshua Wolk,September 2026,s = 2 + 16/√3 = 11.23760+ | Found by Joshua Wolk | in September 2026.
+16,11.61625,s = 11.61625+,Joshua Wolk,September 2026,s = 11.61625+ | Found by Joshua Wolk | in September 2026.
+17,12.04145,s = 8 + 7/√3 = 12.04145+,Joshua Wolk,September 2026,s = 8 + 7/√3 = 12.04145+ | Found by Joshua Wolk | in September 2026.
+18,12.33290,s = 12.33290+,Joshua Wolk,September 2026,s = 12.33290+ | Found by Joshua Wolk | in September 2026.
+19,12.59467,s = 12.59467+,Yanis Gomes,December 2026,s = 12.59467+ | Found by Yanis Gomes | in December 2026.
+20,12.88163,s = 12.88163+,Yanis Gomes,December 2026,s = 12.88163+ | Found by Yanis Gomes | in December 2026.
+21,13.19615,s = 8 + 3√3 = 13.19615+,Yanis Gomes,December 2026,s = 8 + 3√3 = 13.19615+ | Found by Yanis Gomes | in December 2026.
+22,13.48482,s = 8 + 19√3/6 = 13.48482+,Yanis Gomes,December 2026,s = 8 + 19√3/6 = 13.48482+ | Found by Yanis Gomes | in December 2026.
+23,13.75277,s = 10 + 13√3/6 = 13.75277+,Yanis Gomes,December 2026,s = 10 + 13√3/6 = 13.75277+ | Found by Yanis Gomes | in December 2026.
+24,14.04145,s = 10 + 7/√3 = 14.04145+,Yanis Gomes,October 2026,s = 10 + 7/√3 = 14.04145+ | Found by Yanis Gomes | in October 2026.
+25,14.31495,s = 9/2 + 17/√3 = 14.31495+,Yanis Gomes,December 2026,s = 9/2 + 17/√3 = 14.31495+ | Found by Yanis Gomes | in December 2026.
+26,14.59548,s = 14.59548+,Yanis Gomes,December 2026,s = 14.59548+ | Found by Yanis Gomes | in December 2026.
+27,14.77350,s = 9 + 10/√3 = 14.77350+,Yanis Gomes,December 2026,s = 9 + 10/√3 = 14.77350+ | Found by Yanis Gomes | in December 2026.
+28,15.05824,s = 15.05824+,Yanis Gomes,December 2026,s = 15.05824+ | Found by Yanis Gomes | in December 2026.
+29,15.23760,s = 6 + 16/√3 = 15.23760+,Yanis Gomes,December 2026,s = 6 + 16/√3 = 15.23760+ | Found by Yanis Gomes | in December 2026.
+30,15.54700,s = 4 + 20/√3 = 15.54700+,Yanis Gomes,October 2026,s = 4 + 20/√3 = 15.54700+ | Found by Yanis Gomes | in October 2026.
+31,15.77350,s = 10(1 + 1/√3) = 15.77350+,Maurizio Morandi,November 2026,s = 10(1 + 1/√3) = 15.77350+ | Found by Maurizio Morandi | in November 2026.
+32,15.99038,s = 3 + 15√3/2 = 15.99038+,Maurizio Morandi,November 2026,s = 3 + 15√3/2 = 15.99038+ | Found by Maurizio Morandi | in November 2026.
+33,16.23760,s = (21 + 16√3)/3 = 16.23760+,Yanis Gomes,October 2026,s = (21 + 16√3)/3 = 16.23760+ | Found by Yanis Gomes | in October 2026.
+34,16.46410,s = 13 + 2√3 = 16.46410+,Maurizio Morandi,October 2026,s = 13 + 2√3 = 16.46410+ | Found by Maurizio Morandi | in October 2026.
+35,16.70170,s = 4 + 22/√3 = 16.70170+,Maurizio Morandi,October 2026,s = 4 + 22/√3 = 16.70170+ | Found by Maurizio Morandi | in October 2026.
+36,16.92820,s = 10 + 4√3 = 16.92820+,Maurizio Morandi,October 2026,s = 10 + 4√3 = 16.92820+ | Found by Maurizio Morandi | in October 2026.
+37,17.15470,s = 16 + 2/√3 = 17.15470+,Maurizio Morandi,October 2026,s = 16 + 2/√3 = 17.15470+ | Found by Maurizio Morandi | in October 2026.
+38,17.36793,s = 17.36793+,Yanis Gomes,December 2026,s = 17.36793+ | Found by Yanis Gomes | in December 2026.
+39,17.59974,s = 17.59974+,Yanis Gomes,December 2026,s = 17.59974+ | Found by Yanis Gomes | in December 2026.
+40,17.82776,s = 17.82776+,Yanis Gomes,December 2026,s = 17.82776+ | Found by Yanis Gomes | in December 2026.
+41,18.04145,s = 14 + 7/√3 = 18.04145+,Maurizio Morandi,October 2026,s = 14 + 7/√3 = 18.04145+ | Found by Maurizio Morandi | in October 2026.
+42,18.19615,s = 13 + 3√3 = 18.19615+,Maurizio Morandi,October 2026,s = 13 + 3√3 = 18.19615+ | Found by Maurizio Morandi | in October 2026.
+43,18.43375,s = 4 + 25/√3 = 18.43375+,Yanis Gomes,December 2026,s = 4 + 25/√3 = 18.43375+ | Found by Yanis Gomes | in December 2026.
+44,18.61509,s = 18.61509+,Yanis Gomes,December 2026,s = 18.61509+ | Found by Yanis Gomes | in December 2026.
+45,18.77350,s = 13 + 10/√3 = 18.77350+,Maurizio Morandi,October 2026,s = 13 + 10/√3 = 18.77350+ | Found by Maurizio Morandi | in October 2026.
+46,19.01110,s = 4 + 26/√3 = 19.01110+,Maurizio Morandi,October 2026,s = 4 + 26/√3 = 19.01110+ | Found by Maurizio Morandi | in October 2026.
+47,19.24670,s = 19.24670+,Yanis Gomes,December 2026,s = 19.24670+ | Found by Yanis Gomes | in December 2026.
+48,19.43375,s = 5 + 25/√3 = 19.43375+,Maurizio Morandi,October 2026,s = 5 + 25/√3 = 19.43375+ | Found by Maurizio Morandi | in October 2026.
+49,19.60200,s = 19.60200+,Jonathan Gunawan,December 2026,s = 19.60200+ | Found by Jonathan Gunawan | in December 2026.
+50,19.77384,s = 19.77384+,Jonathan Gunawan,December 2026,s = 19.77384+ | Found by Jonathan Gunawan | in December 2026.

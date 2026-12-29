@@ -1,0 +1,51 @@
+n,value,value_text,author,date,raw
+1,1,I = 1,Trivial,,I = 1 | Trivial.
+2,2,I = 2,Trivial,,I = 2 | Trivial.
+3,3.141,I = 3.141+,Erich Friedman,November 2026,I = 3.141+ | Found by Erich Friedman | in November 2026.
+4,4.828,I = 4.828+,Erich Friedman,November 2026,I = 4.828+ | Found by Erich Friedman | in November 2026.
+5,7.049,I = 7.049+,Erich Friedman,November 2026,I = 7.049+ | Found by Erich Friedman | in November 2026.
+6,9.708,I = 9.708+,Erich Friedman,November 2026,I = 9.708+ | Found by Erich Friedman | in November 2026.
+7,12.284,I = 12.284+,Erich Friedman,November 2026,I = 12.284+ | Found by Erich Friedman | in November 2026.
+8,14.714,I = 14.714+,Erich Friedman,November 2026,I = 14.714+ | Found by Erich Friedman | in November 2026.
+9,17.768,I = 17.768+,Erich Friedman,November 2026,I = 17.768+ | Found by Erich Friedman | in November 2026.
+10,21.453,I = 21.453+,Junzhe You,November 2026,I = 21.453+ | Found by Junzhe You | in November 2026.
+11,24.732,I = 24.732+,Junzhe You,November 2026,I = 24.732+ | Found by Junzhe You | in November 2026.
+12,27.741,I = 27.741+,Junzhe You,November 2026,I = 27.741+ | Found by Junzhe You | in November 2026.
+13,30.683,I = 30.683+,Lam Yik Kit,November 2026,I = 30.683+ | Found by Lam Yik Kit | in November 2026.
+14,33.985,I = 33.985+,Lam Yik Kit,November 2026,I = 33.985+ | Found by Lam Yik Kit | in November 2026.
+15,37.113,I = 37.113+,Lam Yik Kit,December 2026,I = 37.113+ | Found by Lam Yik Kit | in December 2026.
+16,40.584,I = 40.584+,Lam Yik Kit,November 2026,I = 40.584+ | Found by Lam Yik Kit | in November 2026.
+17,44.036,I = 44.036+,Lam Yik Kit,November 2026,I = 44.036+ | Found by Lam Yik Kit | in November 2026.
+18,47.716,I = 47.716+,Lam Yik Kit,November 2026,I = 47.716+ | Found by Lam Yik Kit | in November 2026.
+19,51.503,I = 51.503+,Lam Yik Kit,November 2026,I = 51.503+ | Found by Lam Yik Kit | in November 2026.
+20,55.462,I = 55.462+,Lam Yik Kit,November 2026,I = 55.462+ | Found by Lam Yik Kit | in November 2026.
+21,58.923,I = 58.923+,Lam Yik Kit,November 2026,I = 58.923+ | Found by Lam Yik Kit | in November 2026.
+22,62.731,I = 62.731+,Lam Yik Kit,November 2026,I = 62.731+ | Found by Lam Yik Kit | in November 2026.
+23,66.511,I = 66.511+,Lam Yik Kit,November 2026,I = 66.511+ | Found by Lam Yik Kit | in November 2026.
+24,70.839,I = 70.839+,Lam Yik Kit,November 2026,I = 70.839+ | Found by Lam Yik Kit | in November 2026.
+25,75.178,I = 75.178+,Lam Yik Kit,November 2026,I = 75.178+ | Found by Lam Yik Kit | in November 2026.
+26,79.181,I = 79.181+,Lam Yik Kit,November 2026,I = 79.181+ | Found by Lam Yik Kit | in November 2026.
+27,83.428,I = 83.428+,Lam Yik Kit,November 2026,I = 83.428+ | Found by Lam Yik Kit | in November 2026.
+28,87.450,I = 87.450+,Lam Yik Kit,November 2026,I = 87.450+ | Found by Lam Yik Kit | in November 2026.
+29,91.504,I = 91.504+,Lam Yik Kit,November 2026,I = 91.504+ | Found by Lam Yik Kit | in November 2026.
+30,95.423,I = 95.423+,Pau Garcia-Milà,December 2026,I = 95.423+ | Found by Pau Garcia-Milà | in December 2026.
+31,99.637,I = 99.637+,Lam Yik Kit,November 2026,I = 99.637+ | Found by Lam Yik Kit | in November 2026.
+32,103.902,I = 103.902+,Lam Yik Kit,November 2026,I = 103.902+ | Found by Lam Yik Kit | in November 2026.
+33,107.987,I = 107.987+,Lam Yik Kit,November 2026,I = 107.987+ | Found by Lam Yik Kit | in November 2026.
+34,112.277,I = 112.277+,Lam Yik Kit,November 2026,I = 112.277+ | Found by Lam Yik Kit | in November 2026.
+35,116.610,I = 116.610+,Pau Garcia-Milà,December 2026,I = 116.610+ | Found by Pau Garcia-Milà | in December 2026.
+36,121.056,I = 121.056+,Lam Yik Kit,November 2026,I = 121.056+ | Found by Lam Yik Kit | in November 2026.
+37,125.657,I = 125.657+,Lam Yik Kit,November 2026,I = 125.657+ | Found by Lam Yik Kit | in November 2026.
+38,130.051,I = 130.051+,Pau Garcia-Milà,December 2026,I = 130.051+ | Found by Pau Garcia-Milà | in December 2026.
+39,134.522,I = 134.522+,Lam Yik Kit,November 2026,I = 134.522+ | Found by Lam Yik Kit | in November 2026.
+40,138.987,I = 138.987+,Lam Yik Kit,November 2026,I = 138.987+ | Found by Lam Yik Kit | in November 2026.
+41,143.470,I = 143.470+,Lam Yik Kit,November 2026,I = 143.470+ | Found by Lam Yik Kit | in November 2026.
+42,147.940,I = 147.940+,Lam Yik Kit,November 2026,I = 147.940+ | Found by Lam Yik Kit | in November 2026.
+43,152.926,I = 152.926+,Lam Yik Kit,November 2026,I = 152.926+ | Found by Lam Yik Kit | in November 2026.
+44,157.225,I = 157.225+,Lam Yik Kit,November 2026,I = 157.225+ | Found by Lam Yik Kit | in November 2026.
+45,161.906,I = 161.906+,Lam Yik Kit,November 2026,I = 161.906+ | Found by Lam Yik Kit | in November 2026.
+46,166.951,I = 166.951+,Lam Yik Kit,November 2026,I = 166.951+ | Found by Lam Yik Kit | in November 2026.
+47,171.885,I = 171.885+,Lam Yik Kit,November 2026,I = 171.885+ | Found by Lam Yik Kit | in November 2026.
+48,176.755,I = 176.755+,Lam Yik Kit,November 2026,I = 176.755+ | Found by Lam Yik Kit | in November 2026.
+49,181.349,I = 181.349+,Lam Yik Kit,November 2026,I = 181.349+ | Found by Lam Yik Kit | in November 2026.
+50,185.829,I = 185.829+,Lam Yik Kit,November 2026,I = 185.829+ | Found by Lam Yik Kit | in November 2026.

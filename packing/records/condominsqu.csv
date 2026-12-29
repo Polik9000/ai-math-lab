@@ -1,0 +1,51 @@
+n,value,value_text,author,date,raw
+1,2,s = 2,Trivial,,s = 2 | Trivial.
+2,4,s = 4,Trivial,,s = 4 | Trivial.
+3,6,s = 6,Trivial,,s = 6 | Trivial.
+4,8,s = 8,Trivial,,s = 8 | Trivial.
+5,11,s = 11,Erich Friedman,1998,s = 11 | Found by Erich Friedman | in 1998.
+6,14,s = 14,Erich Friedman,1998,s = 14 | Found by Erich Friedman | in 1998.
+7,17,s = 17,Erich Friedman,1998,s = 17 | Found by Erich Friedman | in 1998.
+8,21,s = 21,Erich Friedman,1998,s = 21 | Found by Erich Friedman | in 1998.
+9,24,s = 24,Erich Friedman,1998,s = 24 | Found by Erich Friedman | in 1998.
+10,28,s = 28,Erich Friedman,1998,s = 28 | Found by Erich Friedman | in 1998.
+11,32,s = 32,Erich Friedman,1998,s = 32 | Found by Erich Friedman | in 1998.
+12,37,s = 37,Erich Friedman,1998,s = 37 | Found by Erich Friedman | in 1998.
+13,41,s = 41,Erich Friedman,1998,s = 41 | Found by Erich Friedman | in 1998.
+14,46,s = 46,Erich Friedman,2004,s = 46 | Found by Erich Friedman | in 2004.
+15,50,s = 50,Erich Friedman,2004,s = 50 | Found by Erich Friedman | in 2004.
+16,55,s = 55,Erich Friedman,2004,s = 55 | Found by Erich Friedman | in 2004.
+17,60,s = 60,Erich Friedman,2004,s = 60 | Found by Erich Friedman | in 2004.
+18,66,s = 66,Erich Friedman,2004,s = 66 | Found by Erich Friedman | in 2004.
+19,71,s = 71,Erich Friedman,2004,s = 71 | Found by Erich Friedman | in 2004.
+20,76,s = 76,Maurizio Morandi,2014,s = 76 | Found by Maurizio Morandi | in 2014.
+21,82,s = 82,Erich Friedman,2014,s = 82 | Found by Erich Friedman | in 2014.
+22,88,s = 88,Erich Friedman,2014,s = 88 | Found by Erich Friedman | in 2014.
+23,94,s = 94,Erich Friedman,2014,s = 94 | Found by Erich Friedman | in 2014.
+24,100,s = 100,Erich Friedman,2014,s = 100 | Found by Erich Friedman | in 2014.
+25,106,s = 106,M. Sun and N. Sun,June 2026,s = 106 | Found by M. Sun and N. Sun | in June 2026.
+26,112,s = 112,Ryan Chi and d/dx,September 2026,s = 112 | Found by Ryan Chi and d/dx | in September 2026.
+27,118,s = 118,Yanis Gomes,November 2026,s = 118 | Found by Yanis Gomes | in November 2026.
+28,125,s = 125,Yanis Gomes,November 2026,s = 125 | Found by Yanis Gomes | in November 2026.
+29,132,s = 132,Matthew Sun,June 2026,s = 132 | Found by Matthew Sun | in June 2026.
+30,138,s = 138,Yanis Gomes,November 2026,s = 138 | Found by Yanis Gomes | in November 2026.
+31,145,s = 145,Yanis Gomes,November 2026,s = 145 | Found by Yanis Gomes | in November 2026.
+32,152,s = 152,Yanis Gomes,November 2026,s = 152 | Found by Yanis Gomes | in November 2026.
+33,159,s = 159,Yanis Gomes,November 2026,s = 159 | Found by Yanis Gomes | in November 2026.
+34,166,s = 166,Yanis Gomes,November 2026,s = 166 | Found by Yanis Gomes | in November 2026.
+35,173,s = 173,Pau Garcia-Milà,December 2026,s = 173 | Found by Pau Garcia-Milà | in December 2026.
+36,181,s = 181,Yanis Gomes,November 2026,s = 181 | Found by Yanis Gomes | in November 2026.
+37,188,s = 188,Yanis Gomes,November 2026,s = 188 | Found by Yanis Gomes | in November 2026.
+38,196,s = 196,Yanis Gomes,November 2026,s = 196 | Found by Yanis Gomes | in November 2026.
+39,203,s = 203,Pau Garcia-Milà,December 2026,s = 203 | Found by Pau Garcia-Milà | in December 2026.
+40,212,s = 212,Rowan Jones,October 2026,s = 212 | Found by Rowan Jones | in October 2026.
+41,219,s = 219,Yanis Gomes,November 2026,s = 219 | Found by Yanis Gomes | in November 2026.
+42,227,s = 227,Yanis Gomes,November 2026,s = 227 | Found by Yanis Gomes | in November 2026.
+43,235,s = 235,Pau Garcia-Milà,December 2026,s = 235 | Found by Pau Garcia-Milà | in December 2026.
+44,243,s = 243,Pau Garcia-Milà,December 2026,s = 243 | Found by Pau Garcia-Milà | in December 2026.
+45,251,s = 251,Pau Garcia-Milà,December 2026,s = 251 | Found by Pau Garcia-Milà | in December 2026.
+46,260,s = 260,Pau Garcia-Milà,December 2026,s = 260 | Found by Pau Garcia-Milà | in December 2026.
+47,268,s = 268,Pau Garcia-Milà,December 2026,s = 268 | Found by Pau Garcia-Milà | in December 2026.
+48,276,s = 276,Pau Garcia-Milà,December 2026,s = 276 | Found by Pau Garcia-Milà | in December 2026.
+49,285,s = 285,Pau Garcia-Milà,December 2026,s = 285 | Found by Pau Garcia-Milà | in December 2026.
+50,294,s = 294,Pau Garcia-Milà,December 2026,s = 294 | Found by Pau Garcia-Milà | in December 2026.

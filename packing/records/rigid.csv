@@ -1,0 +1,51 @@
+n,value,value_text,author,date,raw
+1,2,s = 2,Trivial,,s = 2 | Trivial.
+2,3.414,s = 2 + √2 = 3.414+,Trivial,,s = 2 + √2 = 3.414+ | Trivial.
+3,3.931,s = 2 + 1/√2 + √6/2 = 3.931+,Trivial,,s = 2 + 1/√2 + √6/2 = 3.931+ | Trivial.
+4,4,s = 4,Trivial,,s = 4 | Trivial.
+5,5.863,s = 2 + √2 + √6 = 5.863+,Erich Friedman,1998,s = 2 + √2 + √6 = 5.863+ | Found by Erich Friedman | in 1998.
+6,5.732,s = 4 + √3 = 5.732+,Erich Friedman,1998,s = 4 + √3 = 5.732+ | Found by Erich Friedman | in 1998.
+7,5.985,s = 5.985+,David Cantrell,August 2006,s = 5.985+ | Found by David Cantrell | in August 2006.
+8,6.946,s = 6.946+,Craig Clapp,August 2006,s = 6.946+ | Found by Craig Clapp | in August 2006.
+9,7.15584,s = 7.15584+,Yanis Gomes,October 2026,s = 7.15584+ | Found by Yanis Gomes | in October 2026.
+10,7.66390,s = 4+1/√2+√3+√6/2 = 7.66390+,Craig Clapp,October 2006,s = 4+1/√2+√3+√6/2 = 7.66390+ | Found by Craig Clapp | in October 2006.
+11,7.863,s = 4 + √2 + √6 = 7.863+,David Cantrell,July 2002,s = 4 + √2 + √6 = 7.863+ | Found by David Cantrell | in July 2002.
+12,8.46991,s = 8.46991+,Yanis Gomes,October 2026,s = 8.46991+ | Found by Yanis Gomes | in October 2026.
+13,8.992,s = 8.992+,Craig Clapp,August 2006,s = 8.992+ | Found by Craig Clapp | in August 2006.
+14,26,s = 11/2+3√3/2+√(468+286√3)/26,Yanis Gomes,October 2026,s = 11/2+3√3/2+√(468+286√3)/26 | s = 9.29185+ | Found by Yanis Gomes | in October 2026.
+15,9.50364,s = 9.50364+,Yanis Gomes,October 2026,s = 9.50364+ | Found by Yanis Gomes | in October 2026.
+16,9.55592,s = 9.55592+,Yanis Gomes,October 2026,s = 9.55592+ | Found by Yanis Gomes | in October 2026.
+17,10.55769,s = 10.55769+,Yanis Gomes,October 2026,s = 10.55769+ | Found by Yanis Gomes | in October 2026.
+18,10.63978,s = 10.63978+,Yanis Gomes,October 2026,s = 10.63978+ | Found by Yanis Gomes | in October 2026.
+19,10.88956,s = 10.88956+,Yanis Gomes,October 2026,s = 10.88956+ | Found by Yanis Gomes | in October 2026.
+20,11.42181,s = 11.42181+,Yanis Gomes,October 2026,s = 11.42181+ | Found by Yanis Gomes | in October 2026.
+21,11.28400,s = 11.28400+,Yanis Gomes,October 2026,s = 11.28400+ | Found by Yanis Gomes | in October 2026.
+22,11.45568,s = 11.45568+,Yanis Gomes,October 2026,s = 11.45568+ | Found by Yanis Gomes | in October 2026.
+23,65,s = (226+67√3+9√(1243+544√3))/65,Yanis Gomes,October 2026,s = (226+67√3+9√(1243+544√3))/65 | s = 11.73486+ | Found by Yanis Gomes | in October 2026.
+24,12.53689,s = 12.53689+,Yanis Gomes,October 2026,s = 12.53689+ | Found by Yanis Gomes | in October 2026.
+25,13.26335,s = 13.26335+,Yanis Gomes,October 2026,s = 13.26335+ | Found by Yanis Gomes | in October 2026.
+26,13.29859,s = 13.29859+,Yanis Gomes,October 2026,s = 13.29859+ | Found by Yanis Gomes | in October 2026.
+27,,s = 2+3√2+2√6+√(1+2√2),Yanis Gomes,October 2026,s = 2+3√2+2√6+√(1+2√2) | s = 13.09825+ | Found by Yanis Gomes | in October 2026.
+28,13.35269,s = 13.35269+,Yanis Gomes,October 2026,s = 13.35269+ | Found by Yanis Gomes | in October 2026.
+29,13.77756,s = 13.77756+,Yanis Gomes,October 2026,s = 13.77756+ | Found by Yanis Gomes | in October 2026.
+30,13.97250,s = 13.97250+,Yanis Gomes,October 2026,s = 13.97250+ | Found by Yanis Gomes | in October 2026.
+31,,s = 2+4√2+2√6+√(1+2√2),Yanis Gomes,October 2026,s = 2+4√2+2√6+√(1+2√2) | s = 14.51247+ | Found by Yanis Gomes | in October 2026.
+32,14.36761,s = 14.36761+,Yanis Gomes,October 2026,s = 14.36761+ | Found by Yanis Gomes | in October 2026.
+33,,s = 2+4√2+2√6+√(1+2√2),Yanis Gomes,October 2026,s = 2+4√2+2√6+√(1+2√2) | s = 14.51247+ | Found by Yanis Gomes | in October 2026.
+34,14.83164,s = 14.83164+,Yanis Gomes,October 2026,s = 14.83164+ | Found by Yanis Gomes | in October 2026.
+35,14.71516,s = 14.71516+,Yanis Gomes,October 2026,s = 14.71516+ | Found by Yanis Gomes | in October 2026.
+36,15.60219,s = 15.60219+,Yanis Gomes,October 2026,s = 15.60219+ | Found by Yanis Gomes | in October 2026.
+37,15.60219,s = 15.60219+,Haoyun Guo,December 2026,s = 15.60219+ | Found by Haoyun Guo | in December 2026.
+38,15.81558,s = 15.81558+,Yanis Gomes,October 2026,s = 15.81558+ | Found by Yanis Gomes | in October 2026.
+39,15.59707,s = 15.59707+,Haoyun Guo,December 2026,s = 15.59707+ | Found by Haoyun Guo | in December 2026.
+40,15.35967,s = 15.35967+,Yanis Gomes,October 2026,s = 15.35967+ | Found by Yanis Gomes | in October 2026.
+41,15.65265,s = 15.65265+,Yanis Gomes,October 2026,s = 15.65265+ | Found by Yanis Gomes | in October 2026.
+42,15.56828,s = 15.56828+,Yanis Gomes,October 2026,s = 15.56828+ | Found by Yanis Gomes | in October 2026.
+43,15.77813,s = 15.77813+,Yanis Gomes,October 2026,s = 15.77813+ | Found by Yanis Gomes | in October 2026.
+44,3,s = 7+2√2+3√3+2√6/3,Yanis Gomes,October 2026,s = 7+2√2+3√3+2√6/3 | s = 16.65757+ | Found by Yanis Gomes | in October 2026.
+45,16.75332,s = 16.75332+,Yanis Gomes,October 2026,s = 16.75332+ | Found by Yanis Gomes | in October 2026.
+46,16.94675,s = 16.94675+,Yanis Gomes,October 2026,s = 16.94675+ | Found by Yanis Gomes | in October 2026.
+47,16.50781,s = 16.50781+,Yanis Gomes,October 2026,s = 16.50781+ | Found by Yanis Gomes | in October 2026.
+48,16.85557,s = 16.85557+,Yanis Gomes,October 2026,s = 16.85557+ | Found by Yanis Gomes | in October 2026.
+49,,s = 17.15392++,Yanis Gomes,October 2026,s = 17.15392++ | Found by Yanis Gomes | in October 2026.
+50,17.15392,s = 17.15392+,Yanis Gomes,October 2026,s = 17.15392+ | Found by Yanis Gomes | in October 2026.

@@ -1,0 +1,44 @@
+n,value,value_text,author,date,raw
+1,.577,s = 1/√3 = .577+,Trivial,,s = 1/√3 = .577+ | Trivial.
+2,.866,s = √3/2 = .866+,Trivial,,s = √3/2 = .866+ | Trivial.
+3,.989,s = √((6+√33)/12) = .989+,Erich Friedman,April 2005,s = √((6+√33)/12) = .989+ | Found by Erich Friedman | in April 2005.
+4,1,s = 1,Trivial,,s = 1 | Trivial.
+5,1,s = 1,Trivial,,s = 1 | Trivial.
+6,1,s = 1,Trivial,,s = 1 | Trivial.
+7,1.277,s = 1.277+,David W. Cantrell,May 2005,s = 1.277+ | Found by David W. Cantrell | in May 2005.
+8,1.356,s = 1.356+,David W. Cantrell,July 2012,s = 1.356+ | Found by David W. Cantrell | in July 2012.
+9,1.434,s = 1.434+,Erich Friedman,April 2005,s = 1.434+ | Found by Erich Friedman | in April 2005.
+10,1.497,s = 1.497+,Timo Berthold et al,January 2026,s = 1.497+ | Found by Timo Berthold et al | in January 2026.
+11,1.500,s = 3/2 = 1.500,Erich Friedman,April 2005,s = 3/2 = 1.500 | Found by Erich Friedman | in April 2005.
+12,1.623,s = 1.623+,Timo Berthold et al,January 2026,s = 1.623+ | Found by Timo Berthold et al | in January 2026.
+13,1.663829,s = √(587+51√17)/12√2 = 1.663829+,Ian Watson,April 2026,s = √(587+51√17)/12√2 = 1.663829+ | Found by Ian Watson | in April 2026.
+14,1.725,s = 1.725+,David W. Cantrell,August 2012,s = 1.725+ | Found by David W. Cantrell | in August 2012.
+15,1.750,s = 7/4 = 1.750,Erich Friedman,April 2005,s = 7/4 = 1.750 | Found by Erich Friedman | in April 2005.
+16,1.800,s = 9/5 = 1.800,Maurizio Morandi,April 2008,s = 9/5 = 1.800 | Found by Maurizio Morandi | in April 2008.
+17,1.833,s = 11/6 = 1.833+,Maurizio Morandi,April 2008,s = 11/6 = 1.833+ | Found by Maurizio Morandi | in April 2008.
+18,1.888,s = 17/9 = 1.888+,Maurizio Morandi,April 2008,s = 17/9 = 1.888+ | Found by Maurizio Morandi | in April 2008.
+19,1.953,s = 1.953+,Alex Adrián Nieto,April 2026,s = 1.953+ | Found by Alex Adrián Nieto | in April 2026.
+20,1.97591,s = 1.97591+,Aaden Abraham,April 2026,s = 1.97591+ | Found by Aaden Abraham | in April 2026.
+21,1.99868,s = 1.99868+,Yanis Gomes,October 2026,s = 1.99868+ | Found by Yanis Gomes | in October 2026.
+25,2,??PARSE s = 2,Ignacio Vallejo; Ian Watson,April 2026,??PARSE s = 2 | Trivial. || s = 13/6 = 2.16666+ | Found by Ignacio Vallejo | in April 2026. || s = 2.21991+ | Found by Ian Watson | in April 2026.
+26,2,??PARSE s = 2,Ignacio Vallejo; Ian Watson,April 2026,??PARSE s = 2 | Trivial. || s = 13/6 = 2.16666+ | Found by Ignacio Vallejo | in April 2026. || s = 2.21991+ | Found by Ian Watson | in April 2026.
+27,2.29540,s = 2.29540+,Haowei Lin,July 2026,s = 2.29540+ | Found by Haowei Lin | in July 2026.
+28,2.32251,s = 2.32251+,Jake Loyd,June 2026,s = 2.32251+ | Found by Jake Loyd | in June 2026.
+29,2.33333,s = 7/3 = 2.33333+,Ignacio Vallejo,April 2026,s = 7/3 = 2.33333+ | Found by Ignacio Vallejo | in April 2026.
+30,2.375,s = 19/8 = 2.375,Ignacio Vallejo,April 2026,s = 19/8 = 2.375 | Found by Ignacio Vallejo | in April 2026.
+31,2.4,s = 12/5 = 2.4,Emerson Connelly,April 2026,s = 12/5 = 2.4 | Found by Emerson Connelly | in April 2026.
+32,2.46096,s = 2.46096+,Joost de Winter,September 2026,s = 2.46096+ | Found by Joost de Winter | in September 2026.
+33,2.49038,??PARSE s = 2.49038+,Jake Loyd; Emerson Connelly; Aristotle Papowitz,July 2026,??PARSE s = 2.49038+ | Found by Jake Loyd | in June 2026. || s = 5/2 = 2.5 | Found by Emerson Connelly | in April 2026. || s = 2.58307+ | Found by Aristotle Papowitz | in July 2026.
+36,2.49038,??PARSE s = 2.49038+,Jake Loyd; Emerson Connelly; Aristotle Papowitz,July 2026,??PARSE s = 2.49038+ | Found by Jake Loyd | in June 2026. || s = 5/2 = 2.5 | Found by Emerson Connelly | in April 2026. || s = 2.58307+ | Found by Aristotle Papowitz | in July 2026.
+37,2.61436,s = 2.61436+,Jake Loyd,June 2026,s = 2.61436+ | Found by Jake Loyd | in June 2026.
+38,2.65997,s = 2.65997+,Joost de Winter,September 2026,s = 2.65997+ | Found by Joost de Winter | in September 2026.
+39,2.66666,s = 8/3 = 2.66666+,Emerson Connelly,April 2026,s = 8/3 = 2.66666+ | Found by Emerson Connelly | in April 2026.
+40,2.71128,s = 2.71128+,Joost de Winter,September 2026,s = 2.71128+ | Found by Joost de Winter | in September 2026.
+41,2.73671,s = 2.73671+,Joshua Wolk ,September 2026,s = 2.73671+ | Found by Joshua Wolk in September 2026.
+42,2.75,s = 11/4 = 2.75,Maurizio Morandi,May 2026,s = 11/4 = 2.75 | Found by Maurizio Morandi | in May 2026.
+43,2.8,??PARSE s = 14/5 = 2.8,Thomas Greenleaf; Emerson Connelly; Joost de Winter,September 2026,??PARSE s = 14/5 = 2.8 | Found by Thomas Greenleaf | in June 2026. || s = 17/6 = 2.833+ | Found by Emerson Connelly | in May 2026. || s = 2.88829+ | Found by Joost de Winter | in September 2026.
+46,2.8,??PARSE s = 14/5 = 2.8,Thomas Greenleaf; Emerson Connelly; Joost de Winter,September 2026,??PARSE s = 14/5 = 2.8 | Found by Thomas Greenleaf | in June 2026. || s = 17/6 = 2.833+ | Found by Emerson Connelly | in May 2026. || s = 2.88829+ | Found by Joost de Winter | in September 2026.
+47,2.91666,s = 2.91666+,Emerson Connelly,May 2026,s = 2.91666+ | Found by Emerson Connelly | in May 2026.
+48,2.9375,s = 47/16 = 2.9375,Thomas Greenleaf,June 2026,s = 47/16 = 2.9375 | Found by Thomas Greenleaf | in June 2026.
+49,2.97682,s = 2.97682+,Yanis Gomes,December 2026,s = 2.97682+ | Found by Yanis Gomes | in December 2026.
+50,2.98645,s = 2.98645+,Joshua Wolk ,September 2026,s = 2.98645+ | Found by Joshua Wolk in September 2026.

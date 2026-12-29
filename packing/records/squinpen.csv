@@ -1,0 +1,51 @@
+n,value,value_text,author,date,raw
+1,,s = cos(27°) / cos(18°),Trivial,,s = cos(27°) / cos(18°) | s = .936+ | Trivial.
+2,2,s = 4√(1–2/√5)+√5–2,Erich Friedman,March 2012,s = 4√(1–2/√5)+√5–2 | s = 1.535+ | Found by Erich Friedman | in March 2012.
+3,1.695,s = 1.695+,David W. Cantrell,July 2012,s = 1.695+ | Found by David W. Cantrell | in July 2012.
+4,1.861,s = 1.861+,Maurizio Morandi,July 2012,s = 1.861+ | Found by Maurizio Morandi | in July 2012.
+5,,s = 1 + cos(18°),Erich Friedman,March 2012,s = 1 + cos(18°) | s = 1.951+ | Found by Erich Friedman | in March 2012.
+6,2,s = 6√(1–2/√5)+√5–2,Erich Friedman,March 2012,s = 6√(1–2/√5)+√5–2 | s = 2.185+ | Found by Erich Friedman | in March 2012.
+7,4,s = 6√(1–2/√5)+2√5–4,Erich Friedman,July 2012,s = 6√(1–2/√5)+2√5–4 | s = 2.421+ | Found by Erich Friedman | in July 2012.
+8,2.565,s = 2.565+,David W. Cantrell,July 2012,s = 2.565+ | Found by David W. Cantrell | in July 2012.
+9,2.693,s = 2.693+,Timo Berthold et al,January 2026,s = 2.693+ | Found by Timo Berthold et al | in January 2026.
+10,2.793,s = 2.793+,Timo Berthold et al,January 2026,s = 2.793+ | Found by Timo Berthold et al | in January 2026.
+11,2.890,s = 2.890+,Timo Berthold et al,January 2026,s = 2.890+ | Found by Timo Berthold et al | in January 2026.
+12,2.969,s = 2.969+,Timo Berthold et al,January 2026,s = 2.969+ | Found by Timo Berthold et al | in January 2026.
+13,3.12074,s = 3.12074+,Jake Loyd,June 2026,s = 3.12074+ | Found by Jake Loyd | in June 2026.
+14,3.187,s = 3.187+,David W. Cantrell,July 2012,s = 3.187+ | Found by David W. Cantrell | in July 2012.
+15,3,s = (√(125–38√5)+8–2√5)/3,David W. Cantrell,July 2012,s = (√(125–38√5)+8–2√5)/3 | s = 3.284+ | Found by David W. Cantrell | in July 2012.
+16,3.47850,s = 3.47850+,Aapo Lipponen,October 2026,s = 3.47850+ | Found by Aapo Lipponen | in October 2026.
+17,3.541,s = 3.541+,Ignacio Vallejo,March 2026,s = 3.541+ | Found by Ignacio Vallejo | in March 2026.
+18,3.62598,s = 3.62598+,Haowei Lin,July 2026,s = 3.62598+ | Found by Haowei Lin | in July 2026.
+19,3.70918,s = 3.70918+,Jake Loyd,June 2026,s = 3.70918+ | Found by Jake Loyd | in June 2026.
+20,3.79775,s = 3.79775+,Jake Loyd,June 2026,s = 3.79775+ | Found by Jake Loyd | in June 2026.
+21,3.86365,s = 3.86365+,Jake Loyd,June 2026,s = 3.86365+ | Found by Jake Loyd | in June 2026.
+22,3.93346,s = 3.93346+,Aapo Lipponen,October 2026,s = 3.93346+ | Found by Aapo Lipponen | in October 2026.
+23,4.00109,s = 4.00109+,Jake Loyd,June 2026,s = 4.00109+ | Found by Jake Loyd | in June 2026.
+24,4.10100,s = 4.10100+,Joshua Wolk,September 2026,s = 4.10100+ | Found by Joshua Wolk | in September 2026.
+25,4.16727,s = 4.16727+,Jake Loyd,June 2026,s = 4.16727+ | Found by Jake Loyd | in June 2026.
+26,4.22150,s = 4.22150+,Jake Loyd,June 2026,s = 4.22150+ | Found by Jake Loyd | in June 2026.
+27,4.34851,s = 4.34851+,Jake Loyd,June 2026,s = 4.34851+ | Found by Jake Loyd | in June 2026.
+28,4.41576,s = 4.41576+,Jake Loyd,June 2026,s = 4.41576+ | Found by Jake Loyd | in June 2026.
+29,4.49879,s = 4.49879+,Jake Loyd,June 2026,s = 4.49879+ | Found by Jake Loyd | in June 2026.
+30,4.54753,s = 4.54753+,Jake Loyd,June 2026,s = 4.54753+ | Found by Jake Loyd | in June 2026.
+31,4.62404,s = 4.62404+,Jake Loyd,June 2026,s = 4.62404+ | Found by Jake Loyd | in June 2026.
+32,4.70000,s = 4.70000+,Jake Loyd,June 2026,s = 4.70000+ | Found by Jake Loyd | in June 2026.
+33,4.75326,s = 4.75326+,Joshua Wolk,September 2026,s = 4.75326+ | Found by Joshua Wolk | in September 2026.
+34,4.81343,s = 4.81343+,Joshua Wolk ,September 2026,s = 4.81343+ | Found by Joshua Wolk in September 2026.
+35,4.86283,s = 4.86283+,Jake Loyd,June 2026,s = 4.86283+ | Found by Jake Loyd | in June 2026.
+36,4.93131,s = 4.93131+,Jake Loyd,June 2026,s = 4.93131+ | Found by Jake Loyd | in June 2026.
+37,4.97801,s = 4.97801+,Jake Loyd,June 2026,s = 4.97801+ | Found by Jake Loyd | in June 2026.
+38,5.04838,s = 5.04838+,Jake Loyd,June 2026,s = 5.04838+ | Found by Jake Loyd | in June 2026.
+39,5.13561,s = 5.13561+,Jonathan Gunawan,December 2026,s = 5.13561+ | Found by Jonathan Gunawan | in December 2026.
+40,5.16849,s = 5.16849+,Jake Loyd,June 2026,s = 5.16849+ | Found by Jake Loyd | in June 2026.
+41,5.22163,s = 5.22163+,Joshua Wolk,September 2026,s = 5.22163+ | Found by Joshua Wolk | in September 2026.
+42,5.30272,s = 5.30272+,Joshua Wolk,September 2026,s = 5.30272+ | Found by Joshua Wolk | in September 2026.
+43,5.36370,s = 5.36370+,Joshua Wolk,September 2026,s = 5.36370+ | Found by Joshua Wolk | in September 2026.
+44,5.43731,s = 5.43731+,Jonathan Gunawan,December 2026,s = 5.43731+ | Found by Jonathan Gunawan | in December 2026.
+45,5.50068,s = 5.50068+,Joshua Wolk,September 2026,s = 5.50068+ | Found by Joshua Wolk | in September 2026.
+46,5.55721,s = 5.55721+,Jonathan Gunawan,December 2026,s = 5.55721+ | Found by Jonathan Gunawan | in December 2026.
+47,5.61163,s = 5.61163+,Joshua Wolk,September 2026,s = 5.61163+ | Found by Joshua Wolk | in September 2026.
+48,5.65292,s = 5.65292+,Joshua Wolk,September 2026,s = 5.65292+ | Found by Joshua Wolk | in September 2026.
+49,5.72082,s = 5.72082+,Joshua Wolk,September 2026,s = 5.72082+ | Found by Joshua Wolk | in September 2026.
+50,5.77595,s = 5.77595+,Yanis Gomes,October 2026,s = 5.77595+ | Found by Yanis Gomes | in October 2026.

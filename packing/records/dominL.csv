@@ -1,0 +1,19 @@
+n,value,value_text,author,date,raw
+1,1,s = 1,Trivial,,s = 1 | Trivial.
+2,1.5,s = 3/2 = 1.5,Trivial,,s = 3/2 = 1.5 | Trivial.
+3,1.853,s = (6+√2)/4 = 1.853+,Erich Friedman ,April 2026,s = (6+√2)/4 = 1.853+ | Found by Erich Friedman in April 2026.
+9,6,??PARSE -6.,Jonathan Viquerat ,June 2026,??PARSE -6. | s = 2 | Trivial. || -8. | s = 5/2 = 2.5 | Trivial. || s = 2.87746+ | Found by Jonathan Viquerat in June 2026.
+14,13,??PARSE -13.,Maurizio Morandi ,April 2026,??PARSE -13. | s = 3 | Trivial. || s = 3+√2/4 = 3.353+ | Found by Maurizio Morandi in April 2026. || -16. | s = 7/2 = 3.5 | Trivial.
+17,3.787,s = (10+9√2)/6 = 3.787+,Maurizio Morandi ,April 2026,s = (10+9√2)/6 = 3.787+ | Found by Maurizio Morandi in April 2026.
+18,3.86771,s = 3.86771+,Joshua Wolk ,September 2026,s = 3.86771+ | Found by Joshua Wolk in September 2026.
+19,3.98335,s = 3.98335+,Yanis Gomes,December 2026,s = 3.98335+ | Found by Yanis Gomes | in December 2026.
+25,24,??PARSE -24.,Joshua Wolk,September 2026,??PARSE -24. | s = 4 | Trivial. || s = 4.41143+ | Found by Joshua Wolk | in September 2026. || 26-28. | s = 9/2 = 4.5 | Trivial.
+29,4.8,s = 24/5 = 4.8,Yanis Gomes,December 2026,s = 24/5 = 4.8 | Found by Yanis Gomes | in December 2026.
+30,4.85714,s = 4.85714+,Yanis Gomes,December 2026,s = 4.85714+ | Found by Yanis Gomes | in December 2026.
+31,4.94870,s = 4.94870+,Yanis Gomes,October 2026,s = 4.94870+ | Found by Yanis Gomes | in October 2026.
+38,37,??PARSE -37.,Yanis Gomes; Yanis Gomes,December 2026,??PARSE -37. | s = 5 | Trivial. || s = 5.35269+ | Found by Yanis Gomes | in December 2026. || s = 5.43782+ | Found by Yanis Gomes | in December 2026.
+39,37,??PARSE -37.,Yanis Gomes; Yanis Gomes,December 2026,??PARSE -37. | s = 5 | Trivial. || s = 5.35269+ | Found by Yanis Gomes | in December 2026. || s = 5.43782+ | Found by Yanis Gomes | in December 2026.
+43,42,??PARSE -42.,Yanis Gomes; Yanis Gomes,December 2026,??PARSE -42. | s = 11/2 = 5.5 | Trivial. || s = 5.75916+ | Found by Yanis Gomes | in December 2026. || s = 16/3 + √2/3 = 5.80473+ | Found by Yanis Gomes | in December 2026.
+44,42,??PARSE -42.,Yanis Gomes; Yanis Gomes,December 2026,??PARSE -42. | s = 11/2 = 5.5 | Trivial. || s = 5.75916+ | Found by Yanis Gomes | in December 2026. || s = 16/3 + √2/3 = 5.80473+ | Found by Yanis Gomes | in December 2026.
+45,5.88921,??PARSE s = 5.88921+,Yanis Gomes; Yanis Gomes,October 2026,??PARSE s = 5.88921+ | Found by Yanis Gomes | in December 2026. || s = 5.99576+ | Found by Yanis Gomes | in October 2026. || -54. | s = 6 | Trivial.
+46,5.88921,??PARSE s = 5.88921+,Yanis Gomes; Yanis Gomes,October 2026,??PARSE s = 5.88921+ | Found by Yanis Gomes | in December 2026. || s = 5.99576+ | Found by Yanis Gomes | in October 2026. || -54. | s = 6 | Trivial.

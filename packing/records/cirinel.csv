@@ -1,0 +1,51 @@
+n,value,value_text,author,date,raw
+1,,A = π(1),Trivial,,A = π(1) | a = 1 b = 1 | Trivial.
+2,,A = π(3√3/2),James Buddenhagen in June 2004 Proved by Tej Stead ,June 2026,A = π(3√3/2) | a = 3/√2 b = √(3/2) | Found by James Buddenhagen in June 2004 | Proved by Tej Stead in June 2026
+3,,A = π(16√6/9),James Buddenhagen,June 2004,A = π(16√6/9) | a = 8/√6 b = 4/3 | Found by James Buddenhagen | in June 2004
+4,,A = π(2+2√3),David W. Cantrell,June 2007,A = π(2+2√3) | a = 1+√3 b = 2 | Found by David W. Cantrell | in June 2007
+5,,A = π(7.279+),David W. Cantrell,June 2007,A = π(7.279+) | a = 3.822+ b = 1.904+ | Found by David W. Cantrell | in June 2007
+6,,A = π(7.803+),David W. Cantrell,June 2007,A = π(7.803+) | a = 2+√3 b = 2.090+ | Found by David W. Cantrell | in June 2007
+7,,A = π(9),David W. Cantrell,June 2007,A = π(9) | a = 3 b = 3 | Found by David W. Cantrell | in June 2007
+8,,A = π(10.546+),David W. Cantrell,June 2007,A = π(10.546+) | a = 4.718+ b = 2.235+ | Found by David W. Cantrell | in June 2007
+9,,A = π(12.270+),Imre Pólik,January 2026,A = π(12.270+) | a = 5.878+ b = 2.087+ | Found by Imre Pólik | in January 2026
+10,,A = π(12.826+),David W. Cantrell,June 2007,A = π(12.826+) | a = 4.117+ b = 3.115+ | Found by David W. Cantrell | in June 2007
+11,,A = π(14.578+),David W. Cantrell,June 2007,A = π(14.578+) | a = 4.772+ b = 3.054+ | Found by David W. Cantrell | in June 2007
+12,,A = π(15.921+),David W. Cantrell,June 2007,A = π(15.921+) | a = 4.905+ b = 3.245+ | Found by David W. Cantrell | in June 2007
+13,,A = π(17.008+),David W. Cantrell,June 2007,A = π(17.008+) | a = 5.168+ b = 3.291+ | Found by David W. Cantrell | in June 2007
+14,,A = π(18.014+),David W. Cantrell,June 2007,A = π(18.014+) | a = 4.730+ b = 3.808+ | Found by David W. Cantrell | in June 2007
+15,,A = π(19.762+),Imre Pólik,January 2026,A = π(19.762+) | a = 6.995+ b = 2.824+ | Found by Imre Pólik | in January 2026
+16,,A = π(20.761+),David W. Cantrell,June 2007,A = π(20.761+) | a = 7.289+ b = 2.847+ | Found by David W. Cantrell | in June 2007
+17,,A = π(22.033+),David W. Cantrell,June 2007,A = π(22.033+) | a = 7.998+ b = 2.754+ | Found by David W. Cantrell | in June 2007
+18,,A = π(22.819+),David W. Cantrell,June 2007,A = π(22.819+) | a = 5.730+ b = 3.982+ | Found by David W. Cantrell | in June 2007
+19,,A = π(23.655+),David W. Cantrell,June 2007,A = π(23.655+) | a = 1 + √2 + √6 b = 1 + √2 + √6 | Found by David W. Cantrell | in June 2007
+20,,A = π(25.723+),David W. Cantrell,June 2007,A = π(25.723+) | a = 9.005+ b = 2.856+ | Found by David W. Cantrell | in June 2007
+21,,A = π(27.084+),David W. Cantrell,June 2007,A = π(27.084+) | a = 6.497+ b = 4.168+ | Found by David W. Cantrell | in June 2007
+22,,A = π(27.998+),David W. Cantrell,June 2007,A = π(27.998+) | a = 6.751+ b = 4.146+ | Found by David W. Cantrell | in June 2007
+23,,A = π(29.514+),David W. Cantrell,June 2007,A = π(29.514+) | a = 9.918+ b = 2.975+ | Found by David W. Cantrell | in June 2007
+24,,A = π(30.224+),David W. Cantrell,June 2007,A = π(30.224+) | a = 5.996+ b = 5.040+ | Found by David W. Cantrell | in June 2007
+25,,A = π(32.166+),Yanis Gomes,October 2026,A = π(32.166+) | a = 8.378+ b = 3.839+ | Found by Yanis Gomes | in October 2026.
+26,,A = π(33.155+),Noah Slatton,December 2026,A = π(33.155+) | a = 7.617+ b = 4.352+ | Found by Noah Slatton | in December 2026.
+27,,A = π(34.754+),Yanis Gomes,October 2026,A = π(34.754+) | a = 9.260+ b = 3.752+ | Found by Yanis Gomes | in October 2026.
+28,,A = π(35.682+),Yanis Gomes,October 2026,A = π(35.682+) | a = 9.530+ b = 3.744+ | Found by Yanis Gomes | in October 2026.
+29,,A = π(36.901+),Yanis Gomes,October 2026,A = π(36.901+) | a = 6.900+ b = 5.347+ | Found by Yanis Gomes | in October 2026.
+30,,A = π(37.843+),Yanis Gomes,October 2026,A = π(37.843+) | a = 6.546+ b = 5.780+ | Found by Yanis Gomes | in October 2026.
+31,,A = π(39.574+),Yanis Gomes,October 2026,A = π(39.574+) | a = 10.643+ b = 3.718+ | Found by Yanis Gomes | in October 2026.
+32,,A = π(40.408+),Yanis Gomes,October 2026,A = π(40.408+) | a = 10.627+ b = 3.802+ | Found by Yanis Gomes | in October 2026.
+33,,A = π(41.975+),Noah Slatton,December 2026,A = π(41.975+) | a = 10.920+ b = 3.843+ | Found by Noah Slatton | in December 2026.
+34,,A = π(43.125+),Noah Slatton,December 2026,A = π(43.125+) | a = 7.895+ b = 5.461+ | Found by Noah Slatton | in December 2026.
+35,,A = π(44.230+),Yanis Gomes,October 2026,A = π(44.230+) | a = 7.720+ b = 5.728+ | Found by Yanis Gomes | in October 2026.
+36,,A = π(44.774+),Yanis Gomes,October 2026,A = π(44.774+) | a = 7.620+ b = 5.875+ | Found by Yanis Gomes | in October 2026.
+37,,A = π(45.680+),Yanis Gomes,October 2026,A = π(45.680+) | a = 6.758+ b = 6.758+ | Found by Yanis Gomes | in October 2026.
+38,,A = π(48.086+),Yanis Gomes,October 2026,A = π(48.086+) | a = 12.600+ b = 3.816+ | Found by Yanis Gomes | in October 2026.
+39,,A = π(49.271+),Noah Slatton,December 2026,A = π(49.271+) | a = 10.456+ b = 4.711+ | Found by Noah Slatton | in December 2026.
+40,,A = π(50.345+),Noah Slatton,December 2026,A = π(50.345+) | a = 10.741+ b = 4.686+ | Found by Noah Slatton | in December 2026.
+41,,A = π(51.532+),Yanis Gomes,October 2026,A = π(51.532+) | a = 10.778+ b = 4.781+ | Found by Yanis Gomes | in October 2026.
+42,,A = π(52.474+),Yanis Gomes,October 2026,A = π(52.474+) | a = 8.685+ b = 6.041+ | Found by Yanis Gomes | in October 2026.
+43,,A = π(54.176+),Yanis Gomes,October 2026,A = π(54.176+) | a = 7.797+ b = 6.948+ | Found by Yanis Gomes | in October 2026.
+44,,A = π(54.782+),Yanis Gomes,October 2026,A = π(54.782+) | a = 7.888+ b = 6.944+ | Found by Yanis Gomes | in October 2026.
+45,,A = π(56.448+),Noah Slatton,December 2026,A = π(56.448+) | a = 12.023+ b = 4.695+ | Found by Noah Slatton | in December 2026.
+46,,A = π(57.571+),Yanis Gomes,October 2026,A = π(57.571+) | a = 12.432+ b = 4.630+ | Found by Yanis Gomes | in October 2026.
+47,,A = π(58.886+),Noah Slatton,December 2026,A = π(58.886+) | a = 12.610+ b = 4.669+ | Found by Noah Slatton | in December 2026.
+48,,A = π(60.008+),Yanis Gomes,October 2026,A = π(60.008+) | a = 9.577+ b = 6.265+ | Found by Yanis Gomes | in October 2026.
+49,,A = π(61.450+),Noah Slatton,December 2026,A = π(61.450+) | a = 13.087+ b = 4.695+ | Found by Noah Slatton | in December 2026.
+50,,A = π(62.405+),Yanis Gomes,October 2026,A = π(62.405+) | a = 11.173+ b = 5.585+ | Found by Yanis Gomes | in October 2026.

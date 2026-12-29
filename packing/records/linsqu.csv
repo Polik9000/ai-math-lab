@@ -1,0 +1,20 @@
+n,value,value_text,author,date,raw
+1,2,s = 2,Trivial,,s = 2 | Trivial.
+2,3,s = 3,Trivial,,s = 3 | Trivial.
+3,3.621,s = (3 + 3√2) / 2 = 3.621+,Serhiy Grabarchuk,July 2005,s = (3 + 3√2) / 2 = 3.621+ | Found by Serhiy Grabarchuk | in July 2005.
+6,5,??PARSE -5.,Erich Friedman,June 2005,??PARSE -5. | s = 4 | Trivial. || s = 7 / √2 = 4.949+ | Found by Erich Friedman | in June 2005. || -8. | s = 5 | Trivial.
+9,5.81901,??PARSE s = 5.81901+,Junzhe You; Maurizio Morandi,June 2012,??PARSE s = 5.81901+ | Found by Junzhe You | in October 2026. || -12. | s = 6 | Trivial. || s = 4 + 2√2 = 6.828+ | Found by Maurizio Morandi | in June 2012.
+13,5.81901,??PARSE s = 5.81901+,Junzhe You; Maurizio Morandi,June 2012,??PARSE s = 5.81901+ | Found by Junzhe You | in October 2026. || -12. | s = 6 | Trivial. || s = 4 + 2√2 = 6.828+ | Found by Maurizio Morandi | in June 2012.
+17,16,??PARSE -16.,Maurizio Morandi; Maurizio Morandi,June 2012,??PARSE -16. | s = 7 | Trivial. || s = 19/3 + √2 = 7.747+ | Found by Maurizio Morandi | in June 2012. || s = 13/2 + √2 = 7.914+ | Found by Maurizio Morandi | in June 2012.
+18,16,??PARSE -16.,Maurizio Morandi; Maurizio Morandi,June 2012,??PARSE -16. | s = 7 | Trivial. || s = 19/3 + √2 = 7.747+ | Found by Maurizio Morandi | in June 2012. || s = 13/2 + √2 = 7.914+ | Found by Maurizio Morandi | in June 2012.
+22,21,??PARSE -21.,Maurizio Morandi; Yanis Gomes,December 2026,??PARSE -21. | s = 8 | Trivial. || s = 3 + 4√2 = 8.656+ | Found by Maurizio Morandi | in June 2012. || s = 14/3 + 3√2 = 8.90930+ | Found by Yanis Gomes | in December 2026.
+23,21,??PARSE -21.,Maurizio Morandi; Yanis Gomes,December 2026,??PARSE -21. | s = 8 | Trivial. || s = 3 + 4√2 = 8.656+ | Found by Maurizio Morandi | in June 2012. || s = 14/3 + 3√2 = 8.90930+ | Found by Yanis Gomes | in December 2026.
+28,27,??PARSE -27.,Yanis Gomes; Joost de Winter,December 2026,??PARSE -27. | s = 9 | Trivial. || s = 8 + 5√2/4 = 9.76776+ | Found by Yanis Gomes | in December 2026. || s = 17/2 + √2 = 9.91421+ | Found by Joost de Winter | in December 2026.
+29,27,??PARSE -27.,Yanis Gomes; Joost de Winter,December 2026,??PARSE -27. | s = 9 | Trivial. || s = 8 + 5√2/4 = 9.76776+ | Found by Yanis Gomes | in December 2026. || s = 17/2 + √2 = 9.91421+ | Found by Joost de Winter | in December 2026.
+34,33,??PARSE -33.,Maurizio Morandi; Jaeseok Park,December 2026,??PARSE -33. | s = 10 | Trivial. || s = 5+4√2 = 10.65685+ | Found by Maurizio Morandi | in October 2026. || s = 8+2√2 = 10.82842+ | Found by Jaeseok Park | in December 2026.
+35,33,??PARSE -33.,Maurizio Morandi; Jaeseok Park,December 2026,??PARSE -33. | s = 10 | Trivial. || s = 5+4√2 = 10.65685+ | Found by Maurizio Morandi | in October 2026. || s = 8+2√2 = 10.82842+ | Found by Jaeseok Park | in December 2026.
+41,40,??PARSE -40.,Maurizio Morandi; Maurizio Morandi,November 2026,??PARSE -40. | s = 11 | Trivial. || s = (19 + 3√2)/2 = 11.62132+ | Found by Maurizio Morandi | in November 2026. || s = 9 + 2√2 = 11.82842+ | Found by Maurizio Morandi | in November 2026.
+42,40,??PARSE -40.,Maurizio Morandi; Maurizio Morandi,November 2026,??PARSE -40. | s = 11 | Trivial. || s = (19 + 3√2)/2 = 11.62132+ | Found by Maurizio Morandi | in November 2026. || s = 9 + 2√2 = 11.82842+ | Found by Maurizio Morandi | in November 2026.
+43,11.91421,??PARSE s = 21/2 + √2 = 11.91421+,Yanis Gomes; Maurizio Morandi,October 2026,??PARSE s = 21/2 + √2 = 11.91421+ | Found by Yanis Gomes | in December 2026. || -48. | s = 12 | Trivial. || s = 7+4√2 = 12.65685+ | Found by Maurizio Morandi | in October 2026.
+49,11.91421,??PARSE s = 21/2 + √2 = 11.91421+,Yanis Gomes; Maurizio Morandi,October 2026,??PARSE s = 21/2 + √2 = 11.91421+ | Found by Yanis Gomes | in December 2026. || -48. | s = 12 | Trivial. || s = 7+4√2 = 12.65685+ | Found by Maurizio Morandi | in October 2026.
+50,12.82842,s = 10+2√2 = 12.82842+,Maurizio Morandi,October 2026,s = 10+2√2 = 12.82842+ | Found by Maurizio Morandi | in October 2026.

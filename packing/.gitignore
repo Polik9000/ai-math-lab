@@ -1,0 +1,6 @@
+polysum
+work/
+*.lock
+best/t/
+*.tmp*
+__pycache__/

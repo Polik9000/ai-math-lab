@@ -1,0 +1,19 @@
+n,value,value_text,author,date,raw
+1,,r = any,Trivial,,r = any | s = 1 | p = 1 | Trivial.
+2,2,r = 1 + √2,Maurizio Morandi,June 2015,r = 1 + √2 | s = 1 + √2 | p = 15 – 10 √2 = .857+ | Found by Maurizio Morandi | in June 2015.
+3,3,r = √15 / 3,Maurizio Morandi,June 2015,r = √15 / 3 | s = √15 | p = 14/15 = .933+ | Found by Maurizio Morandi | in June 2015.
+4,8,r = (3 + √73) / 8,Maurizio Morandi,June 2015,r = (3 + √73) / 8 | s = (3 + √73) / 2 | p = 15(41 – 3√73)/256 = .900+ | Found by Maurizio Morandi | in June 2015.
+5,5,r = 2 √15 / 5,Maurizio Morandi,June 2015,r = 2 √15 / 5 | s = 2 √15 | p = 11/12 = .916+ | Found by Maurizio Morandi | in June 2015.
+6,12,r = (√273 – 3) / 12,Maurizio Morandi,June 2015,r = (√273 – 3) / 12 | s = (3 + √273) / 2 | p = 91 (47 – √273) / 2904 = .955+ | Found by Maurizio Morandi | in June 2015.
+7,2,r = 2,Maurizio Morandi,June 2015,r = 2 | s = 12 | p = 35/36 = .972+ | Found by Maurizio Morandi | in June 2015.
+8,14,r = √210 / 14,Maurizio Morandi,June 2015,r = √210 / 14 | s = √210 | p = 34/35 = .971+ | Found by Maurizio Morandi | in June 2015.
+9,14,r = (15 + √365) / 14,Maurizio Morandi,June 2015,r = (15 + √365) / 14 | s = (15 + √365) / 2 | p = 57 (59 – 3 √365) / 98 = .980+ | Found by Maurizio Morandi | in June 2015.
+10,17,r = √391 / 17,Maurizio Morandi,June 2015,r = √391 / 17 | s = √391 | p = 385/391 = .984+ | Found by Maurizio Morandi | in June 2015.
+11,19,r = 3 √57 / 19,Maurizio Morandi,June 2015,r = 3 √57 / 19 | s = 3 √57 | p = 506/513 = .986+ | Found by Maurizio Morandi | in June 2015.
+12,11,r = √165 / 11,Maurizio Morandi,June 2015,r = √165 / 11 | s = 2 √165 | p = 65/66 = .984+ | Found by Maurizio Morandi | in June 2015.
+13,19,r = 5 / √19,Maurizio Morandi,June 2015,r = 5 / √19 | s = 7 + 5 √19 | p = 91 (262 – 35 √19) / 10082 = .987+ | Found by Maurizio Morandi | in June 2015.
+14,2,r = 3/2,Maurizio Morandi,June 2015,r = 3/2 | s = 32 | p = 1015/1024 = .991+ | Found by Maurizio Morandi | in June 2015.
+15,1,r = 3 √66 / 11 – 1,Maurizio Morandi,June 2015,r = 3 √66 / 11 – 1 | s = 11 + 3 √66 | p = 1240 (65 – 6 √66) / 20339 = .991+ | Found by Maurizio Morandi | in June 2015.
+16,9,r = 2 √42 / 9,Maurizio Morandi,June 2015,r = 2 √42 / 9 | s = 6 √42 | p = 187/189 = .989+ | Found by Maurizio Morandi | in June 2015.
+17,39,r = √1794 / 39,Maurizio Morandi,June 2015,r = √1794 / 39 | s = √1794 | p = 595/598 = .994+ | Found by Maurizio Morandi | in June 2015.
+18,2,r = 2,Yanzhe Qiu,November 2026,r = 2 | s = 46 | p = 2109/2116 = .996+ | Found by Yanzhe Qiu | in November 2026.

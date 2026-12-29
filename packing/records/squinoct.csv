@@ -1,0 +1,47 @@
+n,value,value_text,author,date,raw
+1,.54119,s = 1/√(2+√2) = .54119+,Trivial,,s = 1/√(2+√2) = .54119+ | Trivial.
+2,0.87669,s = √(6–√2–√(20√2–26))/2 = 0.87669+,Maurizio Morandi,December 2013,s = √(6–√2–√(20√2–26))/2 = 0.87669+ | Found by Maurizio Morandi | in December 2013.
+3,1.02943,s = 18 – 12√2 = 1.02943+,Erich Friedman,December 2013,s = 18 – 12√2 = 1.02943+ | Found by Erich Friedman | in December 2013.
+4,1.08239,s = √(4–2√2) = 1.08239+,Trivial,,s = √(4–2√2) = 1.08239+ | Trivial.
+5,1.24264,s = 3√2 – 3 = 1.24264+,Trivial,,s = 3√2 – 3 = 1.24264+ | Trivial.
+6,1.34314,s = 7 – 4√2 = 1.34314+,Maurizio Morandi,December 2013,s = 7 – 4√2 = 1.34314+ | Found by Maurizio Morandi | in December 2013.
+7,1.43690,s = √(5–√2–√(8√2–9)) = 1.43690+,Maurizio Morandi,December 2013,s = √(5–√2–√(8√2–9)) = 1.43690+ | Found by Maurizio Morandi | in December 2013.
+8,1.56962,s = 1.56962+,Grant Mowry,May 2026,s = 1.56962+ | Found by Grant Mowry | in May 2026.
+9,1.62358,s = 3/√(2+√2) = 1.62358+,Trivial,,s = 3/√(2+√2) = 1.62358+ | Trivial.
+10,1.68171,s = 1.68171+,Timo Berthold et al,May 2026,s = 1.68171+ | Found by Timo Berthold et al | in May 2026.
+11,1.73151,s = 1.73151+,Aapo Lipponen,October 2026,s = 1.73151+ | Found by Aapo Lipponen | in October 2026.
+12,1.75339,s = √(6–√2–√(20√2–26)) = 1.75339+,Maurizio Morandi,December 2013,s = √(6–√2–√(20√2–26)) = 1.75339+ | Found by Maurizio Morandi | in December 2013.
+13,1.89674,s = 1.89674+,Grant Mowry,May 2026,s = 1.89674+ | Found by Grant Mowry | in May 2026.
+14,1.98302,s = 1.98302+,Timo Berthold et al,May 2026,s = 1.98302+ | Found by Timo Berthold et al | in May 2026.
+15,2.03168,s = 2.03168+,Jonathan Viquerat,May 2026,s = 2.03168+ | Found by Jonathan Viquerat | in May 2026.
+18,2.07106,??PARSE s = 5√2 – 5 = 2.07106+,Timo Berthold et al; Jake Loyd,May 2026,??PARSE s = 5√2 – 5 = 2.07106+ | Trivial. || s = 2.16732+ | Found by Timo Berthold et al | in May 2026. || s = 2.22435+ | Found by Jake Loyd | in May 2026.
+19,2.07106,??PARSE s = 5√2 – 5 = 2.07106+,Timo Berthold et al; Jake Loyd,May 2026,??PARSE s = 5√2 – 5 = 2.07106+ | Trivial. || s = 2.16732+ | Found by Timo Berthold et al | in May 2026. || s = 2.22435+ | Found by Jake Loyd | in May 2026.
+20,2.28598,s = 2.28598+,Jake Loyd,May 2026,s = 2.28598+ | Found by Jake Loyd | in May 2026.
+21,2.31833,s = sqrt(48–9√2–3√(104√2–126))/2 = 2.31833+,Jake Loyd,May 2026,s = sqrt(48–9√2–3√(104√2–126))/2 = 2.31833+ | Found by Jake Loyd | in May 2026.
+22,2.41575,s = 2.41575+,Jake Loyd,May 2026,s = 2.41575+ | Found by Jake Loyd | in May 2026.
+23,2.46879,s = 2.46879+,Jake Loyd,May 2026,s = 2.46879+ | Found by Jake Loyd | in May 2026.
+24,2.48528,s = 6√2–6 = 2.48528+,Trivial,,s = 6√2–6 = 2.48528+ | Trivial.
+25,2.48959,s = 17(2–√2)/4 = 2.48959+,Jake Loyd,May 2026,s = 17(2–√2)/4 = 2.48959+ | Found by Jake Loyd | in May 2026.
+26,2.52709,s = 2.52709+,Aristotle Papowitz,July 2026,s = 2.52709+ | Found by Aristotle Papowitz | in July 2026.
+27,2.58584,s = 2.58584+,Jake Loyd,May 2026,s = 2.58584+ | Found by Jake Loyd | in May 2026.
+28,2.62788,s = 2.62788+,Jake Loyd,May 2026,s = 2.62788+ | Found by Jake Loyd | in May 2026.
+29,2.70553,s = 2.70553+,Jake Loyd,May 2026,s = 2.70553+ | Found by Jake Loyd | in May 2026.
+30,2.73879,s = 2(11–√2)/7 = 2.73879+,Maurizio Morandi,May 2026,s = 2(11–√2)/7 = 2.73879+ | Found by Maurizio Morandi | in May 2026.
+31,2.78310,s = 2.78310+,Joshua Wolk,September 2026,s = 2.78310+ | Found by Joshua Wolk | in September 2026.
+32,2.83787,s = 2.83787+,Joshua Wolk,September 2026,s = 2.83787+ | Found by Joshua Wolk | in September 2026.
+33,2.85864,s = 2.85864+,Beppe Björkland,October 2026,s = 2.85864+ | Found by Beppe Björkland | in October 2026.
+34,2.89949,s = 7√2–7 = 2.89949+,Mohamed Metwalli,June 2026,s = 7√2–7 = 2.89949+ | Found by Mohamed Metwalli | in June 2026.
+35,2.90676,s = 2.90676+,Yanis Gomes,October 2026,s = 2.90676+ | Found by Yanis Gomes | in October 2026.
+36,2.92802,s = 2.92802+,Jonathan Gunawan,December 2026,s = 2.92802+ | Found by Jonathan Gunawan | in December 2026.
+37,2.92877,s = 2.92877+,Joshua Wolk,September 2026,s = 2.92877+ | Found by Joshua Wolk | in September 2026.
+38,3.02032,s = 3.02032+,Jonathan Gunawan,December 2026,s = 3.02032+ | Found by Jonathan Gunawan | in December 2026.
+39,3.08125,s = 3.08125+,Joshua Wolk,September 2026,s = 3.08125+ | Found by Joshua Wolk | in September 2026.
+40,3.13652,s = 3.13652+,Joshua Wolk,September 2026,s = 3.13652+ | Found by Joshua Wolk | in September 2026.
+41,3.17157,s = 3.17157+,Joshua Wolk,September 2026,s = 3.17157+ | Found by Joshua Wolk | in September 2026.
+42,3.21320,s = 3.21320+,Joshua Wolk,September 2026,s = 3.21320+ | Found by Joshua Wolk | in September 2026.
+43,3.24264,s = 3.24264+,Joshua Wolk,September 2026,s = 3.24264+ | Found by Joshua Wolk | in September 2026.
+44,3.28925,??PARSE s = 3.28925+,Joshua Wolk; Joshua Wolk,September 2026,??PARSE s = 3.28925+ | Found by Joshua Wolk | in September 2026. || s = 8√2–8 = 3.31370+ | Trivial. || s = 3.31798+ | Found by Joshua Wolk | in September 2026.
+47,3.28925,??PARSE s = 3.28925+,Joshua Wolk; Joshua Wolk,September 2026,??PARSE s = 3.28925+ | Found by Joshua Wolk | in September 2026. || s = 8√2–8 = 3.31370+ | Trivial. || s = 3.31798+ | Found by Joshua Wolk | in September 2026.
+48,3.35935,s = 3.35935+,Joshua Wolk,September 2026,s = 3.35935+ | Found by Joshua Wolk | in September 2026.
+49,3.40876,s = 3.40876+,Joshua Wolk,September 2026,s = 3.40876+ | Found by Joshua Wolk | in September 2026.
+50,3.43728,s = 3.43728+,Beppe Björkland,December 2026,s = 3.43728+ | Found by Beppe Björkland | in December 2026.

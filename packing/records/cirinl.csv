@@ -1,0 +1,49 @@
+n,value,value_text,author,date,raw
+1,3.414,??PARSE s = 2 + √2 = 3.414+,Erich Friedman,June 2005,??PARSE s = 2 + √2 = 3.414+ | Trivial. || s = 4 | Trivial. || s = 2(6+2√2+√(14+4√2))/5 | s = 5.304+ | Found by Erich Friedman | in June 2005.
+4,3.414,??PARSE s = 2 + √2 = 3.414+,Erich Friedman,June 2005,??PARSE s = 2 + √2 = 3.414+ | Trivial. || s = 4 | Trivial. || s = 2(6+2√2+√(14+4√2))/5 | s = 5.304+ | Found by Erich Friedman | in June 2005.
+5,5.780,s = 5.780+,David W. Cantrell,June 2005,s = 5.780+ | Found by David W. Cantrell | in June 2005.
+6,6.416,s = 6.416+,David W. Cantrell,June 2005,s = 6.416+ | Found by David W. Cantrell | in June 2005. | Proved by Kunda Shi | in December 2026.
+7,6.787,s = 6.787+,David W. Cantrell,June 2005,s = 6.787+ | Found by David W. Cantrell | in June 2005.
+8,7.116,s = 7.116+,Erich Friedman,June 2005,s = 7.116+ | Found by Erich Friedman | in June 2005. | Proved by Kunda Shi | in December 2026.
+9,7.328,s = 4 + 12/√13 = 7.328+,Erich Friedman,June 2005,s = 4 + 12/√13 = 7.328+ | Found by Erich Friedman | in June 2005.
+10,7.628,s = 7.628+,Erich Friedman,June 2005,s = 7.628+ | Found by Erich Friedman | in June 2005.
+11,7.863,s = 4 + √2 + √6 = 7.863+,David W. Cantrell,January 2006,s = 4 + √2 + √6 = 7.863+ | Found by David W. Cantrell | in January 2006.
+12,8,s = 8,Trivial,,s = 8 | Trivial.
+13,8.812,s = 8.812+,David W. Cantrell,January 2006,s = 8.812+ | Found by David W. Cantrell | in January 2006.
+14,9.085,s = 9.085+,David W. Cantrell,January 2006,s = 9.085+ | Found by David W. Cantrell | in January 2006.
+15,9.412,s = 9.412+,David W. Cantrell,January 2006,s = 9.412+ | Found by David W. Cantrell | in January 2006.
+16,9.635,s = 9.635+,David W. Cantrell,January 2006,s = 9.635+ | Found by David W. Cantrell | in January 2006.
+17,10.00425,s = 10.00425+,Tej Stead,June 2026,s = 10.00425+ | Found by Tej Stead | in June 2026.
+18,10.27388,s = 10.27388+,Tej Stead,June 2026,s = 10.27388+ | Found by Tej Stead | in June 2026.
+19,10.46489,s = 10.46489+,Tej Stead,June 2026,s = 10.46489+ | Found by Tej Stead | in June 2026.
+20,10.61664,s = 10.61664+,Tej Stead,June 2026,s = 10.61664+ | Found by Tej Stead | in June 2026.
+21,10.82564,s = 10.82564+,Tej Stead,June 2026,s = 10.82564+ | Found by Tej Stead | in June 2026.
+22,10.89927,s = 10.89927+,Tej Stead,June 2026,s = 10.89927+ | Found by Tej Stead | in June 2026.
+23,11.21781,s = 11.21781+,Tej Stead,June 2026,s = 11.21781+ | Found by Tej Stead | in June 2026.
+24,11.41224,s = 11.41224+,Tej Stead,June 2026,s = 11.41224+ | Found by Tej Stead | in June 2026.
+25,11.71270,s = 11.71270+,Tej Stead,June 2026,s = 11.71270+ | Found by Tej Stead | in June 2026.
+26,11.86038,s = 11.86038+,Tej Stead,June 2026,s = 11.86038+ | Found by Tej Stead | in June 2026.
+27,12,s = 12,Trivial,,s = 12 | Trivial
+28,12.49680,s = 12.49680+,Tej Stead,June 2026,s = 12.49680+ | Found by Tej Stead | in June 2026.
+29,12.67553,s = 12.67553+,Tej Stead,June 2026,s = 12.67553+ | Found by Tej Stead | in June 2026.
+30,12.94284,s = 12.94284+,Tej Stead,June 2026,s = 12.94284+ | Found by Tej Stead | in June 2026.
+31,13.12408,s = 13.12408+,Tej Stead,June 2026,s = 13.12408+ | Found by Tej Stead | in June 2026.
+32,13.30282,s = 13.30282+,Tej Stead,June 2026,s = 13.30282+ | Found by Tej Stead | in June 2026.
+33,13.52754,s = 13.52754+,Jonathan Viquerat,September 2026,s = 13.52754+ | Found by Jonathan Viquerat | in September 2026.
+34,13.72415,s = 13.72415+,Tej Stead,June 2026,s = 13.72415+ | Found by Tej Stead | in June 2026.
+35,13.86770,s = 13.86770+,Leo Strijbos,August 2026,s = 13.86770+ | Found by Leo Strijbos | in August 2026.
+36,14.01152,s = 14.01152+,Tej Stead,June 2026,s = 14.01152+ | Found by Tej Stead | in June 2026.
+37,14.10954,s = 14.10954+,Tej Stead,June 2026,s = 14.10954+ | Found by Tej Stead | in June 2026.
+38,14.23736,s = 14.23736+,Tej Stead,June 2026,s = 14.23736+ | Found by Tej Stead | in June 2026.
+39,14.30561,s = 14.30561+,Tej Stead,June 2026,s = 14.30561+ | Found by Tej Stead | in June 2026.
+40,14.54974,s = 14.54974+,Tej Stead,June 2026,s = 14.54974+ | Found by Tej Stead | in June 2026.
+41,14.69163,s = 14.69163+,Tej Stead,June 2026,s = 14.69163+ | Found by Tej Stead | in June 2026.
+42,14.90788,s = 14.90788+,Tej Stead,June 2026,s = 14.90788+ | Found by Tej Stead | in June 2026.
+43,15.06571,s = 15.06571+,Tej Stead,June 2026,s = 15.06571+ | Found by Tej Stead | in June 2026.
+44,15.27019,s = 15.27019+,Yanis Gomes,October 2026,s = 15.27019+ | Found by Yanis Gomes | in October 2026.
+45,15.43183,s = 15.43183+,Yanis Gomes,October 2026,s = 15.43183+ | Found by Yanis Gomes | in October 2026.
+46,15.69910,s = 15.69910+,Joshua Wolk,September 2026,s = 15.69910+ | Found by Joshua Wolk | in September 2026.
+47,15.85331,s = 15.85331+,Joshua Wolk,September 2026,s = 15.85331+ | Found by Joshua Wolk | in September 2026.
+48,15.98310,s = 15.98310+,Yanis Gomes,October 2026,s = 15.98310+ | Found by Yanis Gomes | in October 2026.
+49,16.13179,s = 16.13179+,Leo Strijbos,August 2026,s = 16.13179+ | Found by Leo Strijbos | in August 2026.
+50,16.30077,s = 16.30077+,Yanis Gomes,October 2026,s = 16.30077+ | Found by Yanis Gomes | in October 2026.

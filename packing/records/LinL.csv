@@ -1,0 +1,16 @@
+n,value,value_text,author,date,raw
+1,1,??PARSE s = 1,Trivial,,??PARSE s = 1 | Trivial. || s = 2 | Trivial. || s = 5/2 = 2.5 | Trivial.
+5,1,??PARSE s = 1,Trivial,,??PARSE s = 1 | Trivial. || s = 2 | Trivial. || s = 5/2 = 2.5 | Trivial.
+6,2.885,??PARSE s = 1 + 4√2/3 = 2.885+,Maurizio Morandi,July 2012,??PARSE s = 1 + 4√2/3 = 2.885+ | Found by Maurizio Morandi | in July 2012. || s = 3 | Trivial. || s = 7/2 = 3.5 | Trivial.
+10,2.885,??PARSE s = 1 + 4√2/3 = 2.885+,Maurizio Morandi,July 2012,??PARSE s = 1 + 4√2/3 = 2.885+ | Found by Maurizio Morandi | in July 2012. || s = 3 | Trivial. || s = 7/2 = 3.5 | Trivial.
+11,3.73873,??PARSE s = 3.73873+,Joshua Wolk; Joshua Wolk,September 2026,??PARSE s = 3.73873+ | Found by Joshua Wolk | in September 2026. || s = 3.90051+ | Found by Joshua Wolk | in September 2026. || s = 4 | Trivial.
+12,3.73873,??PARSE s = 3.73873+,Joshua Wolk; Joshua Wolk,September 2026,??PARSE s = 3.73873+ | Found by Joshua Wolk | in September 2026. || s = 3.90051+ | Found by Joshua Wolk | in September 2026. || s = 4 | Trivial.
+19,4.5,??PARSE s = 9/2 = 4.5,Maurizio Morandi; Yanis Gomes,December 2026,??PARSE s = 9/2 = 4.5 | Trivial. || s = 3 + 5√2/4 = 4.767+ | Found by Maurizio Morandi | in June 2026. || s = 4.88841+ | Found by Yanis Gomes | in December 2026.
+20,4.5,??PARSE s = 9/2 = 4.5,Maurizio Morandi; Yanis Gomes,December 2026,??PARSE s = 9/2 = 4.5 | Trivial. || s = 3 + 5√2/4 = 4.767+ | Found by Maurizio Morandi | in June 2026. || s = 4.88841+ | Found by Yanis Gomes | in December 2026.
+26,5,??PARSE s = 5,Yanis Gomes,December 2026,??PARSE s = 5 | Trivial. || s = 5.47563+ | Found by Yanis Gomes | in December 2026. || s = 11/2 = 5.5 | Trivial.
+29,5.80416,??PARSE s = 17/5 + 17√2/10 = 5.80416+,Yanis Gomes; Yanis Gomes,December 2026,??PARSE s = 17/5 + 17√2/10 = 5.80416+ | Found by Yanis Gomes | in December 2026. || s = 4 + 4√2/3 = 5.88561+ | Found by Yanis Gomes | in December 2026. || s = 6 | Trivial.
+30,5.80416,??PARSE s = 17/5 + 17√2/10 = 5.80416+,Yanis Gomes; Yanis Gomes,December 2026,??PARSE s = 17/5 + 17√2/10 = 5.80416+ | Found by Yanis Gomes | in December 2026. || s = 4 + 4√2/3 = 5.88561+ | Found by Yanis Gomes | in December 2026. || s = 6 | Trivial.
+37,6.43566,??PARSE s = 43/8 + 3√2/4 = 6.43566+,Yanis Gomes; Maurizio Morandi,October 2026,??PARSE s = 43/8 + 3√2/4 = 6.43566+ | Found by Yanis Gomes | in December 2026. || s = 13/2 = 6.5 | Trivial. || s = (14 + 19√2)/6 = 6.81167+ | Found by Maurizio Morandi | in October 2026.
+41,6.43566,??PARSE s = 43/8 + 3√2/4 = 6.43566+,Yanis Gomes; Maurizio Morandi,October 2026,??PARSE s = 43/8 + 3√2/4 = 6.43566+ | Found by Yanis Gomes | in December 2026. || s = 13/2 = 6.5 | Trivial. || s = (14 + 19√2)/6 = 6.81167+ | Found by Maurizio Morandi | in October 2026.
+42,6.92605,??PARSE s = (26 + 11√2)/6 = 6.92605+,Maurizio Morandi; Yanis Gomes,December 2026,??PARSE s = (26 + 11√2)/6 = 6.92605+ | Found by Maurizio Morandi | in October 2026. || s = 7 | Trivial. || s = 7.43748+ | Found by Yanis Gomes | in December 2026.
+50,6.92605,??PARSE s = (26 + 11√2)/6 = 6.92605+,Maurizio Morandi; Yanis Gomes,December 2026,??PARSE s = (26 + 11√2)/6 = 6.92605+ | Found by Maurizio Morandi | in October 2026. || s = 7 | Trivial. || s = 7.43748+ | Found by Yanis Gomes | in December 2026.

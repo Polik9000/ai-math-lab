@@ -1,0 +1,51 @@
+n,value,value_text,author,date,raw
+1,1.41421,s = √2 = 1.41421+,Trivial,,s = √2 = 1.41421+ | Trivial.
+2,1.93185,s = (1+√3)/√2 = 1.93185+,Trivial,,s = (1+√3)/√2 = 1.93185+ | Trivial.
+3,2.12132,s = 3/√2 = 2.12132+,Trivial,,s = 3/√2 = 2.12132+ | Trivial.
+4,2.53732,s = 2.53732+,Jonathan Viquerat,May 2026,s = 2.53732+ | Found by Jonathan Viquerat | in May 2026.
+5,2.74147,s = 2.74147+,Jonathan Viquerat,May 2026,s = 2.74147+ | Found by Jonathan Viquerat | in May 2026.
+6,2.93781,s = 2.93781+,Jonathan Viquerat,May 2026,s = 2.93781+ | Found by Jonathan Viquerat | in May 2026.
+7,3.17427,s = 3.17427+,Jonathan Loyd,June 2026,s = 3.17427+ | Found by Jonathan Loyd | in June 2026.
+8,3.35224,s = 3.35224+,Jonathan Viquerat,May 2026,s = 3.35224+ | Found by Jonathan Viquerat | in May 2026.
+9,3.51439,s = 3.51439+,Jonathan Loyd,June 2026,s = 3.51439+ | Found by Jonathan Loyd | in June 2026.
+10,3.69367,s = 3.69367+,Aapo Lipponen,July 2026,s = 3.69367+ | Found by Aapo Lipponen | in July 2026.
+11,3.82731,s = 3.82731+,Jonathan Loyd,June 2026,s = 3.82731+ | Found by Jonathan Loyd | in June 2026.
+12,4,s = 4,Jonathan Loyd,June 2026,s = 4 | Found by Jonathan Loyd | in June 2026.
+13,4.14927,s = 4.14927+,Jonathan Loyd,June 2026,s = 4.14927+ | Found by Jonathan Loyd | in June 2026.
+14,4.29538,s = 4.29538+,Jonathan Loyd,June 2026,s = 4.29538+ | Found by Jonathan Loyd | in June 2026.
+15,4.41075,s = 4.41075+,Joshua Wolk,September 2026,s = 4.41075+ | Found by Joshua Wolk | in September 2026.
+16,4.57988,s = 4.57988+,Joshua Wolk,September 2026,s = 4.57988+ | Found by Joshua Wolk | in September 2026.
+17,4.70878,s = 4.70878+,Yanis Gomes,December 2026,s = 4.70878+ | Found by Yanis Gomes | in December 2026.
+18,4.82316,s = 4.82316+,Yanis Gomes,October 2026,s = 4.82316+ | Found by Yanis Gomes | in October 2026.
+19,4.94035,s = 4.94035+,Jaeseok Park,December 2026,s = 4.94035+ | Found by Jaeseok Park | in December 2026.
+20,5.06281,s = 5.06281+,Joshua Wolk,September 2026,s = 5.06281+ | Found by Joshua Wolk | in September 2026.
+21,5.18856,s = 5.18856+,Yanis Gomes,December 2026,s = 5.18856+ | Found by Yanis Gomes | in December 2026.
+22,5.30191,s = 5.30191+,Yanis Gomes,December 2026,s = 5.30191+ | Found by Yanis Gomes | in December 2026.
+23,5.40607,s = 5.40607+,Yanis Gomes,December 2026,s = 5.40607+ | Found by Yanis Gomes | in December 2026.
+24,5.52547,s = 5.52547+,Yanis Gomes,December 2026,s = 5.52547+ | Found by Yanis Gomes | in December 2026.
+25,5.62348,s = 5.62348+,Yanis Gomes,December 2026,s = 5.62348+ | Found by Yanis Gomes | in December 2026.
+26,5.73791,s = 5.73791+,Jaeseok Park,December 2026,s = 5.73791+ | Found by Jaeseok Park | in December 2026.
+27,5.84200,s = 5.84200+,Yanis Gomes,October 2026,s = 5.84200+ | Found by Yanis Gomes | in October 2026.
+28,5.94096,s = 5.94096+,Jonathan Gunawan,December 2026,s = 5.94096+ | Found by Jonathan Gunawan | in December 2026.
+29,6.04715,s = 6.04715+,Jaeseok Park,December 2026,s = 6.04715+ | Found by Jaeseok Park | in December 2026.
+30,6.14402,s = 6.14402+,Yanis Gomes,December 2026,s = 6.14402+ | Found by Yanis Gomes | in December 2026.
+31,6.23941,s = 6.23941+,Jaeseok Park,December 2026,s = 6.23941+ | Found by Jaeseok Park | in December 2026.
+32,6.32619,s = 6.32619+,Jaeseok Park,December 2026,s = 6.32619+ | Found by Jaeseok Park | in December 2026.
+33,6.39769,s = 6.39769+,Yanis Gomes,October 2026,s = 6.39769+ | Found by Yanis Gomes | in October 2026.
+34,6.53422,s = 6.53422+,Jaeseok Park,December 2026,s = 6.53422+ | Found by Jaeseok Park | in December 2026.
+35,6.61685,s = 6.61685+,Jaeseok Park,December 2026,s = 6.61685+ | Found by Jaeseok Park | in December 2026.
+36,6.71086,s = 6.71086+,Jaeseok Park,December 2026,s = 6.71086+ | Found by Jaeseok Park | in December 2026.
+37,6.80779,s = 6.80779+,Yanis Gomes,October 2026,s = 6.80779+ | Found by Yanis Gomes | in October 2026.
+38,6.89884,s = 6.89884+,Yanis Gomes,December 2026,s = 6.89884+ | Found by Yanis Gomes | in December 2026.
+39,6.97443,s = 6.97443+,Jaeseok Park,December 2026,s = 6.97443+ | Found by Jaeseok Park | in December 2026.
+40,7.05970,s = 7.05970+,Jaeseok Park,December 2026,s = 7.05970+ | Found by Jaeseok Park | in December 2026.
+41,7.13939,s = 7.13939+,Jaeseok Park,December 2026,s = 7.13939+ | Found by Jaeseok Park | in December 2026.
+42,7.22623,s = 7.22623+,Jaeseok Park,December 2026,s = 7.22623+ | Found by Jaeseok Park | in December 2026.
+43,7.31679,s = 7.31679+,Jaeseok Park,December 2026,s = 7.31679+ | Found by Jaeseok Park | in December 2026.
+44,7.40116,s = 7.40116+,Yanis Gomes,December 2026,s = 7.40116+ | Found by Yanis Gomes | in December 2026.
+45,7.49056,s = 7.49056+,Jaeseok Park,December 2026,s = 7.49056+ | Found by Jaeseok Park | in December 2026.
+46,7.56859,s = 7.56859+,Jaeseok Park,December 2026,s = 7.56859+ | Found by Jaeseok Park | in December 2026.
+47,7.64307,s = 7.64307+,Jaeseok Park,December 2026,s = 7.64307+ | Found by Jaeseok Park | in December 2026.
+48,7.71703,s = 7.71703+,Jaeseok Park,December 2026,s = 7.71703+ | Found by Jaeseok Park | in December 2026.
+49,7.79095,s = 7.79095+,Jaeseok Park,December 2026,s = 7.79095+ | Found by Jaeseok Park | in December 2026.
+50,7.87759,s = 7.87759+,Jaeseok Park,December 2026,s = 7.87759+ | Found by Jaeseok Park | in December 2026.

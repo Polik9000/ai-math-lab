@@ -1,0 +1,51 @@
+n,value,value_text,author,date,raw
+1,.288,r = √3/6 = .288+,Trivial,,r = √3/6 = .288+ | Trivial.
+2,.433,r = √3/4 = .433+,Erich Friedman,1997,r = √3/4 = .433+ | Found by Erich Friedman | in 1997.
+3,.521,r = (38√3 – 9) / 109 = .521+,Maurizio Morandi,June 2009,r = (38√3 – 9) / 109 = .521+ | Found by Maurizio Morandi | in June 2009.
+4,.620,r = (9√3 – 2√22) / 10 = .620+,Trevor Green,July 1999,r = (9√3 – 2√22) / 10 = .620+ | Found by Trevor Green | in July 1999.
+5,.724,r = (79√3 – 3√79) / 152 = .724+,Maurizio Morandi,June 2009,r = (79√3 – 3√79) / 152 = .724+ | Found by Maurizio Morandi | in June 2009.
+6,.866,r = √3/2 = .866+,Trivial,,r = √3/2 = .866+ | Trivial.
+7,.892,r = .892+,Maurizio Morandi,July 2009,r = .892+ | Found by Maurizio Morandi | in July 2009.
+8,.969,r = (453√3 – 3√347) / 752 = .969+,Maurizio Morandi,June 2009,r = (453√3 – 3√347) / 752 = .969+ | Found by Maurizio Morandi | in June 2009.
+9,1.01456,r = 1.01456+,Abdulfayyod Mukhamedov,September 2026,r = 1.01456+ | Found by Abdulfayyod Mukhamedov | in September 2026.
+10,1.088,r = (31√3 – √103) / 40 = 1.088+,David Cantrell,July 2005,r = (31√3 – √103) / 40 = 1.088+ | Found by David Cantrell | in July 2005.
+11,1.14249,r = 1.14249+,Luke Genovese,December 2026,r = 1.14249+ | Found by Luke Genovese | in December 2026.
+12,1.18644,r = 1.18644+,Abdulfayyod Mukhamedov,September 2026,r = 1.18644+ | Found by Abdulfayyod Mukhamedov | in September 2026.
+13,1.254,r = (40√3 – √165) / 45 = 1.254+,Maurizio Morandi,August 2009,r = (40√3 – √165) / 45 = 1.254+ | Found by Maurizio Morandi | in August 2009.
+14,1.290,r = 1.290+,Maurizio Morandi,August 2009,r = 1.290+ | Found by Maurizio Morandi | in August 2009.
+15,1.343,r = 1.343+,Maurizio Morandi,August 2009,r = 1.343+ | Found by Maurizio Morandi | in August 2009.
+16,1.392,r = 1.392+,Maurizio Morandi,August 2009,r = 1.392+ | Found by Maurizio Morandi | in August 2009.
+17,1.434,r = 1.434+,Maurizio Morandi,August 2009,r = 1.434+ | Found by Maurizio Morandi | in August 2009.
+18,1.475,r = 1.475+,Maurizio Morandi,August 2009,r = 1.475+ | Found by Maurizio Morandi | in August 2009.
+19,1.51914,r = 1.51914+,Rodrigo Siboldi,December 2026,r = 1.51914+ | Found by Rodrigo Siboldi | in December 2026.
+20,1.56202,r = 1.56202+,Rodrigo Siboldi,December 2026,r = 1.56202+ | Found by Rodrigo Siboldi | in December 2026.
+21,1.59801,r = 1.59801+,Rodrigo Siboldi,December 2026,r = 1.59801+ | Found by Rodrigo Siboldi | in December 2026.
+22,1.64007,r = 1.64007+,Rodrigo Siboldi,December 2026,r = 1.64007+ | Found by Rodrigo Siboldi | in December 2026.
+23,1.67795,r = 1.67795+,Rodrigo Siboldi,December 2026,r = 1.67795+ | Found by Rodrigo Siboldi | in December 2026.
+24,1.73205,r = √3 = 1.73205+,Trivial,,r = √3 = 1.73205+ | Trivial.
+25,1.75131,r = 1.75131+,Rodrigo Siboldi,December 2026,r = 1.75131+ | Found by Rodrigo Siboldi | in December 2026.
+26,1.79776,r = 1.79776+,Rodrigo Siboldi,December 2026,r = 1.79776+ | Found by Rodrigo Siboldi | in December 2026.
+27,1.82459,r = 1.82459+,Joe Azar-Williams,December 2026,r = 1.82459+ | Found by Joe Azar-Williams | in December 2026.
+28,1.86437,r = 1.86437+,Rodrigo Siboldi,December 2026,r = 1.86437+ | Found by Rodrigo Siboldi | in December 2026.
+29,1.89396,r = 1.89396+,Pranav Sharma,December 2026,r = 1.89396+ | Found by Pranav Sharma | in December 2026.
+30,1.92989,r = 1.92989+,Joe Azar-Williams,December 2026,r = 1.92989+ | Found by Joe Azar-Williams | in December 2026.
+31,1.96421,r = 1.96421+,Pranav Sharma,December 2026,r = 1.96421+ | Found by Pranav Sharma | in December 2026.
+32,2.00093,r = 2.00093+,Joe Azar-Williams,December 2026,r = 2.00093+ | Found by Joe Azar-Williams | in December 2026.
+33,2.03268,r = 2.03268+,Joe Azar-Williams,December 2026,r = 2.03268+ | Found by Joe Azar-Williams | in December 2026.
+34,2.06077,r = 2.06077+,Joe Azar-Williams,December 2026,r = 2.06077+ | Found by Joe Azar-Williams | in December 2026.
+35,2.09370,r = 2.09370+,Rodrigo Siboldi,December 2026,r = 2.09370+ | Found by Rodrigo Siboldi | in December 2026.
+36,2.12326,r = 2.12326+,Pranav Sharma,December 2026,r = 2.12326+ | Found by Pranav Sharma | in December 2026.
+37,2.15968,r = 2.15968+,Joe Azar-Williams,December 2026,r = 2.15968+ | Found by Joe Azar-Williams | in December 2026.
+38,2.18473,r = 2.18473+,Pranav Sharma,December 2026,r = 2.18473+ | Found by Pranav Sharma | in December 2026.
+39,2.21531,r = 2.21531+,Pranav Sharma,December 2026,r = 2.21531+ | Found by Pranav Sharma | in December 2026.
+40,2.24438,r = 2.24438+,Pranav Sharma,December 2026,r = 2.24438+ | Found by Pranav Sharma | in December 2026.
+41,2.27573,r = 2.27573+,Pranav Sharma,December 2026,r = 2.27573+ | Found by Pranav Sharma | in December 2026.
+42,2.30493,r = 2.30493+,Pranav Sharma,December 2026,r = 2.30493+ | Found by Pranav Sharma | in December 2026.
+43,2.33211,r = 2.33211+,Pranav Sharma,December 2026,r = 2.33211+ | Found by Pranav Sharma | in December 2026.
+44,2.35843,r = 2.35843+,Rodrigo Siboldi,December 2026,r = 2.35843+ | Found by Rodrigo Siboldi | in December 2026.
+45,2.38612,r = 2.38612+,Joe Azar-Williams,December 2026,r = 2.38612+ | Found by Joe Azar-Williams | in December 2026.
+46,2.41351,r = 2.41351+,Pranav Sharma,December 2026,r = 2.41351+ | Found by Pranav Sharma | in December 2026.
+47,2.44123,r = 2.44123+,Pranav Sharma,December 2026,r = 2.44123+ | Found by Pranav Sharma | in December 2026.
+48,2.46727,r = 2.46727+,Pranav Sharma,December 2026,r = 2.46727+ | Found by Pranav Sharma | in December 2026.
+49,2.49206,r = 2.49206+,Pranav Sharma,December 2026,r = 2.49206+ | Found by Pranav Sharma | in December 2026.
+50,2.51831,r = 2.51831+,Pranav Sharma,December 2026,r = 2.51831+ | Found by Pranav Sharma | in December 2026.

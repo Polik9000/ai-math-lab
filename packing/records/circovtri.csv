@@ -1,0 +1,51 @@
+n,value,value_text,author,date,raw
+1,1.732,s = √3 = 1.732+,Trivial,,s = √3 = 1.732+ | Trivial.
+2,2,s = 2,Trivial,,s = 2 | Trivial.
+3,3.464,s = 2√3 = 3.464+,Trivial,,s = 2√3 = 3.464+ | Trivial.
+4,3.732,s = 2 + √3 = 3.732+,,,s = 2 + √3 = 3.732+ | Proved by Hans Melissen | in 1997.
+5,4,s = 4,,,s = 4 | Proved by Hans Melissen | in 1997.
+6,5.196,s = 3√3 = 5.196+,,,s = 3√3 = 5.196+ | Proved by Hans Melissen | in 1997.
+7,5.398,s = 5.398+,P. Schuur,1997,s = 5.398+ | Found by P. Schuur | in 1997.
+8,5.649,s = 5.649+,P. Schuur,1997,s = 5.649+ | Found by P. Schuur | in 1997.
+9,6,s = 6,,,s = 6 | Proved by Hans Melissen | in 1997.
+10,6.928,s = 4√3 = 6.928+,Trivial,,s = 4√3 = 6.928+ | Trivial.
+11,7.089,s = 7.089+,Kari J. Nurmela,2000,s = 7.089+ | Found by Kari J. Nurmela | in 2000.
+12,7.282,s = 7.282+,Kari J. Nurmela,2000,s = 7.282+ | Found by Kari J. Nurmela | in 2000.
+13,7.537,s = 7.537+,Kari J. Nurmela,2000,s = 7.537+ | Found by Kari J. Nurmela | in 2000.
+14,7.842,s = 7.842+,Kari J. Nurmela,2000,s = 7.842+ | Found by Kari J. Nurmela | in 2000.
+15,8.660,s = 5√3 = 8.660+,Trivial,,s = 5√3 = 8.660+ | Trivial.
+16,8.79410,s = 8.79410+,Hans Melissen,2000,s = 8.79410+ | Found by Hans Melissen | in 2000.
+17,8.97711,s = 8.97711+,Hans Melissen,2000,s = 8.97711+ | Found by Hans Melissen | in 2000.
+18,9.16515,s = 9.16515+,Hans Melissen,2000,s = 9.16515+ | Found by Hans Melissen | in 2000.
+19,9.41852,s = 9.41852+,Kari Nurmela,2000,s = 9.41852+ | Found by Kari Nurmela | in 2000.
+20,9.68736,s = 9.68736+,Kari Nurmela,2000,s = 9.68736+ | Found by Kari Nurmela | in 2000.
+21,10.39230,s = 6√3 = 10.39230+,Trivial,,s = 6√3 = 10.39230+ | Trivial.
+22,10.50671,s = 10.50671+,Kari Nurmela,2000,s = 10.50671+ | Found by Kari Nurmela | in 2000.
+23,10.66390,s = 10.66390+,Kari Nurmela,2000,s = 10.66390+ | Found by Kari Nurmela | in 2000.
+24,10.82788,s = 10.82788+,Kari Nurmela,2000,s = 10.82788+ | Found by Kari Nurmela | in 2000.
+25,11.03530,s = 11.03530+,Kari Nurmela,2000,s = 11.03530+ | Found by Kari Nurmela | in 2000.
+26,11.26342,s = 11.26342+,Kari Nurmela,2000,s = 11.26342+ | Found by Kari Nurmela | in 2000.
+27,11.50862,s = 11.50862+,Kari Nurmela,2000,s = 11.50862+ | Found by Kari Nurmela | in 2000.
+28,12.12435,s = 7√3 = 12.12435+,Trivial,,s = 7√3 = 12.12435+ | Trivial.
+29,12.22421,s = 12.22421+,Kari Nurmela,2000,s = 12.22421+ | Found by Kari Nurmela | in 2000.
+30,12.36356,s = 12.36356+,Kari Nurmela,2000,s = 12.36356+ | Found by Kari Nurmela | in 2000.
+31,12.51607,s 12.51607+,Trivial,,s 12.51607+ | Trivial.
+32,12.68220,s = 12.68220+,Kari Nurmela,2000,s = 12.68220+ | Found by Kari Nurmela | in 2000.
+33,12.88043,s = 12.88043+,Kari Nurmela,2000,s = 12.88043+ | Found by Kari Nurmela | in 2000.
+34,13.09115,s = 13.09115+,Kari Nurmela,2000,s = 13.09115+ | Found by Kari Nurmela | in 2000.
+35,13.30486,s = 13.30486+,Kari Nurmela,2000,s = 13.30486+ | Found by Kari Nurmela | in 2000.
+36,12.88043,s = 8√3 = 12.88043+,Trivial,,s = 8√3 = 12.88043+ | Trivial.
+37,13.94500,s = 13.94500+,Joost de Winter,December 2026,s = 13.94500+ | Found by Joost de Winter | in December 2026.
+38,14.06885,s = 14.06885+,Joost de Winter,December 2026,s = 14.06885+ | Found by Joost de Winter | in December 2026.
+39,14.21171,s = 14.21171+,Joost de Winter,December 2026,s = 14.21171+ | Found by Joost de Winter | in December 2026.
+40,14.35100,s = 14.35100+,Joost de Winter,December 2026,s = 14.35100+ | Found by Joost de Winter | in December 2026.
+41,14.52352,s = 14.52352+,Vladislav Shnaider,December 2026,s = 14.52352+ | Found by Vladislav Shnaider | in December 2026.
+42,14.70689,s = 14.70689+,Vladislav Shnaider,December 2026,s = 14.70689+ | Found by Vladislav Shnaider | in December 2026.
+43,14.89612,s = 14.89612+,Vladislav Shnaider,December 2026,s = 14.89612+ | Found by Vladislav Shnaider | in December 2026.
+44,15.08993,s = 15.08993+,Vladislav Shnaider,December 2026,s = 15.08993+ | Found by Vladislav Shnaider | in December 2026.
+45,15.58845,s = 9√3 = 15.58845+,Trivial,,s = 9√3 = 15.58845+ | Trivial.
+46,15.66807,s = 15.66807+,Vladislav Shnaider,December 2026,s = 15.66807+ | Found by Vladislav Shnaider | in December 2026.
+47,15.77999,s = 15.77999+,Vladislav Shnaider,December 2026,s = 15.77999+ | Found by Vladislav Shnaider | in December 2026.
+48,15.90839,s = 15.90839+,Vladislav Shnaider,December 2026,s = 15.90839+ | Found by Vladislav Shnaider | in December 2026.
+49,16.03939,s = 16.03939+,Vladislav Shnaider,December 2026,s = 16.03939+ | Found by Vladislav Shnaider | in December 2026.
+50,16.18532,s = 16.18532+,Vladislav Shnaider,December 2026,s = 16.18532+ | Found by Vladislav Shnaider | in December 2026.

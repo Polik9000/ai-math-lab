@@ -1,0 +1,20 @@
+n,value,value_text,author,date,raw
+1,1,??PARSE s = 1,Erich Friedman ,April 2026,??PARSE s = 1 | Trivial. || s = (2+√2)/√3 = 1.971+ | Found by Erich Friedman in April 2026. || -4. | s = 2 | Trivial.
+2,1,??PARSE s = 1,Erich Friedman ,April 2026,??PARSE s = 1 | Trivial. || s = (2+√2)/√3 = 1.971+ | Found by Erich Friedman in April 2026. || -4. | s = 2 | Trivial.
+5,2.5,??PARSE s = 5/2 = 2.5,Erich Friedman ,April 2026,??PARSE s = 5/2 = 2.5 | Trivial. || s = 2.916+ | Found by Erich Friedman in April 2026. || -9. | s = 3 | Trivial.
+6,2.5,??PARSE s = 5/2 = 2.5,Erich Friedman ,April 2026,??PARSE s = 5/2 = 2.5 | Trivial. || s = 2.916+ | Found by Erich Friedman in April 2026. || -9. | s = 3 | Trivial.
+10,3.5,s = 7/2 = 3.5,Trivial,,s = 7/2 = 3.5 | Trivial.
+11,3.801,s = (5+√41)/3 = 3.801+,Maurizio Morandi ,April 2026,s = (5+√41)/3 = 3.801+ | Found by Maurizio Morandi in April 2026.
+12,3.914,s = 5/2+√2 = 3.914+,Maurizio Morandi ,April 2026,s = 5/2+√2 = 3.914+ | Found by Maurizio Morandi in April 2026.
+19,16,??PARSE -16.,Maurizio Morandi ,June 2026,??PARSE -16. | s = 4 | Trivial. || -18. | s = 9/2 = 4.5 | Trivial. || s = 3(5+√2)/4 = 4.81066+ | Found by Maurizio Morandi in June 2026.
+20,4.91421,??PARSE s = 4.91421+,Joshua Wolk in September 2026. || -25. s = 5 Trivial. || s = 5.47140+ Found by Joshua Wolk ,September 2026,??PARSE s = 4.91421+ | Found by Joshua Wolk in September 2026. || -25. | s = 5 | Trivial. || s = 5.47140+ | Found by Joshua Wolk in September 2026.
+26,4.91421,??PARSE s = 4.91421+,Joshua Wolk in September 2026. || -25. s = 5 Trivial. || s = 5.47140+ Found by Joshua Wolk ,September 2026,??PARSE s = 4.91421+ | Found by Joshua Wolk in September 2026. || -25. | s = 5 | Trivial. || s = 5.47140+ | Found by Joshua Wolk in September 2026.
+27,5.5,s = 11/2 = 5.5,Trivial,,s = 11/2 = 5.5 | Trivial.
+28,5.74196,s = 5.74196+,Yanis Gomes ,December 2026,s = 5.74196+ | Found by Yanis Gomes in December 2026.
+29,5.82225,s = 5.82225+,Yanis Gomes ,December 2026,s = 5.82225+ | Found by Yanis Gomes in December 2026.
+30,5.90483,??PARSE s = 5.90483+,Yanis Gomes; Joshua Wolk ,September 2026,??PARSE s = 5.90483+ | Found by Yanis Gomes | in December 2026. || -36. | s = 6 | Trivial. || s = 6.47140+ | Found by Joshua Wolk in September 2026.
+37,5.90483,??PARSE s = 5.90483+,Yanis Gomes; Joshua Wolk ,September 2026,??PARSE s = 5.90483+ | Found by Yanis Gomes | in December 2026. || -36. | s = 6 | Trivial. || s = 6.47140+ | Found by Joshua Wolk in September 2026.
+40,39,??PARSE -39.,Yanis Gomes; Joshua Wolk ,September 2026,??PARSE -39. | s = 13/2 = 6.5 | Trivial. || s = 6.77344+ | Found by Yanis Gomes | in December 2026. || s = 6.84657+ | Found by Joshua Wolk in September 2026.
+41,39,??PARSE -39.,Yanis Gomes; Joshua Wolk ,September 2026,??PARSE -39. | s = 13/2 = 6.5 | Trivial. || s = 6.77344+ | Found by Yanis Gomes | in December 2026. || s = 6.84657+ | Found by Joshua Wolk in September 2026.
+42,6.94270,??PARSE s = 6.94270+,Yanis Gomes; Yanis Gomes,December 2026,??PARSE s = 6.94270+ | Found by Yanis Gomes | in October 2026. || -49. | s = 7 | Trivial. || s = 7.46444+ | Found by Yanis Gomes | in December 2026.
+50,6.94270,??PARSE s = 6.94270+,Yanis Gomes; Yanis Gomes,December 2026,??PARSE s = 6.94270+ | Found by Yanis Gomes | in October 2026. || -49. | s = 7 | Trivial. || s = 7.46444+ | Found by Yanis Gomes | in December 2026.

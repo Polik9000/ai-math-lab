@@ -1,0 +1,50 @@
+n,value,value_text,author,date,raw
+2,4,S = 4,Trivial,,S = 4 | Trivial.
+3,5.19615,S = 3√3 = 5.19615+,Trivial,,S = 3√3 = 5.19615+ | Trivial.
+4,5.65685,S = 4√2 = 5.65685+,Trivial,,S = 4√2 = 5.65685+ | Trivial.
+5,5.87785,S = 5√(10–2√5)/2 = 5.87785+,Trivial,,S = 5√(10–2√5)/2 = 5.87785+ | Trivial.
+6,6.01375,S = 6.01375+,Jonathan Viquerat,November 2026,S = 6.01375+ | Found by Jonathan Viquerat | in November 2026.
+7,7,S = 7,Trivial,,S = 7 | Trivial.
+8,7.07437,S = 1+14sin(π/7) = 7.07437+,Trivial,,S = 1+14sin(π/7) = 7.07437+ | Trivial.
+9,7.12293,S = 1+8√(2–√2) = 7.12293+,Trivial,,S = 1+8√(2–√2) = 7.12293+ | Trivial.
+10,7.28888,S = 7.28888+,Jonathan Viquerat,November 2026,S = 7.28888+ | Found by Jonathan Viquerat | in November 2026.
+11,7.61134,S = 7.61134+,Jonathan Viquerat,November 2026,S = 7.61134+ | Found by Jonathan Viquerat | in November 2026.
+12,7.98789,S = 7.98789+,Jonathan Viquerat,November 2026,S = 7.98789+ | Found by Jonathan Viquerat | in November 2026.
+13,8.13487,S = 8.13487+,Jonathan Viquerat,November 2026,S = 8.13487+ | Found by Jonathan Viquerat | in November 2026.
+14,8.47098,S = 8.47098+,Jonathan Viquerat,November 2026,S = 8.47098+ | Found by Jonathan Viquerat | in November 2026.
+15,8.62448,S = 8.62448+,Jonathan Viquerat,November 2026,S = 8.62448+ | Found by Jonathan Viquerat | in November 2026.
+16,8.88252,S = 8.88252+,Jonathan Viquerat,November 2026,S = 8.88252+ | Trivial. | Found by Jonathan Viquerat | in November 2026.
+17,9.05040,S = 9.05040+,Yanis Gomes,November 2026,S = 9.05040+ | Found by Yanis Gomes | in November 2026.
+18,9.44550,S = 9.44550+,Jonathan Viquerat,November 2026,S = 9.44550+ | Found by Jonathan Viquerat | in November 2026.
+19,9.83512,S = 19√(2–√3) = 9.83512+,Jonathan Viquerat,November 2026,S = 19√(2–√3) = 9.83512+ | Found by Jonathan Viquerat | in November 2026.
+20,9.77420,S = 9.77420+,Jonathan Viquerat,November 2026,S = 9.77420+ | Found by Jonathan Viquerat | in November 2026.
+21,9.99936,S = 9.99936+,Jonathan Viquerat,November 2026,S = 9.99936+ | Found by Jonathan Viquerat | in November 2026.
+22,10.13114,S = 10.13114+,Jonathan Viquerat,November 2026,S = 10.13114+ | Found by Jonathan Viquerat | in November 2026.
+23,10.26502,S = 10.26502+,Jonathan Viquerat,November 2026,S = 10.26502+ | Found by Jonathan Viquerat | in November 2026.
+24,10.44539,S = 10.44539+,Jonathan Viquerat,November 2026,S = 10.44539+ | Found by Jonathan Viquerat | in November 2026.
+25,10.65003,S = 10.65003,Jonathan Viquerat,November 2026,S = 10.65003 | Found by Jonathan Viquerat | in November 2026.
+26,10.88353,S = 10.88353+,Jonathan Viquerat,November 2026,S = 10.88353+ | Found by Jonathan Viquerat | in November 2026.
+27,11.06731,S = 11.06731+,Jonathan Viquerat,November 2026,S = 11.06731+ | Found by Jonathan Viquerat | in November 2026.
+28,11.19802,S = 11.19802+,Jonathan Viquerat,November 2026,S = 11.19802+ | Found by Jonathan Viquerat | in November 2026.
+29,11.38999,S = 11.38999+,Yanis Gomes,November 2026,S = 11.38999+ | Found by Yanis Gomes | in November 2026.
+30,11.59212,S = 11.59212+,Jonathan Viquerat,November 2026,S = 11.59212+ | Found by Jonathan Viquerat | in November 2026.
+31,11.71689,S = 31/√7 ≈ 11.71689+,Yanis Gomes,November 2026,S = 31/√7 ≈ 11.71689+ | Found by Yanis Gomes | in November 2026.
+32,11.86627,S = 11.86627+,Jonathan Viquerat,November 2026,S = 11.86627+ | Found by Jonathan Viquerat | in November 2026.
+33,12.04006,S = 12.04006+,Jonathan Viquerat,November 2026,S = 12.04006+ | Found by Jonathan Viquerat | in November 2026.
+34,12.19139,S = 12.19139+,Jonathan Viquerat,November 2026,S = 12.19139+ | Found by Jonathan Viquerat | in November 2026.
+35,12.39940,S = 12.39940+,Jonathan Viquerat,November 2026,S = 12.39940+ | Found by Jonathan Viquerat | in November 2026.
+36,12.61758,S = 12.61758+,Jonathan Viquerat,November 2026,S = 12.61758+ | Found by Jonathan Viquerat | in November 2026.
+37,12.84996,S = 74sin(π/18) = 12.84996+,Jonathan Viquerat,November 2026,S = 74sin(π/18) = 12.84996+ | Found by Jonathan Viquerat | in November 2026.
+38,12.83321,S = 12.83321+,Jonathan Viquerat,November 2026,S = 12.83321+ | Found by Jonathan Viquerat | in November 2026.
+39,12.99998,S = 12.99998+,Jonathan Viquerat,November 2026,S = 12.99998+ | Found by Jonathan Viquerat | in November 2026.
+40,13.15460,S = 13.15460+,Jonathan Viquerat,November 2026,S = 13.15460+ | Found by Jonathan Viquerat | in November 2026.
+41,13.19165,S = 13.19165+,Pau Garcia-Milà,December 2026,S = 13.19165+ | Found by Pau Garcia-Milà | in December 2026.
+42,13.34437,S = 13.34437+,Yanis Gomes,November 2026,S = 13.34437+ | Found by Yanis Gomes | in November 2026.
+43,13.48178,S = 13.48178+,Yanis Gomes,November 2026,S = 13.48178+ | Found by Yanis Gomes | in November 2026.
+44,13.63151,S = 13.63151+,Pau Garcia-Milà,December 2026,S = 13.63151+ | Found by Pau Garcia-Milà | in December 2026.
+45,13.78520,S = 13.78520+,Lam Yik Kit,December 2026,S = 13.78520+ | Found by Lam Yik Kit | in December 2026.
+46,13.93079,S = 13.93079+,Yanis Gomes,November 2026,S = 13.93079+ | Found by Yanis Gomes | in November 2026.
+47,14.06844,S = 14.06844+,Yanis Gomes,November 2026,S = 14.06844+ | Found by Yanis Gomes | in November 2026.
+48,14.20049,S = 14.20049+,Yanis Gomes,November 2026,S = 14.20049+ | Found by Yanis Gomes | in November 2026.
+49,14.32625,S = 14.32625+,Pau Garcia-Milà,December 2026,S = 14.32625+ | Found by Pau Garcia-Milà | in December 2026.
+50,14.47206,S = 14.47206+,Yanis Gomes,November 2026,S = 14.47206+ | Found by Yanis Gomes | in November 2026.

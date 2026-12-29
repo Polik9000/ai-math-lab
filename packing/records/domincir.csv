@@ -1,0 +1,51 @@
+n,value,value_text,author,date,raw
+1,1.11803,r = √5/2 = 1.11803+,Trivial,,r = √5/2 = 1.11803+ | Trivial.
+2,1.41421,r = √2 = 1.41421+,Trivial,,r = √2 = 1.41421+ | Trivial.
+3,1.80277,r = √13/2 = 1.80277+,Trivial,,r = √13/2 = 1.80277+ | Trivial.
+4,1.97949,r = 1.97949+,Jonathan Viquerat,May 2026,r = 1.97949+ | Found by Jonathan Viquerat | in May 2026
+5,2.18039,r = 2.18039+,Jonathan Viquerat,May 2026,r = 2.18039+ | Found by Jonathan Viquerat | in May 2026.
+6,2.23606,r = √5 = 2.23606+,Trivial,,r = √5 = 2.23606+ | Trivial.
+7,2.51459,r = 2.51459+,Jonathan Viquerat,May 2026,r = 2.51459+ | Found by Jonathan Viquerat | in May 2026.
+8,2.65850,r = 2.65850+,Yanis Gomes,October 2026,r = 2.65850+ | Found by Yanis Gomes | in October 2026.
+9,2.76860,r = 2.76860+,Jonathan Viquerat,May 2026,r = 2.76860+ | Found by Jonathan Viquerat | in May 2026.
+10,2.93547,r = 2.93547+,Joshua Wolk,September 2026,r = 2.93547+ | Found by Joshua Wolk | in September 2026.
+11,3.08701,r = 3.08701+,Jonathan Viquerat,August 2026,r = 3.08701+ | Found by Jonathan Viquerat | in August 2026.
+12,3.16227,r = √10 = 3.16227+,Maurizio Morandi,May 2026,r = √10 = 3.16227+ | Found by Maurizio Morandi | in May 2026.
+13,3.27584,r = 3.27584+,Joshua Wolk ,September 2026,r = 3.27584+ | Found by Joshua Wolk in September 2026.
+14,3.37252,r = 3.37252+,Joshua Wolk ,September 2026,r = 3.37252+ | Found by Joshua Wolk in September 2026.
+15,3.48514,r = 3.48514+,Aapo Lipponen,October 2026,r = 3.48514+ | Found by Aapo Lipponen | in October 2026.
+16,3.60481,r = 3.60481+,Yanis Gomes,October 2026,r = 3.60481+ | Found by Yanis Gomes | in October 2026.
+17,3.64005,r = √53/2 = 3.64005+,Maurizio Morandi,May 2026,r = √53/2 = 3.64005+ | Found by Maurizio Morandi | in May 2026.
+18,3.77515,r = 3.77515+,Joshua Wolk,September 2026,r = 3.77515+ | Found by Joshua Wolk | in September 2026.
+19,3.85676,r = 3.85676+,Yanis Gomes,October 2026,r = 3.85676+ | Found by Yanis Gomes | in October 2026.
+20,3.96659,r = 3.96659+,Yanis Gomes,December 2026,r = 3.96659+ | Found by Yanis Gomes | in December 2026.
+21,4.07666,r = 4.07666+,Joshua Wolk,September 2026,r = 4.07666+ | Found by Joshua Wolk | in September 2026.
+22,4.12309,r = 4.12309+,Yanis Gomes,December 2026,r = 4.12309+ | Found by Yanis Gomes | in December 2026.
+23,4.19533,r = 4.19533+,Yanis Gomes,October 2026,r = 4.19533+ | Found by Yanis Gomes | in October 2026.
+24,4.27200,r = 4.27200+,Jonathan Viquerat,August 2026,r = 4.27200+ | Found by Jonathan Viquerat | in August 2026.
+25,4.39141,r = 4.39141+,Yanis Gomes,December 2026,r = 4.39141+ | Found by Yanis Gomes | in December 2026.
+26,4.47213,r = 4.47213+,Joshua Wolk,September 2026,r = 4.47213+ | Found by Joshua Wolk | in September 2026.
+27,4.57413,r = 4.57413+,Yanis Gomes,December 2026,r = 4.57413+ | Found by Yanis Gomes | in December 2026.
+28,4.62143,r = 4.62143+,Yanis Gomes,December 2026,r = 4.62143+ | Found by Yanis Gomes | in December 2026.
+29,4.69457,r = 4.69457+,Joshua Wolk,September 2026,r = 4.69457+ | Found by Joshua Wolk | in September 2026.
+30,4.76245,r = 4.76245+,Yanis Gomes,December 2026,r = 4.76245+ | Found by Yanis Gomes | in December 2026.
+31,4.82244,r = 4.82244+,Joshua Wolk,September 2026,r = 4.82244+ | Found by Joshua Wolk | in September 2026.
+32,4.91997,r = 4.91997+,Yanis Gomes,December 2026,r = 4.91997+ | Found by Yanis Gomes | in December 2026.
+33,5.00942,r = 5.00942+,Jonathan Gunawan,December 2026,r = 5.00942+ | Found by Jonathan Gunawan | in December 2026.
+34,5.06357,r = 5.06357+,Joshua Wolk,September 2026,r = 5.06357+ | Found by Joshua Wolk | in September 2026.
+35,5.12767,r = 5.12767+,Yanis Gomes,December 2026,r = 5.12767+ | Found by Yanis Gomes | in December 2026.
+36,5.17234,r = 5.17234+,Joost de Winter,October 2026,r = 5.17234+ | Found by Joost de Winter | in October 2026.
+37,5.24540,r = 5.24540+,Yanis Gomes,December 2026,r = 5.24540+ | Found by Yanis Gomes | in December 2026.
+38,5.31364,r = 5.31364+,Yanis Gomes,December 2026,r = 5.31364+ | Found by Yanis Gomes | in December 2026.
+39,5.38516,r = √29 = 5.38516+,Yanis Gomes,October 2026,r = √29 = 5.38516+ | Found by Yanis Gomes | in October 2026.
+40,5.45731,r = 5.45731+,Yanis Gomes,December 2026,r = 5.45731+ | Found by Yanis Gomes | in December 2026.
+41,5.53515,r = 5.53515+,Jonathan Gunawan,December 2026,r = 5.53515+ | Found by Jonathan Gunawan | in December 2026.
+42,5.58830,r = 5.58830+,Joshua Wolk,September 2026,r = 5.58830+ | Found by Joshua Wolk | in September 2026.
+43,5.63788,r = 5.63788+,Yanis Gomes,October 2026,r = 5.63788+ | Found by Yanis Gomes | in October 2026.
+44,5.68986,r = 5.68986+,Jonathan Gunawan,December 2026,r = 5.68986+ | Found by Jonathan Gunawan | in December 2026.
+45,5.73260,r = 5.73260+,Yanis Gomes,December 2026,r = 5.73260+ | Found by Yanis Gomes | in December 2026.
+46,5.77800,r = 5.77800+,Yanis Gomes,December 2026,r = 5.77800+ | Found by Yanis Gomes | in December 2026.
+47,5.85517,r = 5.85517+,Yanis Gomes,December 2026,r = 5.85517+ | Found by Yanis Gomes | in December 2026.
+48,5.93924,r = 5.93924+,Jonathan Gunawan,December 2026,r = 5.93924+ | Found by Jonathan Gunawan | in December 2026.
+49,6.02271,r = 6.02271+,Jonathan Gunawan,December 2026,r = 6.02271+ | Found by Jonathan Gunawan | in December 2026.
+50,6.06466,r = 6.06466+,Jaeseok Park,December 2026,r = 6.06466+ | Found by Jaeseok Park | in December 2026.

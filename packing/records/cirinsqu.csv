@@ -1,0 +1,25 @@
+n,value,value_text,author,date,raw
+1,2,s = 2,Trivial,,s = 2 | Trivial.
+2,3.414,s = 2 + √2 = 3.414+,Trivial,,s = 2 + √2 = 3.414+ | Trivial.
+3,3.931,s = 2 + 1/√2 + √6/2 = 3.931+,Trivial,,s = 2 + 1/√2 + √6/2 = 3.931+ | Trivial.
+4,4,s = 4,Trivial,,s = 4 | Trivial.
+5,4.828,s = 2 + 2√2 = 4.828+,Trivial,,s = 2 + 2√2 = 4.828+ | Trivial.
+6,5.328,s = 2 + 12/√13 = 5.328+,,,s = 2 + 12/√13 = 5.328+ | Proved by Graham in 1963.
+7,5.732,s = 4 + √3 = 5.732+,,,s = 4 + √3 = 5.732+ | Proved by Schaer in 1964.
+8,5.863,s = 2 + √2 + √6 = 5.863+,,,s = 2 + √2 + √6 = 5.863+ | Proved by Schaer/Meir in 1964.
+9,6,s = 6,,,s = 6 | Proved by Schaer in 1964.
+10,6.747,s = 6.747+,,,s = 6.747+ | Proved by De Groot in 1990.
+11,7.022,s = 7.022+,,,s = 7.022+ | Proved by Peikert in 1991.
+12,7.144,s = 2 + 15√(2/17) = 7.144+,,,s = 2 + 15√(2/17) = 7.144+ | Proved by Peikert in 1991.
+13,7.463,s = 7.463+,,,s = 7.463+ | Proved by Peikert in 1991.
+14,7.732,s = 6 + √3 = 7.732+,,,s = 6 + √3 = 7.732+ | Proved by Wengerodt in 1987.
+15,7.863,s = 4 + √2 + √6 = 7.863+,,,s = 4 + √2 + √6 = 7.863+ | Proved by Peikert in 1991.
+16,8,s = 8,,,s = 8 | Proved by Wengerodt in 1983.
+17,8.532,s = 8.532+,,,s = 8.532+ | Proved by Peikert in 1991.
+18,8.656,s = 2 + 24/√13 = 8.656+,,,s = 2 + 24/√13 = 8.656+ | Proved by Peikert in 1991.
+19,8.907,s = 8.907+,,,s = 8.907+ | Proved by Peikert in 1991.
+20,8.978,s = 130/17 + 16/17√2 = 8.978+,,,s = 130/17 + 16/17√2 = 8.978+ | Proved by Peikert in 1991.
+21,9.358,s = 9.358+,,,s = 9.358+ | Proved by Nurmela and Östergård in 1999.
+22,9.463,s = 9.463+,,,s = 9.463+ | Proved by Nurmela and Östergård in 1999.
+23,9.727,s = 2 + 2√2 + 2√6 = 9.727+,,,s = 2 + 2√2 + 2√6 = 9.727+ | Proved by Nurmela and Östergård in 1999.
+24,9.863,s = 6 + √2 + √6 = 9.863+,,,s = 6 + √2 + √6 = 9.863+ | Proved by Nurmela and Östergård in 1999.

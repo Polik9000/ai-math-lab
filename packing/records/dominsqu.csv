@@ -1,0 +1,17 @@
+n,value,value_text,author,date,raw
+5,2,??PARSE s = 2,Jonathan Viquerat,May 2026,??PARSE s = 2 | Trivial. || s = 3 | Trivial. || s = 2 + 5√2/4 = 3.76776+ | Found by Jonathan Viquerat | in May 2026.
+9,4,??PARSE s = 4,Aapo Lipponen,July 2026,??PARSE s = 4 | Trivial. || s = 4.86784+ | Found by Aapo Lipponen | in July 2026. || s = 5 | Trivial.
+13,5.70710,??PARSE s = 5 + 1/√2 = 5.70710+,Jonathan Viquerat; Maurizio Morandi,June 2026,??PARSE s = 5 + 1/√2 = 5.70710+ | Found by Jonathan Viquerat | in May 2026. || s = 3 + 2√2 = 5.82842+ | Found by Maurizio Morandi | in June 2026. || s = 6 | Trivial.
+14,5.70710,??PARSE s = 5 + 1/√2 = 5.70710+,Jonathan Viquerat; Maurizio Morandi,June 2026,??PARSE s = 5 + 1/√2 = 5.70710+ | Found by Jonathan Viquerat | in May 2026. || s = 3 + 2√2 = 5.82842+ | Found by Maurizio Morandi | in June 2026. || s = 6 | Trivial.
+19,6.71428,??PARSE s = 47/7 = 6.71428+,Maurizio Morandi; Joshua Wolk,September 2026,??PARSE s = 47/7 = 6.71428+ | Found by Maurizio Morandi | in June 2026. || s = (9 + √23)/2 = 6.89791+ | Found by Joshua Wolk | in September 2026. || s = 7 | Trivial.
+20,6.71428,??PARSE s = 47/7 = 6.71428+,Maurizio Morandi; Joshua Wolk,September 2026,??PARSE s = 47/7 = 6.71428+ | Found by Maurizio Morandi | in June 2026. || s = (9 + √23)/2 = 6.89791+ | Found by Joshua Wolk | in September 2026. || s = 7 | Trivial.
+25,7.64575,s = 5 + √7 = 7.64575+,Joshua Wolk,September 2026,s = 5 + √7 = 7.64575+ | Found by Joshua Wolk | in September 2026.
+26,7.78498,s = 7.78498+,Yanis Gomes,December 2026,s = 7.78498+ | Found by Yanis Gomes | in December 2026.
+27,7.92735,s = 7.92735+,Yanis Gomes,December 2026,s = 7.92735+ | Found by Yanis Gomes | in December 2026.
+33,8,??PARSE s = 8,Joshua Wolk; Grigory Merzon,October 2026,??PARSE s = 8 | Trivial. || s = 8 + 1/√2 = 8.70710+ | Found by Joshua Wolk | in September 2026. || s = (15 + √7)/2 = 8.82287+ | Found by Grigory Merzon | in October 2026.
+34,8,??PARSE s = 8,Joshua Wolk; Grigory Merzon,October 2026,??PARSE s = 8 | Trivial. || s = 8 + 1/√2 = 8.70710+ | Found by Joshua Wolk | in September 2026. || s = (15 + √7)/2 = 8.82287+ | Found by Grigory Merzon | in October 2026.
+35,8.95027,??PARSE s = 8.95027+,Grigory Merzon; Joshua Wolk,September 2026,??PARSE s = 8.95027+ | Found by Grigory Merzon | in October 2026. || s = 9 | Trivial. || s = 3(5+√2)/2 = 9.62132+ | Found by Joshua Wolk | in September 2026.
+41,8.95027,??PARSE s = 8.95027+,Grigory Merzon; Joshua Wolk,September 2026,??PARSE s = 8.95027+ | Found by Grigory Merzon | in October 2026. || s = 9 | Trivial. || s = 3(5+√2)/2 = 9.62132+ | Found by Joshua Wolk | in September 2026.
+42,9.70710,s = 9 + 1/√2 = 9.70710+,Grigory Merzon,October 2026,s = 9 + 1/√2 = 9.70710+ | Found by Grigory Merzon | in October 2026.
+43,71,s = 650/71–23√6/71+√(4076+2902√6)/71,Yanis Gomes,December 2026,s = 650/71–23√6/71+√(4076+2902√6)/71 | s = 9.85095+ | Found by Yanis Gomes | in December 2026.
+44,9.96212,s = 9.96212+,Grigory Merzon,October 2026,s = 9.96212+ | Found by Grigory Merzon | in October 2026.

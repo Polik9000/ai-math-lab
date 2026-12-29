@@ -1,0 +1,42 @@
+n,value,value_text,author,date,raw
+1,3,s = 3,Trivial,,s = 3 | Trivial.
+2,4.242,s = 3√2 = 4.242+,Trivial,,s = 3√2 = 4.242+ | Trivial.
+3,5,s = 5,Trivial,,s = 5 | Trivial.
+4,5.656,??PARSE s = 4√2 = 5.656+,Maurizio Morandi; Maurizio Morandi,July 2012,??PARSE s = 4√2 = 5.656+ | Found by Maurizio Morandi | in July 2012 || s = 2 + 3√2 = 6.242+ | Found by Maurizio Morandi | in July 2012. || s = 7 | Trivial.
+5,5.656,??PARSE s = 4√2 = 5.656+,Maurizio Morandi; Maurizio Morandi,July 2012,??PARSE s = 4√2 = 5.656+ | Found by Maurizio Morandi | in July 2012 || s = 2 + 3√2 = 6.242+ | Found by Maurizio Morandi | in July 2012. || s = 7 | Trivial.
+8,7.778,s = 11/√2 = 7.778+,Trivial,,s = 11/√2 = 7.778+ | Trivial.
+9,8,s = 8,Trivial,,s = 8 | Trivial.
+10,8.485,s = 6√2 = 8.485+,Trivial,,s = 6√2 = 8.485+ | Trivial.
+13,9,??PARSE s = 9,Joshua Wolk,September 2026,??PARSE s = 9 | Trivial. || s = 4(1 + √2) = 9.65685+ | Found by Joshua Wolk | in September 2026. || s = 7√2 = 9.899+ | Trivial.
+14,9,??PARSE s = 9,Joshua Wolk,September 2026,??PARSE s = 9 | Trivial. || s = 4(1 + √2) = 9.65685+ | Found by Joshua Wolk | in September 2026. || s = 7√2 = 9.899+ | Trivial.
+15,10,s = 10,Trivial,,s = 10 | Trivial.
+16,10.606,s = 15/√2 = 10.606+,Trivial,,s = 15/√2 = 10.606+ | Trivial.
+17,10.828,s = 8 + 2√2 = 10.828+,Maurizio Morandi,January 2025,s = 8 + 2√2 = 10.828+ | Found by Maurizio Morandi | in January 2025.
+18,11,s = 11,Trivial,,s = 11 | Trivial.
+19,11.313,s = 8√2 = 11.313+,Maurizio Morandi,January 2025,s = 8√2 = 11.313+ | Found by Maurizio Morandi | in January 2025.
+20,11.778,s = 4 + 11/√2 = 11.778+,Maurizio Morandi,January 2025,s = 4 + 11/√2 = 11.778+ | Found by Maurizio Morandi | in January 2025.
+23,12,??PARSE s = 12,Yanis Gomes,December 2026,??PARSE s = 12 | Trivial. || s = 9 + 5√2/2 = 12.53553+ | Found by Yanis Gomes | in December 2026. || s = 9√2 = 12.72792+ | Trivial.
+24,12,??PARSE s = 12,Yanis Gomes,December 2026,??PARSE s = 12 | Trivial. || s = 9 + 5√2/2 = 12.53553+ | Found by Yanis Gomes | in December 2026. || s = 9√2 = 12.72792+ | Trivial.
+25,12.82842,s = 10 + 2√2 = 12.82842+,Maurizio Morandi,October 2026,s = 10 + 2√2 = 12.82842+ | Found by Maurizio Morandi | in October 2026.
+26,13,s = 13,Trivial,,s = 13 | Trivial.
+27,13.43503,s = 19/√2 = 13.43503+,Trivial,,s = 19/√2 = 13.43503+ | Trivial.
+28,13.69238,s = 9/2 + 13/√2 = 13.69238+,Yanis Gomes,December 2026,s = 9/2 + 13/√2 = 13.69238+ | Found by Yanis Gomes | in December 2026.
+29,13.94974,s = 9 + 7/√2 = 13.94974+,Yanis Gomes,December 2026,s = 9 + 7/√2 = 13.94974+ | Found by Yanis Gomes | in December 2026.
+30,14,s = 14,Trivial,,s = 14 | Trivial.
+31,14.24264,s = 10 + 3√2 = 14.24264+,Maurizio Morandi,October 2026,s = 10 + 3√2 = 14.24264+ | Found by Maurizio Morandi | in October 2026.
+32,14.60660,s = 4 + 15/√2 = 14.60660+,Yanis Gomes,December 2026,s = 4 + 15/√2 = 14.60660+ | Found by Yanis Gomes | in December 2026.
+33,14.77817,s = 7 + 11/√2 = 14.77817+,Yanis Gomes,December 2026,s = 7 + 11/√2 = 14.77817+ | Found by Yanis Gomes | in December 2026.
+34,14.84924,s = 21/√2 = 14.84924+,Maurizio Morandi,October 2026,s = 21/√2 = 14.84924+ | Found by Maurizio Morandi | in October 2026.
+35,15,s = 15,Trivial,,s = 15 | Trivial.
+36,15.43502,s = 2 + 19/√2 = 15.43502+,Maurizio Morandi,October 2026,s = 2 + 19/√2 = 15.43502+ | Found by Maurizio Morandi | in October 2026.
+37,15.55634,??PARSE s = 11√2 = 15.55634+,Maurizio Morandi; Maurizio Morandi,October 2026,??PARSE s = 11√2 = 15.55634+ | Found by Maurizio Morandi | in October 2026. || s = 13 + 2√2 = 15.82842+ | Found by Maurizio Morandi | in October 2026. || s = 16 | Trivial.
+38,15.55634,??PARSE s = 11√2 = 15.55634+,Maurizio Morandi; Maurizio Morandi,October 2026,??PARSE s = 11√2 = 15.55634+ | Found by Maurizio Morandi | in October 2026. || s = 13 + 2√2 = 15.82842+ | Found by Maurizio Morandi | in October 2026. || s = 16 | Trivial.
+41,16.36396,s = 16.36396+,Jaeseok Park,December 2026,s = 16.36396+ | Found by Jaeseok Park | in December 2026.
+42,16.65685,s = 11 + 4√2 = 16.65685+,Maurizio Morandi,October 2026,s = 11 + 4√2 = 16.65685+ | Found by Maurizio Morandi | in October 2026.
+43,16.82842,s = 14 + 2√2 = 16.82842+,Maurizio Morandi,October 2026,s = 14 + 2√2 = 16.82842+ | Found by Maurizio Morandi | in October 2026.
+45,16.97056,??PARSE s = 12√2 = 16.97056+,Maurizio Morandi,October 2026,??PARSE s = 12√2 = 16.97056+ | Trivial. || s = 17 | Trivial. || s = 13 + 3√2 = 17.24264+ | Found by Maurizio Morandi | in October 2026.
+46,16.97056,??PARSE s = 12√2 = 16.97056+,Maurizio Morandi,October 2026,??PARSE s = 12√2 = 16.97056+ | Trivial. || s = 17 | Trivial. || s = 13 + 3√2 = 17.24264+ | Found by Maurizio Morandi | in October 2026.
+47,17.53553,s = 14 + 5/√2 = 17.53553+,Jaeseok Park,December 2026,s = 14 + 5/√2 = 17.53553+ | Found by Jaeseok Park | in December 2026.
+48,17.65685,s = 12 + 4√2 = 17.65685+,Yanis Gomes,December 2026,s = 12 + 4√2 = 17.65685+ | Found by Yanis Gomes | in December 2026.
+49,17.82842,s = 15 + 2√2 = 17.82842+,Maurizio Morandi,October 2026,s = 15 + 2√2 = 17.82842+ | Found by Maurizio Morandi | in October 2026.
+50,18,s = 18,Trivial,,s = 18 | Trivial.

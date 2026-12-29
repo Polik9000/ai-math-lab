@@ -1,0 +1,45 @@
+n,value,value_text,author,date,raw
+1,1.08239,s = 2/√(2+√2) = 1.08239+,Trivial,,s = 2/√(2+√2) = 1.08239+ | Trivial.
+2,1.43690,s = √(5–√2–√(8√2–9)) = 1.43690+,Jonathan Viquerat,May 2026,s = √(5–√2–√(8√2–9)) = 1.43690+ | Found by Jonathan Viquerat | in May 2026.
+3,1.71572,s = 10(3–2√2) = 1.71572+,Aapo Lipponen,July 2026,s = 10(3–2√2) = 1.71572+ | Found by Aapo Lipponen | in July 2026.
+4,1.75735,s = 3(2–√2) = 1.75735+,Aapo Lipponen,July 2026,s = 3(2–√2) = 1.75735+ | Found by Aapo Lipponen | in July 2026
+5,2.07106,s = 5/(1+√2) = 2.07106+,Jonathan Viquerat,May 2026,s = 5/(1+√2) = 2.07106+ | Found by Jonathan Viquerat | in May 2026
+6,2.23044,s = 13(3–2√2) = 2.23044+,Jonathan Viquerat,May 2026,s = 13(3–2√2) = 2.23044+ | Found by Jonathan Viquerat | in May 2026.
+7,2.34314,s = 4(2–√2) = 2.34314+,Maurizio Morandi,May 2026,s = 4(2–√2) = 2.34314+ | Found by Maurizio Morandi | in May 2026.
+8,2.48528,s = 6(√2–1) = 2.48528+,Maurizio Morandi,May 2026,s = 6(√2–1) = 2.48528+ | Found by Maurizio Morandi | in May 2026.
+9,2.65930,s = 2.65930+,Joshua Wolk,September 2026,s = 2.65930+ | Found by Joshua Wolk | in September 2026.
+10,2.73879,s = 2(11–√2)/7 = 2.73879+,Maurizio Morandi,May 2026,s = 2(11–√2)/7 = 2.73879+ | Found by Maurizio Morandi | in May 2026.
+11,2.89906,s = 2.89906+,Yanis Gomes,December 2026,s = 2.89906+ | Found by Yanis Gomes | in December 2026.
+12,2.92893,s = 5(2–√2) = 2.92893+,Maurizio Morandi,May 2026,s = 5(2–√2) = 2.92893+ | Found by Maurizio Morandi | in May 2026.
+13,3.13315,s = 3.13315+,Joshua Wolk,September 2026,s = 3.13315+ | Found by Joshua Wolk | in September 2026.
+14,3.26540,s = (37–10√2)/7 = 3.26540+,Yanis Gomes,December 2026,s = (37–10√2)/7 = 3.26540+ | Found by Yanis Gomes | in December 2026.
+15,3.31761,s = 25(8–5√2)/7 = 3.31761+,Maurizio Morandi,May 2026,s = 25(8–5√2)/7 = 3.31761+ | Found by Maurizio Morandi | in May 2026.
+16,3.42934,s = 3.42934+,Joshua Wolk ,September 2026,s = 3.42934+ | Found by Joshua Wolk in September 2026.
+17,3.51471,s = 6(2–√2) = 3.51471+,Maurizio Morandi,May 2026,s = 6(2–√2) = 3.51471+ | Found by Maurizio Morandi | in May 2026.
+18,3.62132,s = 3/2 + 3/√2 = 3.62132+,Yanis Gomes,December 2026,s = 3/2 + 3/√2 = 3.62132+ | Found by Yanis Gomes | in December 2026.
+19,3.72792,s = 9(√2–1) = 3.72792+,Maurizio Morandi,May 2026,s = 9(√2–1) = 3.72792+ | Found by Maurizio Morandi | in May 2026.
+20,3.77460,s = 22(3–2√2) = 3.77460+,Maurizio Morandi,May 2026,s = 22(3–2√2) = 3.77460+ | Found by Maurizio Morandi | in May 2026.
+21,3.85786,s = 18–10√2 = 3.85786+,Maurizio Morandi,September 2026,s = 18–10√2 = 3.85786+ | Found by Maurizio Morandi | in September 2026.
+22,3.95405,??PARSE s = 27(2–√2)/4 = 3.95405+,Maurizio Morandi; Jaeseok Park; Maurizio Morandi,July 2026,??PARSE s = 27(2–√2)/4 = 3.95405+ | Found by Maurizio Morandi | in July 2026. || s = 4.05447+ | Found by Jaeseok Park | in December 2026. || s = 10(√2–1) = 4.14213+ | Found by Maurizio Morandi | in July 2026.
+23,3.95405,??PARSE s = 27(2–√2)/4 = 3.95405+,Maurizio Morandi; Jaeseok Park; Maurizio Morandi,July 2026,??PARSE s = 27(2–√2)/4 = 3.95405+ | Found by Maurizio Morandi | in July 2026. || s = 4.05447+ | Found by Jaeseok Park | in December 2026. || s = 10(√2–1) = 4.14213+ | Found by Maurizio Morandi | in July 2026.
+26,4.28055,s = 4.28055+,Yanis Gomes,December 2026,s = 4.28055+ | Found by Yanis Gomes | in December 2026.
+27,4.37545,s = 4.37545+,Jaeseok Park,December 2026,s = 4.37545+ | Found by Jaeseok Park | in December 2026.
+28,4.46367,s = 4.46367+,Jaeseok Park,December 2026,s = 4.46367+ | Found by Jaeseok Park | in December 2026.
+31,4.55634,??PARSE s = 11(√2–1) = 4.55634+,Maurizio Morandi; Yanis Gomes; Joshua Wolk,September 2026,??PARSE s = 11(√2–1) = 4.55634+ | Found by Maurizio Morandi | in September 2026. || s = (593–266√2)/47 = 4.61317+ | Found by Yanis Gomes | in December 2026. || s = 4.68629+ | Found by Joshua Wolk | in September 2026.
+32,4.55634,??PARSE s = 11(√2–1) = 4.55634+,Maurizio Morandi; Yanis Gomes; Joshua Wolk,September 2026,??PARSE s = 11(√2–1) = 4.55634+ | Found by Maurizio Morandi | in September 2026. || s = (593–266√2)/47 = 4.61317+ | Found by Yanis Gomes | in December 2026. || s = 4.68629+ | Found by Joshua Wolk | in September 2026.
+33,4.81102,s = 4.81102+,Jaeseok Park,December 2026,s = 4.81102+ | Found by Jaeseok Park | in December 2026.
+34,4.90846,s = 4.90846+,Jaeseok Park,December 2026,s = 4.90846+ | Found by Jaeseok Park | in December 2026.
+35,4.97056,s = 4.97056+,Joshua Wolk,September 2026,s = 4.97056+ | Found by Joshua Wolk | in September 2026.
+36,4.97561,s = 4.97561+,Joshua Wolk,September 2026,s = 4.97561+ | Found by Joshua Wolk | in September 2026.
+37,4.97918,s = 17–17√2/2 = 4.97918+,Yanis Gomes,October 2026,s = 17–17√2/2 = 4.97918+ | Found by Yanis Gomes | in October 2026.
+38,5.12563,s = (70–35√2)/4 = 5.12563+,Jaeseok Park,December 2026,s = (70–35√2)/4 = 5.12563+ | Found by Jaeseok Park | in December 2026.
+39,5.21176,s = 5.21176+,Jaeseok Park,December 2026,s = 5.21176+ | Found by Jaeseok Park | in December 2026.
+40,5.27207,s = 9(2–√2) = 5.27207+,Maurizio Morandi,October 2026,s = 9(2–√2) = 5.27207+ | Found by Maurizio Morandi | in October 2026.
+41,5.34543,s = 5.34543+,Jaeseok Park,December 2026,s = 5.34543+ | Found by Jaeseok Park | in December 2026.
+44,5.38477,??PARSE s = 13(√2–1) = 5.38477+,Maurizio Morandi; Yanis Gomes; Jaeseok Park,December 2026,??PARSE s = 13(√2–1) = 5.38477+ | Found by Maurizio Morandi | in October 2026. || s = 96–64√2 = 5.49033+ | Found by Yanis Gomes | in December 2026. || s = 5.54690+ | Found by Jaeseok Park | in December 2026.
+45,5.38477,??PARSE s = 13(√2–1) = 5.38477+,Maurizio Morandi; Yanis Gomes; Jaeseok Park,December 2026,??PARSE s = 13(√2–1) = 5.38477+ | Found by Maurizio Morandi | in October 2026. || s = 96–64√2 = 5.49033+ | Found by Yanis Gomes | in December 2026. || s = 5.54690+ | Found by Jaeseok Park | in December 2026.
+46,5.62820,s = (244–81√2)/23 = 5.62820+,Jaeseok Park,December 2026,s = (244–81√2)/23 = 5.62820+ | Found by Jaeseok Park | in December 2026.
+47,5.67766,s = (25√2–24)/2 = 5.67766+,Jaeseok Park,December 2026,s = (25√2–24)/2 = 5.67766+ | Found by Jaeseok Park | in December 2026.
+48,5.76345,s = (23√2–21)/2 = 5.76345+,Jaeseok Park,December 2026,s = (23√2–21)/2 = 5.76345+ | Found by Jaeseok Park | in December 2026.
+49,5.79898,s = 14√2–14 = 5.79898+,Yanis Gomes,December 2026,s = 14√2–14 = 5.79898+ | Found by Yanis Gomes | in December 2026.
+50,5.80761,s = (30–13√2)/2 = 5.80761+,Jaeseok Park,December 2026,s = (30–13√2)/2 = 5.80761+ | Found by Jaeseok Park | in December 2026.

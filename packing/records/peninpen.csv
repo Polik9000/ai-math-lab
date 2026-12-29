@@ -1,0 +1,49 @@
+n,value,value_text,author,date,raw
+1,1,s = 1,Trivial,,s = 1 | Trivial.
+2,2,s = 2,,,s = 2 | Proved by Ethan Brewer | in October 2026.
+3,2.23606,s = √5 = 2.23606+,Jonathan Viquerat,April 2026,s = √5 = 2.23606+ | Found by Jonathan Viquerat | in April 2026.
+4,2.44719,??PARSE s = 2.44719+,Jonathan Viquerat; Jonathan Viquerat,April 2026,??PARSE s = 2.44719+ | Found by Jonathan Viquerat | in April 2026. || s = (3+√5)/2 = 2.61803+ | Trivial. || s = 3.07866+ | Found by Jonathan Viquerat | in April 2026.
+7,2.44719,??PARSE s = 2.44719+,Jonathan Viquerat; Jonathan Viquerat,April 2026,??PARSE s = 2.44719+ | Found by Jonathan Viquerat | in April 2026. || s = (3+√5)/2 = 2.61803+ | Trivial. || s = 3.07866+ | Found by Jonathan Viquerat | in April 2026.
+8,3.33514,s = 3.33514+,Jonathan Viquerat,April 2026,s = 3.33514+ | Found by Jonathan Viquerat | in April 2026.
+9,3.44956,s = 3.44956+,Jonathan Viquerat,April 2026,s = 3.44956+ | Found by Jonathan Viquerat | in April 2026.
+10,3.68324,s = 3.68324+,Jonathan Viquerat,April 2026,s = 3.68324+ | Found by Jonathan Viquerat | in April 2026.
+11,3.79704,s = 3.79704+,Jonathan Viquerat,April 2026,s = 3.79704+ | Found by Jonathan Viquerat | in April 2026.
+12,3.96926,s = 3.96926+,Jonathan Viquerat,April 2026,s = 3.96926+ | Found by Jonathan Viquerat | in April 2026.
+13,4.06523,s = 4.06523+,Jonathan Viquerat,April 2026,s = 4.06523+ | Found by Jonathan Viquerat | in April 2026.
+14,4.21111,s = 4.21111+,Grant Mowry,May 2026,s = 4.21111+ | Found by Grant Mowry | in May 2026.
+15,4.23606,s = 2+√5 = 4.23606+,Trivial,,s = 2+√5 = 4.23606+ | Trivial.
+16,4.41636,s = 4.41636+,Jonathan Viquerat,April 2026,s = 4.41636+ | Found by Jonathan Viquerat | in April 2026.
+17,4.65535,s = 4.65535+,Yanis Gomes,October 2026,s = 4.65535+ | Found by Yanis Gomes | in October 2026.
+18,4.77541,s = 4.77541+,Jonathan Viquerat,April 2026,s = 4.77541+ | Found by Jonathan Viquerat | in April 2026.
+19,4.95257,s = 4.95257+,Yanis Gomes,October 2026,s = 4.95257+ | Found by Yanis Gomes | in October 2026.
+20,5.03404,s = 5.03404+,Jake Loyd,June 2026,s = 5.03404+ | Found by Jake Loyd | in June 2026.
+21,5.15637,s = 5.15637+,Aapo Lipponen,October 2026,s = 5.15637+ | Found by Aapo Lipponen | in October 2026.
+22,5.26641,s = 5.26641+,Yanis Gomes,October 2026,s = 5.26641+ | Found by Yanis Gomes | in October 2026.
+23,5.34696,s = 5.34696+,Jake Loyd,June 2026,s = 5.34696+ | Found by Jake Loyd | in June 2026.
+24,5.49109,s = 5.49109+,Jake Loyd,June 2026,s = 5.49109+ | Found by Jake Loyd | in June 2026.
+25,5.58097,s = 5.58097+,Joshua Wolk,September 2026,s = 5.58097+ | Found by Joshua Wolk | in September 2026.
+26,5.67202,s = 5.67202+,Yanis Gomes,October 2026,s = 5.67202+ | Found by Yanis Gomes | in October 2026.
+27,5.75526,s = 5.75526+,Joshua Wolk,September 2026,s = 5.75526+ | Found by Joshua Wolk | in September 2026.
+28,5.84281,s = 5.84281+,Joshua Wolk,September 2026,s = 5.84281+ | Found by Joshua Wolk | in September 2026.
+29,5.91809,s = 5.91809+,Joshua Wolk,September 2026,s = 5.91809+ | Found by Joshua Wolk | in September 2026.
+30,6.00248,s = 6.00248+,Joshua Wolk,September 2026,s = 6.00248+ | Found by Joshua Wolk | in September 2026.
+31,6.11203,s = 6.11203+,Joshua Wolk,September 2026,s = 6.11203+ | Found by Joshua Wolk | in September 2026.
+32,6.27628,s = 6.27628+,Joshua Wolk,September 2026,s = 6.27628+ | Found by Joshua Wolk | in September 2026.
+33,6.34643,s = 6.34643+,Yanis Gomes,October 2026,s = 6.34643+ | Found by Yanis Gomes | in October 2026.
+34,6.48316,s = 6.48316+,Joshua Wolk,September 2026,s = 6.48316+ | Found by Joshua Wolk | in September 2026.
+35,6.55251,s = 6.55251+,Joshua Wolk,September 2026,s = 6.55251+ | Found by Joshua Wolk | in September 2026.
+36,6.65266,s = 6.65266+,Yanis Gomes,October 2026,s = 6.65266+ | Found by Yanis Gomes | in October 2026.
+37,6.73539,s = 6.73539+,Beppe Björkland,October 2026,s = 6.73539+ | Found by Beppe Björkland | in October 2026.
+38,6.81208,s = 6.81208+,Beppe Björkland,October 2026,s = 6.81208+ | Found by Beppe Björkland | in October 2026.
+39,6.89509,s = 6.89509+,Beppe Björkland,December 2026,s = 6.89509+ | Found by Beppe Björkland | in December 2026.
+40,6.98192,s = 6.98192+,Joshua Wolk,September 2026,s = 6.98192+ | Found by Joshua Wolk | in September 2026.
+41,7.07977,s = 7.07977+,Joshua Wolk,September 2026,s = 7.07977+ | Found by Joshua Wolk | in September 2026.
+42,7.14715,s = 7.14715+,Beppe Björkland,October 2026,s = 7.14715+ | Found by Beppe Björkland | in October 2026.
+43,7.22682,s = 7.22682+,Joshua Wolk,September 2026,s = 7.22682+ | Found by Joshua Wolk | in September 2026.
+44,7.30056,s = 7.30056+,Joshua Wolk,September 2026,s = 7.30056+ | Found by Joshua Wolk | in September 2026.
+45,7.36090,s = 7.36090+,Stepan Vostrotin,October 2026,s = 7.36090+ | Found by Stepan Vostrotin | in October 2026.
+46,7.42034,s = 7.42034+,Stepan Vostrotin,December 2026,s = 7.42034+ | Found by Stepan Vostrotin | in December 2026.
+47,7.46700,s = 7.46700+,Joshua Wolk,September 2026,s = 7.46700+ | Found by Joshua Wolk | in September 2026.
+48,7.54702,s = 7.54702+,Joshua Wolk,September 2026,s = 7.54702+ | Found by Joshua Wolk | in September 2026.
+49,7.64420,s = 7.64420+,Joshua Wolk,September 2026,s = 7.64420+ | Found by Joshua Wolk | in September 2026.
+50,7.73051,s = 7.73051+,Stepan Vostrotin,December 2026,s = 7.73051+ | Found by Stepan Vostrotin | in December 2026.

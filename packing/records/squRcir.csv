@@ -1,0 +1,51 @@
+n,value,value_text,author,date,raw
+1,1.414,Σ s = √2 = 1.414+,Trivial,,Σ s = √2 = 1.414+ | Trivial.
+2,1.788,Σ s = 4 / √5 = 1.788+,Trivial,,Σ s = 4 / √5 = 1.788+ | Trivial.
+3,2.331,Σ s = 2.331+,Erich Friedman,June 2011,Σ s = 2.331+ | Found by Erich Friedman | in June 2011.
+4,2.828,Σ s = 2√2 = 2.828+,Erich Friedman,June 2011,Σ s = 2√2 = 2.828+ | Found by Erich Friedman | in June 2011.
+5,3.204,Σ s = 3.204+,Maurizio Morandi,July 2011,Σ s = 3.204+ | Found by Maurizio Morandi | in July 2011.
+6,3.597,Σ s = 3.597+,Maurizio Morandi,July 2011,Σ s = 3.597+ | Found by Maurizio Morandi | in July 2011.
+7,4.021,Σ s = (2√10 + √190) / 5 = 4.021+,Erich Friedman,June 2011,Σ s = (2√10 + √190) / 5 = 4.021+ | Found by Erich Friedman | in June 2011.
+8,4.373,Σ s = (10√2 + 5√10 + √190) / 10 = 4.373+,Erich Friedman,June 2011,Σ s = (10√2 + 5√10 + √190) / 10 = 4.373+ | Found by Erich Friedman | in June 2011.
+9,4.725,Σ s = (10√2 + 3√10) / 5 = 4.725+,Erich Friedman,June 2011,Σ s = (10√2 + 3√10) / 5 = 4.725+ | Found by Erich Friedman | in June 2011.
+10,4.970,Σ s = 4.970+,Erich Friedman,June 2011,Σ s = 4.970+ | Found by Erich Friedman | in June 2011.
+11,5.185,Σ s = 5.185+,Maurizio Morandi,July 2011,Σ s = 5.185+ | Found by Maurizio Morandi | in July 2011.
+12,5.44255,Σ s = 5.44255+,Jonathan Viquerat,June 2026,Σ s = 5.44255+ | Found by Jonathan Viquerat | in June 2026.
+13,5.720,Σ s = 5.720+,Maurizio Morandi,August 2011,Σ s = 5.720+ | Found by Maurizio Morandi | in August 2011.
+14,6.005,Σ s = 6.005+,Erich Friedman,June 2011,Σ s = 6.005+ | Found by Erich Friedman | in June 2011.
+15,6.218,Σ s = 6.218+,Maurizio Morandi,July 2011,Σ s = 6.218+ | Found by Maurizio Morandi | in July 2011.
+16,6.435,Σ s = 6.435+,Maurizio Morandi,July 2011,Σ s = 6.435+ | Found by Maurizio Morandi | in July 2011.
+17,6.61435,Σ s = 6.61435+,Jonathan Viquerat,June 2026,Σ s = 6.61435+ | Found by Jonathan Viquerat | in June 2026.
+18,6.82745,Σ s = 6.82745+,Jonathan Viquerat,June 2026,Σ s = 6.82745+ | Found by Jonathan Viquerat | in June 2026.
+19,7.069,Σ s = 7.069+,David W. Cantrell,July 2011,Σ s = 7.069+ | Found by David W. Cantrell | in July 2011.
+20,7.271,Σ s = 7.271+,Maurizio Morandi,July 2011,Σ s = 7.271+ | Found by Maurizio Morandi | in July 2011.
+21,7.473,Σ s = 7.473+,Maurizio Morandi,July 2011,Σ s = 7.473+ | Found by Maurizio Morandi | in July 2011.
+22,7.66770,Σ s = 7.66770+,Haowei Lin,July 2026,Σ s = 7.66770+ | Found by Haowei Lin | in July 2026.
+23,7.86233,Σ s = 7.86233+,Jonathan Viquerat,June 2026,Σ s = 7.86233+ | Found by Jonathan Viquerat | in June 2026.
+24,8.03235,Σ s = 8.03235+,Haowei Lin,July 2026,Σ s = 8.03235+ | Found by Haowei Lin | in July 2026.
+25,8.20424,Σ s = 8.20424+,Haowei Lin,July 2026,Σ s = 8.20424+ | Found by Haowei Lin | in July 2026.
+26,8.37795,Σ s = 8.37795+,Jonathan Viquerat,October 2026,Σ s = 8.37795+ | Found by Jonathan Viquerat | in October 2026.
+27,8.53680,Σ s = 8.53680+,Pedro Martins,October 2026,Σ s = 8.53680+ | Found by Pedro Martins | in October 2026.
+28,8.70496,Σ s = 8.70496+,Jonathan Viquerat,October 2026,Σ s = 8.70496+ | Found by Jonathan Viquerat | in October 2026.
+29,8.88274,Σ s = 8.88274+,Joost de Winter,September 2026,Σ s = 8.88274+ | Found by Joost de Winter | in September 2026.
+30,9.05382,Σ s = 9.05382+,Jonathan Viquerat,October 2026,Σ s = 9.05382+ | Found by Jonathan Viquerat | in October 2026.
+31,9.20941,Σ s = 9.20941+,Jonathan Viquerat,October 2026,Σ s = 9.20941+ | Found by Jonathan Viquerat | in October 2026.
+32,9.36414,Σ s = 9.36414+,Joost de Winter,October 2026,Σ s = 9.36414+ | Found by Joost de Winter | in October 2026.
+33,9.51022,Σ s = 9.51022+,Sean Harding,November 2026,Σ s = 9.51022+ | Found by Sean Harding | in November 2026.
+34,9.65659,Σ s = 9.65659+,Sean Harding,November 2026,Σ s = 9.65659+ | Found by Sean Harding | in November 2026.
+35,9.80616,Σ s = 9.80616+,Sean Harding,November 2026,Σ s = 9.80616+ | Found by Sean Harding | in November 2026.
+36,9.95627,Σ s = 9.95627+,Joost de Winter,October 2026,Σ s = 9.95627+ | Found by Joost de Winter | in October 2026.
+37,10.10867,Σ s = 10.10867+,Joost de Winter,October 2026,Σ s = 10.10867+ | Found by Joost de Winter | in October 2026.
+38,10.25796,Σ s = 10.25796+,Joost de Winter,October 2026,Σ s = 10.25796+ | Found by Joost de Winter | in October 2026.
+39,10.40462,Σ s = 10.40462+,Joost de Winter,October 2026,Σ s = 10.40462+ | Found by Joost de Winter | in October 2026.
+40,10.55117,Σ s = 10.55117+,Joost de Winter,October 2026,Σ s = 10.55117+ | Found by Joost de Winter | in October 2026.
+41,10.70337,Σ s = 10.70337+,Joost de Winter,October 2026,Σ s = 10.70337+ | Found by Joost de Winter | in October 2026.
+42,10.84206,Σ s = 10.84206+,Joost de Winter,October 2026,Σ s = 10.84206+ | Found by Joost de Winter | in October 2026.
+43,10.98076,Σ s = 10.98076+,Pedro Martins,October 2026,Σ s = 10.98076+ | Found by Pedro Martins | in October 2026.
+44,11.11428,Σ s = 11.11428+,Pedro Martins,October 2026,Σ s = 11.11428+ | Found by Pedro Martins | in October 2026.
+45,11.24625,Σ s = 11.24625+,Pedro Martins,October 2026,Σ s = 11.24625+ | Found by Pedro Martins | in October 2026.
+46,11.37833,Σ s = 11.37833+,Pedro Martins,October 2026,Σ s = 11.37833+ | Found by Pedro Martins | in October 2026.
+47,11.49632,Σ s = 11.49632+,Pedro Martins,October 2026,Σ s = 11.49632+ | Found by Pedro Martins | in October 2026.
+48,11.61753,Σ s = 11.61753+,Joost de Winter,October 2026,Σ s = 11.61753+ | Found by Joost de Winter | in October 2026.
+49,11.74251,Σ s = 11.74251+,Pedro Martins,October 2026,Σ s = 11.74251+ | Found by Pedro Martins | in October 2026.
+50,11.87642,Σ s = 11.87642+,Sean Harding,November 2026,Σ s = 11.87642+ | Found by Sean Harding | in November 2026.

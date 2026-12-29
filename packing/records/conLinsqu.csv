@@ -1,0 +1,51 @@
+n,value,value_text,author,date,raw
+1,2,s = 2,Trivial,,s = 2 | Trivial.
+2,4,s = 4,Trivial,,s = 4 | Trivial.
+3,7,s = 7,Erich Friedman,1998,s = 7 | Found by Erich Friedman | in 1998.
+4,11,s = 11,Erich Friedman,1998,s = 11 | Found by Erich Friedman | in 1998.
+5,14,s = 14,Erich Friedman,1998,s = 14 | Found by Erich Friedman | in 1998.
+6,18,s = 18,Erich Friedman,1998,s = 18 | Found by Erich Friedman | in 1998.
+7,22,s = 22,Erich Friedman,1998,s = 22 | Found by Erich Friedman | in 1998.
+8,26,s = 26,Erich Friedman,1998,s = 26 | Found by Erich Friedman | in 1998.
+9,31,s = 31,Erich Friedman,1998,s = 31 | Found by Erich Friedman | in 1998.
+10,36,s = 36,Erich Friedman,1998,s = 36 | Found by Erich Friedman | in 1998.
+11,40.97498,s = 40.97498+,Ada Folio & Andre N.,December 2026,s = 40.97498+ | Found by Ada Folio & Andre N. | in December 2026.
+12,46,s = 46,Erich Friedman,2003,s = 46 | Found by Erich Friedman | in 2003.
+13,51,s = 51,Maurizio Morandi,2015,s = 51 | Found by Maurizio Morandi | in 2015.
+14,57,s = 57,Maurizio Morandi,2015,s = 57 | Found by Maurizio Morandi | in 2015.
+15,62.83709,s = 62.83709+,Ada Folio & Andre N.,December 2026,s = 62.83709+ | Found by Ada Folio & Andre N. | in December 2026.
+16,69,s = 69,Erich Friedman,2005,s = 69 | Found by Erich Friedman | in 2005.
+17,75,s = 75,Erich Friedman,2005,s = 75 | Found by Erich Friedman | in 2005.
+18,81.64106,s = 81.64106+,Yanzhe Qiu,December 2026,s = 81.64106+ | Found by Yanzhe Qiu | in December 2026.
+19,88,s = 88,Maurizio Morandi,2015,s = 88 | Found by Maurizio Morandi | in 2015.
+20,94.89486,s = 94.89486+,Dan Eve,December 2026,s = 94.89486+ | Found by Dan Eve | in December 2026.
+21,102,s = 102,Dan Eve,December 2026,s = 102 | Found by Dan Eve | in December 2026.
+22,109,s = 109,Dan Eve,December 2026,s = 109 | Found by Dan Eve | in December 2026.
+23,116,s = 116,Dan Eve,December 2026,s = 116 | Found by Dan Eve | in December 2026.
+24,123,s = 123,Dan Eve,December 2026,s = 123 | Found by Dan Eve | in December 2026.
+25,131,s = 131,Dan Eve,December 2026,s = 131 | Found by Dan Eve | in December 2026.
+26,139,s = 139,Dan Eve,December 2026,s = 139 | Found by Dan Eve | in December 2026.
+27,146,s = 146,Yanzhe Qiu,December 2026,s = 146 | Found by Yanzhe Qiu | in December 2026.
+28,155,s = 155,Dan Eve,December 2026,s = 155 | Found by Dan Eve | in December 2026.
+29,162,s = 162,Yanzhe Qiu,December 2026,s = 162 | Found by Yanzhe Qiu | in December 2026.
+30,171,s = 171,Dan Eve,December 2026,s = 171 | Found by Dan Eve | in December 2026.
+31,181,s = 181,Dan Eve,December 2026,s = 181 | Found by Dan Eve | in December 2026.
+32,190,s = 190,Dan Eve,December 2026,s = 190 | Found by Dan Eve | in December 2026.
+33,199,s = 199,Dan Eve,December 2026,s = 199 | Found by Dan Eve | in December 2026.
+34,208,s = 208,Dan Eve,December 2026,s = 208 | Found by Dan Eve | in December 2026.
+35,217,s = 217,Dan Eve,December 2026,s = 217 | Found by Dan Eve | in December 2026.
+36,226,s = 226,Dan Eve,December 2026,s = 226 | Found by Dan Eve | in December 2026.
+37,235,s = 235,Dan Eve,December 2026,s = 235 | Found by Dan Eve | in December 2026.
+38,246,s = 246,Dan Eve,December 2026,s = 246 | Found by Dan Eve | in December 2026.
+39,257,s = 257,Dan Eve,December 2026,s = 257 | Found by Dan Eve | in December 2026.
+40,266,s = 266,Dan Eve,December 2026,s = 266 | Found by Dan Eve | in December 2026.
+41,275,s = 275,Dan Eve,December 2026,s = 275 | Found by Dan Eve | in December 2026.
+42,286,s = 286,Dan Eve,December 2026,s = 286 | Found by Dan Eve | in December 2026.
+43,295,s = 295,Dan Eve,December 2026,s = 295 | Found by Dan Eve | in December 2026.
+44,306,s = 306,Dan Eve,December 2026,s = 306 | Found by Dan Eve | in December 2026.
+45,317,s = 317,Dan Eve,December 2026,s = 317 | Found by Dan Eve | in December 2026.
+46,327,s = 327,Dan Eve,December 2026,s = 327 | Found by Dan Eve | in December 2026.
+47,338,s = 338,Dan Eve,December 2026,s = 338 | Found by Dan Eve | in December 2026.
+48,349,s = 349,Dan Eve,December 2026,s = 349 | Found by Dan Eve | in December 2026.
+49,361,s = 361,Dan Eve,December 2026,s = 361 | Found by Dan Eve | in December 2026.
+50,370,s = 370,Dan Eve,December 2026,s = 370 | Found by Dan Eve | in December 2026.

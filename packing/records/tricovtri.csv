@@ -1,0 +1,37 @@
+n,value,value_text,author,date,raw
+3,1,??PARSE s = 1,Trivial,,??PARSE s = 1 | Trivial. || s = 3/2 = 1.5 | Trivial. || s = 2 | Trivial.
+6,2.333,s =7/3 = 2.333+,David Cantrell,August 2002,s =7/3 = 2.333+ | Found by David Cantrell | in August 2002.
+7,2.5,s = 5/2 = 2.5,Erich Friedman,1999,s = 5/2 = 2.5 | Found by Erich Friedman | in 1999.
+8,2.666,s = 8/3 = 2.666+,David Cantrell,August 2002,s = 8/3 = 2.666+ | Found by David Cantrell | in August 2002.
+11,3,??PARSE s = 3,Erich Friedman; Erich Friedman,1999,??PARSE s = 3 | Trivial. || s = 13/4 = 3.25 | Found by Erich Friedman | in 1999. || s = 10/3 = 3.333+ | Found by Erich Friedman | in 1999.
+12,3,??PARSE s = 3,Erich Friedman; Erich Friedman,1999,??PARSE s = 3 | Trivial. || s = 13/4 = 3.25 | Found by Erich Friedman | in 1999. || s = 10/3 = 3.333+ | Found by Erich Friedman | in 1999.
+13,3.5,s = 7/2 = 3.5,Erich Friedman,1999,s = 7/2 = 3.5 | Found by Erich Friedman | in 1999.
+14,3.666,s = 11/3 = 3.666+,David Cantrell,August 2002,s = 11/3 = 3.666+ | Found by David Cantrell | in August 2002.
+15,3.75,s = 15/4 = 3.75,Erich Friedman,1999,s = 15/4 = 3.75 | Found by Erich Friedman | in 1999.
+18,4,??PARSE s = 4,Changrui Yao; Changrui Yao,December 2026,??PARSE s = 4 | Trivial. || s = 21/5 = 4.2 | Found by Changrui Yao | in December 2026. || s = 17/4 = 4.25 | Found by Changrui Yao | in December 2026.
+19,4,??PARSE s = 4,Changrui Yao; Changrui Yao,December 2026,??PARSE s = 4 | Trivial. || s = 21/5 = 4.2 | Found by Changrui Yao | in December 2026. || s = 17/4 = 4.25 | Found by Changrui Yao | in December 2026.
+20,4.4,s = 22/5 = 4.4,Changrui Yao,December 2026,s = 22/5 = 4.4 | Found by Changrui Yao | in December 2026.
+21,4.5,s = 9/2 = 4.5,Changrui Yao,December 2026,s = 9/2 = 4.5 | Found by Changrui Yao | in December 2026.
+22,4.6,s = 23/5 = 4.6,Changrui Yao,December 2026,s = 23/5 = 4.6 | Found by Changrui Yao | in December 2026.
+23,4.75,??PARSE s = 19/4 = 4.75,Changrui Yao; Changrui Yao,December 2026,??PARSE s = 19/4 = 4.75 | Found by Changrui Yao | in December 2026. || s = 24/5 = 4.8 | Found by Changrui Yao | in December 2026. || s = 5 | Trivial.
+24,4.75,??PARSE s = 19/4 = 4.75,Changrui Yao; Changrui Yao,December 2026,??PARSE s = 19/4 = 4.75 | Found by Changrui Yao | in December 2026. || s = 24/5 = 4.8 | Found by Changrui Yao | in December 2026. || s = 5 | Trivial.
+27,5.16666,s = 31/6 = 5.16666+,Rodrigo Siboldi,December 2026,s = 31/6 = 5.16666+ | Found by Rodrigo Siboldi | in December 2026.
+28,5.2,s = 26/5 = 5.2,Rodrigo Siboldi,December 2026,s = 26/5 = 5.2 | Found by Rodrigo Siboldi | in December 2026.
+29,5.33333,s = 16/3 = 5.33333+,Rodrigo Siboldi,December 2026,s = 16/3 = 5.33333+ | Found by Rodrigo Siboldi | in December 2026.
+30,5.4,s = 27/5 = 5.4,Rodrigo Siboldi,December 2026,s = 27/5 = 5.4 | Found by Rodrigo Siboldi | in December 2026.
+31,5.5,s = 11/2 = 5.5,Rodrigo Siboldi,December 2026,s = 11/2 = 5.5 | Found by Rodrigo Siboldi | in December 2026.
+32,5.6,s = 28/5 = 5.6,Rodrigo Siboldi,December 2026,s = 28/5 = 5.6 | Found by Rodrigo Siboldi | in December 2026.
+33,5.66666,s = 17/3 = 5.66666+,Rodrigo Siboldi,December 2026,s = 17/3 = 5.66666+ | Found by Rodrigo Siboldi | in December 2026.
+34,5.8,s = 29/5 = 5.8,Rodrigo Siboldi,December 2026,s = 29/5 = 5.8 | Found by Rodrigo Siboldi | in December 2026.
+35,5.83333,s = 35/6 = 5.83333+,Rodrigo Siboldi,December 2026,s = 35/6 = 5.83333+ | Found by Rodrigo Siboldi | in December 2026.
+38,6,??PARSE s = 6,Rodrigo Siboldi; Rodrigo Siboldi,December 2026,??PARSE s = 6 | Trivial. || s = 43/7 = 6.14285+ | Found by Rodrigo Siboldi | in December 2026. || s = 37/6 = 6.16666+ | Found by Rodrigo Siboldi | in December 2026.
+39,6,??PARSE s = 6,Rodrigo Siboldi; Rodrigo Siboldi,December 2026,??PARSE s = 6 | Trivial. || s = 43/7 = 6.14285+ | Found by Rodrigo Siboldi | in December 2026. || s = 37/6 = 6.16666+ | Found by Rodrigo Siboldi | in December 2026.
+40,6.28571,s = 44/7 = 6.28571+,Rodrigo Siboldi,December 2026,s = 44/7 = 6.28571+ | Found by Rodrigo Siboldi | in December 2026.
+41,6.33333,s = 19/3 = 6.33333+,Rodrigo Siboldi,December 2026,s = 19/3 = 6.33333+ | Found by Rodrigo Siboldi | in December 2026.
+42,6.42857,s = 45/7 = 6.42857+,Rodrigo Siboldi,December 2026,s = 45/7 = 6.42857+ | Found by Rodrigo Siboldi | in December 2026.
+43,6.5,s = 13/2 = 6.5,Rodrigo Siboldi,December 2026,s = 13/2 = 6.5 | Found by Rodrigo Siboldi | in December 2026.
+44,6.57142,s = 46/7 = 6.57142+,Rodrigo Siboldi,December 2026,s = 46/7 = 6.57142+ | Found by Rodrigo Siboldi | in December 2026.
+45,6.66666,s = 20/3 = 6.66666+,Rodrigo Siboldi,December 2026,s = 20/3 = 6.66666+ | Found by Rodrigo Siboldi | in December 2026.
+46,6.71428,s = 47/7 = 6.71428+,Rodrigo Siboldi,December 2026,s = 47/7 = 6.71428+ | Found by Rodrigo Siboldi | in December 2026.
+47,6.83333,s = 41/6 = 6.83333+,Rodrigo Siboldi,December 2026,s = 41/6 = 6.83333+ | Found by Rodrigo Siboldi | in December 2026.
+48,6.85714,s = 48/7 = 6.85714+,Rodrigo Siboldi,December 2026,s = 48/7 = 6.85714+ | Found by Rodrigo Siboldi | in December 2026.

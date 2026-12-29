@@ -1,0 +1,51 @@
+n,value,value_text,author,date,raw
+1,1,s = 1,Trivial,,s = 1 | Trivial.
+2,1.414,s = √2 = 1.414+,Trivial,,s = √2 = 1.414+ | Trivial.
+3,1.96179,s = (4+√2+2√(2+2√2))/5 = 1.96179+,Ed Pegg,March 2005,s = (4+√2+2√(2+2√2))/5 = 1.96179+ | Found by Ed Pegg | in March 2005.
+4,2,s = 2,Trivial,,s = 2 | Trivial.
+5,2.405,s = 2.405+,David W. Cantrell,May 2005,s = 2.405+ | Found by David W. Cantrell | in May 2005.
+6,2.690,s = (12 + √6 + 5√2)/8 = 2.690+,Maurizio Morandi,October 2007,s = (12 + √6 + 5√2)/8 = 2.690+ | Found by Maurizio Morandi | in October 2007.
+7,2.82434,s = 2.82434+,Maurizio Morandi,August 2007,s = 2.82434+ | Found by Maurizio Morandi | in August 2007.
+8,2.828,s = 2√2 = 2.828+,Trivial,,s = 2√2 = 2.828+ | Trivial.
+9,3,s = 3,Trivial,,s = 3 | Trivial.
+10,3.30741,s = 3.30741+,Yanis Gomes,December 2026,s = 3.30741+ | Found by Yanis Gomes | in December 2026.
+11,3.414,s = 2 + √2 = 3.414+,Erich Friedman,March 2005,s = 2 + √2 = 3.414+ | Found by Erich Friedman | in March 2005.
+12,3.53106,s = 3.53106+,Maurizio Morandi,August 2007,s = 3.53106+ | Found by Maurizio Morandi | in August 2007.
+13,3.707,s = 3 + √2/2 = 3.707+,Erich Friedman,March 2005,s = 3 + √2/2 = 3.707+ | Found by Erich Friedman | in March 2005.
+14,3.82807,s = 3.82807+,Yanis Gomes,October 2026,s = 3.82807+ | Found by Yanis Gomes | in October 2026.
+15,3.914,s = 5/2 + √2 = 3.914+,Maurizio Morandi,August 2007,s = 5/2 + √2 = 3.914+ | Found by Maurizio Morandi | in August 2007.
+16,4,s = 4,Trivial,,s = 4 | Trivial.
+17,4.181,s = 4.181+,Maurizio Morandi,August 2007,s = 4.181+ | Found by Maurizio Morandi | in August 2007.
+18,4.242,s = 3√2 = 4.242+,Trivial,,s = 3√2 = 4.242+ | Trivial.
+19,4.41299,s = 4.41299+,Yanis Gomes,October 2026,s = 4.41299+ | Found by Yanis Gomes | in October 2026.
+20,4.535,s = 4.535+,Maurizio Morandi,August 2007,s = 4.535+ | Found by Maurizio Morandi | in August 2007.
+21,4.681,s = (6 + 9√2)/4 = 4.681+,Maurizio Morandi,October 2007,s = (6 + 9√2)/4 = 4.681+ | Found by Maurizio Morandi | in October 2007.
+22,4.767,s = 3 + 5√2/4 = 4.767+,Maurizio Morandi,July 2009,s = 3 + 5√2/4 = 4.767+ | Found by Maurizio Morandi | in July 2009.
+23,4.82842,s = 2 + 2√2 = 4.82842+,Yanis Gomes,December 2026,s = 2 + 2√2 = 4.82842+ | Found by Yanis Gomes | in December 2026.
+24,4.947,s = 4.947+,Maurizio Morandi,October 2007,s = 4.947+ | Found by Maurizio Morandi | in October 2007.
+25,5,s = 5,Trivial,,s = 5 | Trivial.
+26,5.121,s = 3 + 3/√2 = 5.121+,Maurizio Morandi,July 2009,s = 3 + 3/√2 = 5.121+ | Found by Maurizio Morandi | in July 2009.
+27,5.241,s = 5.241+,Maurizio Morandi,July 2009,s = 5.241+ | Found by Maurizio Morandi | in July 2009.
+28,5.35702,s = 5.35702+,Jaeseok Park,December 2026,s = 5.35702+ | Found by Jaeseok Park | in December 2026.
+29,5.41421,s = 4 + √2 = 5.41421+,Yanis Gomes,December 2026,s = 4 + √2 = 5.41421+ | Found by Yanis Gomes | in December 2026.
+30,5.53479,s = 5.53479+,Yanis Gomes,December 2026,s = 5.53479+ | Found by Yanis Gomes | in December 2026.
+31,5.61622,s = 5.61622+,Maurizio Morandi,October 2026,s = 5.61622+ | Found by Maurizio Morandi | in October 2026.
+32,5.65685,s = 4√2 = 5.65685+,Trivial,,s = 4√2 = 5.65685+ | Trivial.
+33,5.78537,s = 5.78537+,Yanis Gomes,December 2026,s = 5.78537+ | Found by Yanis Gomes | in December 2026.
+34,5.88505,s = 5.88505+,Yanis Gomes,December 2026,s = 5.88505+ | Found by Yanis Gomes | in December 2026.
+35,5.94359,s = 5.94359+,Yanis Gomes,December 2026,s = 5.94359+ | Found by Yanis Gomes | in December 2026.
+36,6,s = 6,Trivial,,s = 6 | Trivial.
+37,6.12066,s = 6.12066+,Yanis Gomes,December 2026,s = 6.12066+ | Found by Yanis Gomes | in December 2026.
+38,6.20801,s = 6.20801+,Yanis Gomes,December 2026,s = 6.20801+ | Found by Yanis Gomes | in December 2026.
+39,6.29116,s = 6.29116+,Jaeseok Park,December 2026,s = 6.29116+ | Found by Jaeseok Park | in December 2026.
+40,6.36239,s = 6.36239+,Jaeseok Park,December 2026,s = 6.36239+ | Found by Jaeseok Park | in December 2026.
+41,6.41417,s = 6.41417+,Jonathan Gunawan,December 2026,s = 6.41417+ | Found by Jonathan Gunawan | in December 2026.
+42,6.53494,s = 6.53494+,Jaeseok Park,December 2026,s = 6.53494+ | Found by Jaeseok Park | in December 2026.
+43,6.62132,s = 3(3 + √2)/2 = 6.62132+,Maurizio Morandi,October 2026,s = 3(3 + √2)/2 = 6.62132+ | Found by Maurizio Morandi | in October 2026.
+44,6.67457,s = 6.67457+,Yanis Gomes,December 2026,s = 6.67457+ | Found by Yanis Gomes | in December 2026.
+45,6.77087,s = 6.77087+,Maurizio Morandi,October 2026,s = 6.77087+ | Found by Maurizio Morandi | in October 2026.
+46,6.82843,s = 4 + 2√2 = 6.82843,William Li,November 2026,s = 4 + 2√2 = 6.82843 | Found by William Li | in November 2026.
+47,6.90920,s = 6.90920+,Yanis Gomes,December 2026,s = 6.90920+ | Found by Yanis Gomes | in December 2026.
+48,6.95343,s = 6.95343+,Yanis Gomes,December 2026,s = 6.95343+ | Found by Yanis Gomes | in December 2026.
+49,7,s = 7,Trivial,,s = 7 | Trivial.
+50,7.07107,s = 5√2 = 7.07107+,Trivial,,s = 5√2 = 7.07107+ | Trivial.

@@ -1,0 +1,21 @@
+n,value,value_text,author,date,raw
+1,1,r = 1,Trivial,,r = 1 | Trivial.
+2,2,r = 2,Trivial,,r = 2 | Trivial.
+3,2.154,r = 1 + 2 / √3 = 2.154+,Trivial,,r = 1 + 2 / √3 = 2.154+ | Trivial.
+4,2.414,r = 1 + √2 = 2.414+,Trivial,,r = 1 + √2 = 2.414+ | Trivial.
+5,2.701,r = 2.701+,,,r = 2.701+ | Proved by Graham in 1968.
+6,3,r = 3,,,r = 3 | Proved by Graham in 1968.
+7,3,r = 3,,,r = 3 | Proved by Graham in 1968.
+8,3.304,r = 3.304+,,,r = 3.304+ | Proved by Braaksma in 1963.
+9,3.613,r = 3.613+,,,r = 3.613+ | Proved by Pirl in 1969.
+10,3.813,r = 3.813+,,,r = 3.813+ | Proved by Pirl in 1969.
+11,3.923,r = 3.923+,,,r = 3.923+ | Proved by Melissen in 1994.
+12,4.029,r = 4.029+,Kravitz ,1967,r = 4.029+ | Found by Kravitz in 1967.
+13,4.236,r = 2 + √5 = 4.236+,,,r = 2 + √5 = 4.236+ | Proved by F. Fodor in 2003.
+14,4.328,r = 4.328+,Goldberg in 1971. Proved by Ekanayake and LaFountain ,2024,r = 4.328+ | Found by Goldberg in 1971. | Proved by Ekanayake | and LaFountain in 2024.
+15,4.521,r = 4.521+,Kravitz in 1967. Proved by Peleg Michael ,2026,r = 4.521+ | Found by Kravitz in 1967. | Proved by Peleg Michael in 2026.
+16,4.615,r = 4.615+,Goldberg in 1971. Proved by Peleg Michael ,2026,r = 4.615+ | Found by Goldberg in 1971. | Proved by Peleg Michael in 2026.
+17,4.792,r = 4.792+,Reis ,1975,r = 4.792+ | Found by Reis in 1975.
+18,4.863,r = 1 + √2 + √6 = 4.863+,Kravitz in 1967. Proved by Lean and Mathlib ,2026,r = 1 + √2 + √6 = 4.863+ | Found by Kravitz in 1967. | Proved by Lean and Mathlib in 2026.
+19,4.863,r = 1 + √2 + √6 = 4.863+,,,r = 1 + √2 + √6 = 4.863+ | Proved by F. Fodor in 1999.
+20,5.122,r = 5.122+,Goldberg ,1971,r = 5.122+ | Found by Goldberg in 1971.

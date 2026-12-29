@@ -1,0 +1,49 @@
+n,value,value_text,author,date,raw
+3,2,??PARSE -2.,Thomas Greenleaf; Thomas Greenleaf,June 2026,??PARSE -2. | s = 1/√(2+√2) = .54119+ | Trivial. || s = .72389+ | Found by Thomas Greenleaf | in June 2026. || s = √(2–√2) = .76536+ | Found by Thomas Greenleaf | in June 2026.
+4,2,??PARSE -2.,Thomas Greenleaf; Thomas Greenleaf,June 2026,??PARSE -2. | s = 1/√(2+√2) = .54119+ | Trivial. || s = .72389+ | Found by Thomas Greenleaf | in June 2026. || s = √(2–√2) = .76536+ | Found by Thomas Greenleaf | in June 2026.
+5,.88072,s = .88072+,Thomas Greenleaf,June 2026,s = .88072+ | Found by Thomas Greenleaf | in June 2026.
+6,.92387,s = √(2+√2)/2 = .92387+,Thomas Greenleaf,June 2026,s = √(2+√2)/2 = .92387+ | Found by Thomas Greenleaf | in June 2026.
+7,.98622,s = .98622+,Yanis Gomes,October 2026,s = .98622+ | Found by Yanis Gomes | in October 2026.
+8,1,s = 1,Trivial,,s = 1 | Trivial.
+9,1.08295,s = 1.08295+,Jake Loyd,June 2026,s = 1.08295+ | Found by Jake Loyd | in June 2026.
+10,1.09348,s = 1.09348+,Jake Loyd,June 2026,s = 1.09348+ | Found by Jake Loyd | in June 2026.
+11,1.15384,s = 1.15384+,Jake Loyd,June 2026,s = 1.15384+ | Found by Jake Loyd | in June 2026.
+12,1.17157,s = 4–2√2 = 1.17157+,Thomas Greenleaf,June 2026,s = 4–2√2 = 1.17157+ | Found by Thomas Greenleaf | in June 2026.
+13,1.21868,s = 1.21868+,Jake Loyd,June 2026,s = 1.21868+ | Found by Jake Loyd | in June 2026.
+14,1.24264,s = 3(√2–1) = 1.24264+,Maurizio Morandi,June 2026,s = 3(√2–1) = 1.24264+ | Found by Maurizio Morandi | in June 2026.
+15,1.31143,s = 1.31143+,Yanis Gomes,December 2026,s = 1.31143+ | Found by Yanis Gomes | in December 2026.
+16,1.36379,s = 1.36379+,Yanis Gomes,December 2026,s = 1.36379+ | Found by Yanis Gomes | in December 2026.
+17,1.39949,s = 1.39949+,Yanis Gomes,December 2026,s = 1.39949+ | Found by Yanis Gomes | in December 2026.
+18,1.414211,s = 1.414211+,Jaeseok Park,December 2026,s = 1.414211+ | Found by Jaeseok Park | in December 2026.
+19,1.47759,s = 1.47759+,Yanis Gomes,October 2026,s = 1.47759+ | Found by Yanis Gomes | in October 2026.
+20,1.51210,s = 1.51210+,Yanis Gomes,October 2026,s = 1.51210+ | Found by Yanis Gomes | in October 2026.
+21,1.55684,s = (338 – 108√2)/119 = 1.55684+,Yanis Gomes,December 2026,s = (338 – 108√2)/119 = 1.55684+ | Found by Yanis Gomes | in December 2026.
+22,1.58539,s = 1.58539+,Jaeseok Park,December 2026,s = 1.58539+ | Found by Jaeseok Park | in December 2026.
+23,1.61460,s = 1.61460+,Yanis Gomes,December 2026,s = 1.61460+ | Found by Yanis Gomes | in December 2026.
+24,1.63938,s = 1.63938+,Yanis Gomes,December 2026,s = 1.63938+ | Found by Yanis Gomes | in December 2026.
+25,1.67575,s = 1.67575+,Yanis Gomes,December 2026,s = 1.67575+ | Found by Yanis Gomes | in December 2026.
+26,1.70401,s = 1.70401+,Yanis Gomes,December 2026,s = 1.70401+ | Found by Yanis Gomes | in December 2026.
+27,1.73479,s = 1.73479+,Yanis Gomes,December 2026,s = 1.73479+ | Found by Yanis Gomes | in December 2026.
+28,1.75735,s = 6–3√2 = 1.75735+,Yanis Gomes,October 2026,s = 6–3√2 = 1.75735+ | Found by Yanis Gomes | in October 2026.
+29,1.79289,s = (5–√2)/2 = 1.79289+,Maurizio Morandi,October 2026,s = (5–√2)/2 = 1.79289+ | Found by Maurizio Morandi | in October 2026.
+30,1.82515,s = 10√2/3 – 26/9 = 1.82515+,Yanis Gomes,December 2026,s = 10√2/3 – 26/9 = 1.82515+ | Found by Yanis Gomes | in December 2026.
+31,1.84919,s = 1.84919+,Yanis Gomes,December 2026,s = 1.84919+ | Found by Yanis Gomes | in December 2026.
+32,1.87343,s = 1.87343+,Yanis Gomes,December 2026,s = 1.87343+ | Found by Yanis Gomes | in December 2026.
+33,1.89949,s = 7√2–8 = 1.89949+,Maurizio Morandi,October 2026,s = 7√2–8 = 1.89949+ | Found by Maurizio Morandi | in October 2026.
+34,1.92893,s = 1.92893+,Joshua Wolk,September 2026,s = 1.92893+ | Found by Joshua Wolk | in September 2026.
+35,1.95249,s = 1.95249+,Yanis Gomes,December 2026,s = 1.95249+ | Found by Yanis Gomes | in December 2026.
+36,1.98302,s 1.98302+,Jaeseok Park,December 2026,s 1.98302+ | Found by Jaeseok Park | in December 2026.
+37,1.99360,s = 1.99360+,Yanis Gomes,December 2026,s = 1.99360+ | Found by Yanis Gomes | in December 2026.
+38,2.02580,s = 2.02580+,Yanis Gomes,December 2026,s = 2.02580+ | Found by Yanis Gomes | in December 2026.
+39,2.05714,s = 2.05714+,Jaeseok Park,December 2026,s = 2.05714+ | Found by Jaeseok Park | in December 2026.
+40,2.08403,s = 2.08403+,Jaeseok Park,December 2026,s = 2.08403+ | Found by Jaeseok Park | in December 2026.
+41,2.11240,s = 2.11240+,Yanis Gomes,December 2026,s = 2.11240+ | Found by Yanis Gomes | in December 2026.
+42,2.13628,s = 2.13628+,Yanis Gomes,December 2026,s = 2.13628+ | Found by Yanis Gomes | in December 2026.
+43,2.16037,s = 2.16037+,Jaeseok Park,December 2026,s = 2.16037+ | Found by Jaeseok Park | in December 2026.
+44,2.18731,s = 2.18731+,Yanis Gomes,December 2026,s = 2.18731+ | Found by Yanis Gomes | in December 2026.
+45,2.20425,s = 2.20425+,Jaeseok Park,December 2026,s = 2.20425+ | Found by Jaeseok Park | in December 2026.
+46,2.22694,s = 2.22694+,Jaeseok Park,December 2026,s = 2.22694+ | Found by Jaeseok Park | in December 2026.
+47,2.24908,s = 2.24908+,Jaeseok Park,December 2026,s = 2.24908+ | Found by Jaeseok Park | in December 2026.
+48,2.27487,s = 2.27487+,Jaeseok Park,December 2026,s = 2.27487+ | Found by Jaeseok Park | in December 2026.
+49,2.29449,s = 2.29449+,Jaeseok Park,December 2026,s = 2.29449+ | Found by Jaeseok Park | in December 2026.
+50,2.32236,s = 2.32236+,Jaeseok Park,December 2026,s = 2.32236+ | Found by Jaeseok Park | in December 2026.

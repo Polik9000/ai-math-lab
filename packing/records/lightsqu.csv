@@ -1,0 +1,51 @@
+n,value,value_text,author,date,raw
+1,2,I = 2,Trivial,,I = 2 | Trivial.
+2,4.8,I = 24/5 = 4.8,Erich Friedman,July 2026,I = 24/5 = 4.8 | Found by Erich Friedman | in July 2026. | Proved by Junzhe You | in October 2026.
+3,7.568,I = 7.568+,Shaoheng Lai and Codex ,August 2026,I = 7.568+ | Found by Shaoheng Lai | and Codex in August 2026.
+4,17.729,I = 17.729+,Erich Friedman,July 2026,I = 17.729+ | Found by Erich Friedman | in July 2026.
+5,22.252,I = 22.252+,Mishari Alhussain,September 2026,I = 22.252+ | Found by Mishari Alhussain | in September 2026.
+6,29.790,I = 29.790+,Lam Yik Kit,October 2026,I = 29.790+ | Found by Lam Yik Kit | in October 2026.
+7,35.909,I = 35.909+,Satoshi Kishimoto and GPT-5.6 Sol Pro ,July 2026,I = 35.909+ | Found by Satoshi Kishimoto | and GPT-5.6 Sol Pro in July 2026.
+8,47.839,I = 47.839+,Satoshi Kishimoto and GPT-5.6 Sol Pro ,July 2026,I = 47.839+ | Found by Satoshi Kishimoto | and GPT-5.6 Sol Pro in July 2026.
+9,57.388,I = 57.388+,Erich Friedman,July 2026,I = 57.388+ | Found by Erich Friedman | in July 2026.
+10,64.751,I = 64.751+,Mishari Alhussain,September 2026,I = 64.751+ | Found by Mishari Alhussain | in September 2026.
+11,74.352,I = 74.352+,Satoshi Kishimoto and GPT-5.6 Sol Pro ,July 2026,I = 74.352+ | Found by Satoshi Kishimoto | and GPT-5.6 Sol Pro in July 2026.
+12,83.571,I = 83.571+,Satoshi Kishimoto and GPT-5.6 Sol Pro ,July 2026,I = 83.571+ | Found by Satoshi Kishimoto | and GPT-5.6 Sol Pro in July 2026.
+13,96.347,I = 96.347+,Erich Friedman,July 2026,I = 96.347+ | Found by Erich Friedman | in July 2026.
+14,106.190,I = 106.190+,Satoshi Kishimoto and GPT-5.6 Sol Pro ,July 2026,I = 106.190+ | Found by Satoshi Kishimoto | and GPT-5.6 Sol Pro in July 2026.
+15,115.163,I = 115.163+,Satoshi Kishimoto,July 2026,I = 115.163+ | Found by Satoshi Kishimoto | in July 2026.
+16,125.458,I = 125.458+,Mishari Alhussain,September 2026,I = 125.458+ | Found by Mishari Alhussain | in September 2026.
+17,135.166,I = 135.166+,Mishari Alhussain,September 2026,I = 135.166+ | Found by Mishari Alhussain | in September 2026.
+18,147.341,I = 147.341+,Mishari Alhussain,September 2026,I = 147.341+ | Found by Mishari Alhussain | in September 2026.
+19,159.385,I = 159.385+,Mishari Alhussain,September 2026,I = 159.385+ | Found by Mishari Alhussain | in September 2026.
+20,174.655,I = 174.655+,Mishari Alhussain,September 2026,I = 174.655+ | Found by Mishari Alhussain | in September 2026.
+21,184.439,I = 184.439+,Junzhe You,September 2026,I = 184.439+ | Found by Junzhe You | in September 2026.
+22,195.360,I = 195.360+,Mishari Alhussain,September 2026,I = 195.360+ | Found by Mishari Alhussain | in September 2026.
+23,206.538,I = 206.538+,Mishari Alhussain,September 2026,I = 206.538+ | Found by Mishari Alhussain | in September 2026.
+24,219.197,I = 219.197+,Mishari Alhussain,September 2026,I = 219.197+ | Found by Mishari Alhussain | in September 2026.
+25,229.700,I = 229.700+,Mishari Alhussain,September 2026,I = 229.700+ | Found by Mishari Alhussain | in September 2026.
+26,242.004,I = 242.004+,Mishari Alhussain,September 2026,I = 242.004+ | Found by Mishari Alhussain | in September 2026.
+27,254.776,I = 254.776+,Mishari Alhussain,September 2026,I = 254.776+ | Found by Mishari Alhussain | in September 2026.
+28,269.279,I = 269.279+,Mishari Alhussain,September 2026,I = 269.279+ | Found by Mishari Alhussain | in September 2026.
+29,285.128,I = 285.128+,Mishari Alhussain,September 2026,I = 285.128+ | Found by Mishari Alhussain | in September 2026.
+30,296.005,I = 296.005+,Mishari Alhussain,September 2026,I = 296.005+ | Found by Mishari Alhussain | in September 2026.
+31,307.962,I = 307.962+,Mishari Alhussain,September 2026,I = 307.962+ | Found by Mishari Alhussain | in September 2026.
+32,320.497,I = 320.497+,Mishari Alhussain,September 2026,I = 320.497+ | Found by Mishari Alhussain | in September 2026.
+33,334.037,I = 334.037+,Mishari Alhussain,September 2026,I = 334.037+ | Found by Mishari Alhussain | in September 2026.
+34,346.523,I = 346.523+,Mishari Alhussain,October 2026,I = 346.523+ | Found by Mishari Alhussain | in October 2026.
+35,359.463,I = 359.463+,Mishari Alhussain,September 2026,I = 359.463+ | Found by Mishari Alhussain | in September 2026.
+36,373.207,I = 373.207+,Mishari Alhussain,September 2026,I = 373.207+ | Found by Mishari Alhussain | in September 2026.
+37,387.711,I = 387.711+,Mishari Alhussain,September 2026,I = 387.711+ | Found by Mishari Alhussain | in September 2026.
+38,402.793,I = 402.793+,Mishari Alhussain,September 2026,I = 402.793+ | Found by Mishari Alhussain | in September 2026.
+39,416.038,I = 416.038+,Mishari Alhussain,September 2026,I = 416.038+ | Found by Mishari Alhussain | in September 2026.
+40,431.089,I = 431.089+,Mishari Alhussain,September 2026,I = 431.089+ | Found by Mishari Alhussain | in September 2026.
+41,443.973,I = 443.973+,Mishari Alhussain,September 2026,I = 443.973+ | Found by Mishari Alhussain | in September 2026.
+42,457.633,I = 457.633+,Mishari Alhussain,September 2026,I = 457.633+ | Found by Mishari Alhussain | in September 2026.
+43,471.024,I = 471.024+,Mishari Alhussain,September 2026,I = 471.024+ | Found by Mishari Alhussain | in September 2026.
+44,485.241,I = 485.241+,Mishari Alhussain,September 2026,I = 485.241+ | Found by Mishari Alhussain | in September 2026.
+45,499.219,I = 499.219+,Mishari Alhussain,September 2026,I = 499.219+ | Found by Mishari Alhussain | in September 2026.
+46,513.635,I = 513.635+,Mishari Alhussain,September 2026,I = 513.635+ | Found by Mishari Alhussain | in September 2026.
+47,528.179,I = 528.179+,Mishari Alhussain,September 2026,I = 528.179+ | Found by Mishari Alhussain | in September 2026.
+48,543.672,I = 543.672+,Mishari Alhussain,September 2026,I = 543.672+ | Found by Mishari Alhussain | in September 2026.
+49,557.579,I = 557.579+,Mishari Alhussain,September 2026,I = 557.579+ | Found by Mishari Alhussain | in September 2026.
+50,572.393,I = 572.393+,Mishari Alhussain,September 2026,I = 572.393+ | Found by Mishari Alhussain | in September 2026.

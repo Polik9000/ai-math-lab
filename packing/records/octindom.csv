@@ -1,0 +1,41 @@
+n,value,value_text,author,date,raw
+3,2,??PARSE 1-2.,Aapo Lipponen; Aapo Lipponen,July 2026,??PARSE 1-2. | s = 1 + √2 = 2.41421+ | Trivial. || s = 3.51366+ | Found by Aapo Lipponen | in July 2026. || s = 2 + 7√2/5 = 3.97989+ | Found by Aapo Lipponen | in July 2026.
+4,2,??PARSE 1-2.,Aapo Lipponen; Aapo Lipponen,July 2026,??PARSE 1-2. | s = 1 + √2 = 2.41421+ | Trivial. || s = 3.51366+ | Found by Aapo Lipponen | in July 2026. || s = 2 + 7√2/5 = 3.97989+ | Found by Aapo Lipponen | in July 2026.
+5,4.28798,??PARSE s = 13/6 + 3/√2 = 4.28798+,Jonathan Viquerat; Jonathan Viquerat,May 2026,??PARSE s = 13/6 + 3/√2 = 4.28798+ | Found by Jonathan Viquerat | in May 2026. || s = (16 + 11√2)/7 = 4.50804+ | Found by Jonathan Viquerat | in May 2026. || -8. | s = 2 + 2√2 = 4.82842+ | Trivial.
+6,4.28798,??PARSE s = 13/6 + 3/√2 = 4.28798+,Jonathan Viquerat; Jonathan Viquerat,May 2026,??PARSE s = 13/6 + 3/√2 = 4.28798+ | Found by Jonathan Viquerat | in May 2026. || s = (16 + 11√2)/7 = 4.50804+ | Found by Jonathan Viquerat | in May 2026. || -8. | s = 2 + 2√2 = 4.82842+ | Trivial.
+9,5.49509,s = 8/3 + 2√2 = 5.49509+,Jonathan Viquerat,May 2026,s = 8/3 + 2√2 = 5.49509+ | Found by Jonathan Viquerat | in May 2026.
+10,5.82842,s = 3 + 2√2 = 5.82842+,Jonathan Viquerat,May 2026,s = 3 + 2√2 = 5.82842+ | Found by Jonathan Viquerat | in May 2026.
+11,6.02842,s = 16/5 + 2√2 = 6.02842+,Jonathan Viquerat,May 2026,s = 16/5 + 2√2 = 6.02842+ | Found by Jonathan Viquerat | in May 2026.
+12,6.31126,s = 6.31126+,Jonathan Viquerat,May 2026,s = 6.31126+ | Found by Jonathan Viquerat | in May 2026.
+13,6.51127,s = 6.51127+,Joshua Wolk,September 2026,s = 6.51127+ | Found by Joshua Wolk | in September 2026.
+14,6.56412,s = (21 + 13√2)/6 = 6.56412+,Jonathan Viquerat,May 2026,s = (21 + 13√2)/6 = 6.56412+ | Found by Jonathan Viquerat | in May 2026.
+15,6.77016,??PARSE s = (47 + 29√2)/13 = 6.77016+,Jonathan Viquerat; Jonathan Viquerat,May 2026,??PARSE s = (47 + 29√2)/13 = 6.77016+ | Found by Jonathan Viquerat | in May 2026. || s = 7.10456+ | Found by Jonathan Viquerat | in May 2026. || -18. | s = 3 + 3√2 = 7.24264+ | Trivial.
+16,6.77016,??PARSE s = (47 + 29√2)/13 = 6.77016+,Jonathan Viquerat; Jonathan Viquerat,May 2026,??PARSE s = (47 + 29√2)/13 = 6.77016+ | Found by Jonathan Viquerat | in May 2026. || s = 7.10456+ | Found by Jonathan Viquerat | in May 2026. || -18. | s = 3 + 3√2 = 7.24264+ | Trivial.
+19,7.77123,s = 7.77123+,Jonathan Viquerat,May 2026,s = 7.77123+ | Found by Jonathan Viquerat | in May 2026.
+20,8.03947,s = 8.03947+,Jonathan Viquerat,May 2026,s = 8.03947+ | Found by Jonathan Viquerat | in May 2026.
+21,8.21837,s = 8.21837+,Bhavithran Ananthan,July 2026,s = 8.21837+ | Found by Bhavithran Ananthan | in July 2026.
+22,8.34003,s = 8.34003+,Aapo Lipponen,October 2026,s = 8.34003+ | Found by Aapo Lipponen | in October 2026.
+23,8.48865,s = 8.48865+,Joshua Wolk,September 2026,s = 8.48865+ | Found by Joshua Wolk | in September 2026.
+24,8.61576,s = 80/17 + 47√2/17 = 8.61576+,Yanis Gomes,October 2026,s = 80/17 + 47√2/17 = 8.61576+ | Found by Yanis Gomes | in October 2026.
+25,8.74630,s = 8.74630+,Joshua Wolk,September 2026,s = 8.74630+ | Found by Joshua Wolk | in September 2026.
+26,8.84027,s = 8.84027+,Joshua Wolk,September 2026,s = 8.84027+ | Found by Joshua Wolk | in September 2026.
+27,9.02232,s = 9.02232+,Joshua Wolk,September 2026,s = 9.02232+ | Found by Joshua Wolk | in September 2026.
+28,9.05076,s = 9.05076+,Joshua Wolk,September 2026,s = 9.05076+ | Found by Joshua Wolk | in September 2026.
+29,9.35714,s = 9.35714+,Yanis Gomes,October 2026,s = 9.35714+ | Found by Yanis Gomes | in October 2026.
+30,9.53259,s = 9.53259+,Joshua Wolk,September 2026,s = 9.53259+ | Found by Joshua Wolk | in September 2026.
+33,32,??PARSE -32.,Joshua Wolk; Yanis Gomes,October 2026,??PARSE -32. | s = 4 + 4√2 = 9.65685+ | Trivial. || s = 10.04653+ | Found by Joshua Wolk | in September 2026. || s = 21/4 + 7/√2 = 10.19974+ | Found by Yanis Gomes | in October 2026.
+34,32,??PARSE -32.,Joshua Wolk; Yanis Gomes,October 2026,??PARSE -32. | s = 4 + 4√2 = 9.65685+ | Trivial. || s = 10.04653+ | Found by Joshua Wolk | in September 2026. || s = 21/4 + 7/√2 = 10.19974+ | Found by Yanis Gomes | in October 2026.
+35,10.40741,s = 10.40741+,Yanis Gomes,October 2026,s = 10.40741+ | Found by Yanis Gomes | in October 2026.
+36,10.44974,s = 11/2 + 7/√2 = 10.44974+,Yanis Gomes,October 2026,s = 11/2 + 7/√2 = 10.44974+ | Found by Yanis Gomes | in October 2026.
+37,10.60460,s = 10.60460+,Yanis Gomes,December 2026,s = 10.60460+ | Found by Yanis Gomes | in December 2026.
+38,10.66599,s = 10.66599+,Joshua Wolk,September 2026,s = 10.66599+ | Found by Joshua Wolk | in September 2026.
+39,10.81843,s = 10.81843+,Yanis Gomes,December 2026,s = 10.81843+ | Found by Yanis Gomes | in December 2026.
+40,10.90099,s = 10.90099+,Joshua Wolk,September 2026,s = 10.90099+ | Found by Joshua Wolk | in September 2026.
+41,11.02660,s = 11.02660+,Joshua Wolk,September 2026,s = 11.02660+ | Found by Joshua Wolk | in September 2026.
+42,11.08247,s = 11.08247+,Yanis Gomes,October 2026,s = 11.08247+ | Found by Yanis Gomes | in October 2026.
+43,11.11641,s = 11.11641+,Joshua Wolk,September 2026,s = 11.11641+ | Found by Joshua Wolk | in September 2026.
+44,11.40857,s = 11.40857+,Yanis Gomes,December 2026,s = 11.40857+ | Found by Yanis Gomes | in December 2026.
+45,11.44252,s = 5 + 41√2/9 = 11.44252+,Yanis Gomes,October 2026,s = 5 + 41√2/9 = 11.44252+ | Found by Yanis Gomes | in October 2026.
+46,11.68038,s = 11.68038+,Joshua Wolk,September 2026,s = 11.68038+ | Found by Joshua Wolk | in September 2026.
+47,11.80334,??PARSE s = 11.80334+,Yanis Gomes; Joshua Wolk; Joshua Wolk,September 2026,??PARSE s = 11.80334+ | Found by Yanis Gomes | in October 2026. || s = 11.95272+ | Found by Joshua Wolk | in September 2026. || -50. | s = 5 + 5√2 = 12.07107+ | Found by Joshua Wolk | in September 2026.
+48,11.80334,??PARSE s = 11.80334+,Yanis Gomes; Joshua Wolk; Joshua Wolk,September 2026,??PARSE s = 11.80334+ | Found by Yanis Gomes | in October 2026. || s = 11.95272+ | Found by Joshua Wolk | in September 2026. || -50. | s = 5 + 5√2 = 12.07107+ | Found by Joshua Wolk | in September 2026.

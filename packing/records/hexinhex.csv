@@ -1,0 +1,37 @@
+n,value,value_text,author,date,raw
+1,1,s = 1,Trivial,,s = 1 | Trivial.
+2,2,s = 2,Trivial,,s = 2 | Trivial.
+3,2,s = 2,Trivial,,s = 2 | Trivial.
+4,2.333,??PARSE s = 7/3 = 2.333+,Erich Friedman; Maurizio Morandi,April 2015,??PARSE s = 7/3 = 2.333+ | Trivial. || s = 8/3 = 2.666+ | Found by Erich Friedman | in March 2015. || 6-7. | s = 5/√3 = 2.886+ | Found by Maurizio Morandi | in April 2015.
+5,2.333,??PARSE s = 7/3 = 2.333+,Erich Friedman; Maurizio Morandi,April 2015,??PARSE s = 7/3 = 2.333+ | Trivial. || s = 8/3 = 2.666+ | Found by Erich Friedman | in March 2015. || 6-7. | s = 5/√3 = 2.886+ | Found by Maurizio Morandi | in April 2015.
+8,3.314,s = (51+5√3)/18 = 3.314+,Maurizio Morandi,April 2015,s = (51+5√3)/18 = 3.314+ | Found by Maurizio Morandi | in April 2015.
+9,3.628,s = (24+5√3)/9 = 3.628+,Maurizio Morandi,April 2015,s = (24+5√3)/9 = 3.628+ | Found by Maurizio Morandi | in April 2015.
+10,3.732,s = 2 + √3 = 3.732+,Maurizio Morandi,April 2015,s = 2 + √3 = 3.732+ | Found by Maurizio Morandi | in April 2015.
+11,3.92450,s = 2+10/3√3 = 3.92450+,Johann Schellhorn,July 2025,s = 2+10/3√3 = 3.92450+ | Found by Johann Schellhorn | in July 2025.
+12,3.94164,s = 3.94164+,Alpha Evolve,May 2025,s = 3.94164+ | Found by Alpha Evolve | in May 2025.
+13,4,s = 4,Trivial,,s = 4 | Trivial.
+14,4.26899,s = 4.26899+,Dominik Kamp,April 2026,s = 4.26899+ | Found by Dominik Kamp | in April 2026.
+15,4.44727,s = 4.44727+,Alex Kravatsky et al,February 2026,s = 4.44727+ | Found by Alex Kravatsky et al | in February 2026.
+16,4.52745,s = 4.52745+,Aapo Lipponen,October 2026,s = 4.52745+ | Found by Aapo Lipponen | in October 2026.
+17,4.6136,??PARSE s = 4.6136+,Alex Kravatsky et al; Maurizio Morandi,April 2015,??PARSE s = 4.6136+ | Found by Alex Kravatsky et al | in February 2026. || 18-19. | s = 8/√3 = 4.618+ | Found by Maurizio Morandi | in April 2015. || 20-21. | s = 5 | Trivial.
+22,5.285,s = (39+8√3)/10 = 5.285+,Maurizio Morandi,April 2015,s = (39+8√3)/10 = 5.285+ | Found by Maurizio Morandi | in April 2015.
+23,5.39998,s = 5.39998+,Jonathan Viquerat,June 2026,s = 5.39998+ | Found by Jonathan Viquerat | in June 2026.
+24,5.484,s = 19√3/6 = 5.484+,Maurizio Morandi,April 2015,s = 19√3/6 = 5.484+ | Found by Maurizio Morandi | in April 2015.
+25,5.62390,s = 5.62390+,Alex Kravatsky et al,February 2026,s = 5.62390+ | Found by Alex Kravatsky et al | in February 2026.
+26,5.70971,s = 5.70971+,Aapo Lipponen,October 2026,s = 5.70971+ | Found by Aapo Lipponen | in October 2026.
+27,5.71414,s = 5.71414+,Aapo Lipponen,October 2026,s = 5.71414+ | Found by Aapo Lipponen | in October 2026.
+28,5.90893,??PARSE s = 5.90893+,Alex Kravatsky et al; Beppe Björkland,October 2026,??PARSE s = 5.90893+ | Found by Alex Kravatsky et al | in February 2026. || s = 5.99893+ | Found by Beppe Björkland | in October 2026. || 30-31. | s = 6 | Trivial.
+29,5.90893,??PARSE s = 5.90893+,Alex Kravatsky et al; Beppe Björkland,October 2026,??PARSE s = 5.90893+ | Found by Alex Kravatsky et al | in February 2026. || s = 5.99893+ | Found by Beppe Björkland | in October 2026. || 30-31. | s = 6 | Trivial.
+32,6.26029,s = 6.26029+,Joshua Wolk,September 2026,s = 6.26029+ | Found by Joshua Wolk | in September 2026.
+33,6.26579,s = 6.26579+,Aapo Lipponen,October 2026,s = 6.26579+ | Found by Aapo Lipponen | in October 2026.
+34,6.34891,s = 6.34891+,Joshua Wolk,September 2026,s = 6.34891+ | Found by Joshua Wolk | in September 2026.
+38,37,??PARSE -37.,Joshua Wolk; Joshua Wolk; Joshua Wolk,September 2026,??PARSE -37. | s = 6.35085+ | Found by Joshua Wolk | in September 2026. || s = 6.76328+ | Found by Joshua Wolk | in September 2026. || s = 6.92145+ | Found by Joshua Wolk | in September 2026.
+39,37,??PARSE -37.,Joshua Wolk; Joshua Wolk; Joshua Wolk,September 2026,??PARSE -37. | s = 6.35085+ | Found by Joshua Wolk | in September 2026. || s = 6.76328+ | Found by Joshua Wolk | in September 2026. || s = 6.92145+ | Found by Joshua Wolk | in September 2026.
+40,6.96222,??PARSE s = 6.96222+,Yanis Gomes; Yanis Gomes,October 2026,??PARSE s = 6.96222+ | Found by Yanis Gomes | in October 2026. || -43. | s = 7 | Trivial. || s = 25√3/6 = 7.21687+ | Found by Yanis Gomes | in October 2026.
+44,6.96222,??PARSE s = 6.96222+,Yanis Gomes; Yanis Gomes,October 2026,??PARSE s = 6.96222+ | Found by Yanis Gomes | in October 2026. || -43. | s = 7 | Trivial. || s = 25√3/6 = 7.21687+ | Found by Yanis Gomes | in October 2026.
+45,7.37360,s = 7.37360+,Joshua Wolk,September 2026,s = 7.37360+ | Found by Joshua Wolk | in September 2026.
+46,7.41708,s = 7.41708+,Joshua Wolk,September 2026,s = 7.41708+ | Found by Joshua Wolk | in September 2026.
+47,7.46477,s = 7.46477+,Joshua Wolk,September 2026,s = 7.46477+ | Found by Joshua Wolk | in September 2026.
+48,7.46748,s = 7.46748+,Joshua Wolk,September 2026,s = 7.46748+ | Found by Joshua Wolk | in September 2026.
+49,7.62458,s = 7.62458+,Yanis Gomes,October 2026,s = 7.62458+ | Found by Yanis Gomes | in October 2026.
+50,7.71829,s = 7.71829+,Beppe Björkland,October 2026,s = 7.71829+ | Found by Beppe Björkland | in October 2026.
